@@ -1,0 +1,1631 @@
+{
+  "$comment": "Deliberate deviations from the published legacy answers (hard rule 2). Key: <lang>/<id>. Each entry has a reason, a status (vorgeschlagen/freigegeben), a kind and the hash of the documented wording; the parity test fails for any other difference. Update with npm run record-changes. Overview: docs/faq-aenderungen.md in the workspace.",
+  "changes": {
+    "de/_meta": {
+      "reason": "Seitentitel, Untertitel, Kategorienamen (C-10, S-06, N-16) und Beschreibungen der Übersicht und Kategorieseiten für Suchmaschinen (S-02, N-13)",
+      "status": "vorgeschlagen",
+      "kind": "sprachlich",
+      "hash": "860321cff61205a9"
+    },
+    "de/2d-matrix": {
+      "reason": "Oberfläche 16.0 („2D Matrix“, „Matrix Generator“, „Gap file“), Menüpfad (Faktencheck 06.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "cb34446f9993c45b"
+    },
+    "de/addressable-12v-24v": {
+      "reason": "„Length“ = logische LEDs, Eintrag „12mA (WS2815)“; EN/RU: Frage neu als eigene Seite (S1/S2) (Faktencheck 03.07); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "3468efd0ba36b7d5"
+    },
+    "de/alexa": {
+      "reason": "Farben/Weißtöne, Preset-Geräte, Menüpfad (Faktencheck 05.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "13262da0459fc0c6"
+    },
+    "de/analog-strips": {
+      "reason": "WLED-Einstellung (PWM-Typen) ergänzt, PWM Board 12–48 V mit gezieltem Link (Faktencheck 03.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Titel „LED-Streifen“ (N-12)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "76ad1224af3b39fc"
+    },
+    "de/ap-password": {
+      "reason": "Menüpfad „WiFi & Network“, Adresse 4.3.2.1 ergänzt; Titel sprachlich korrigiert (Faktencheck 01.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "741bfb9ebe1d52b0"
+    },
+    "de/backup-data-line": {
+      "reason": "Sprachlich überarbeitet (C-07), Titel geglättet (C-10); Aussage „BI an GND“ unverändert (offene Frage 11); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: BI laut Datenblatt an GND, aus der Praxis auch an Daten zulässig (Entscheidung 4)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "d0760a673ba06bca"
+    },
+    "de/backup-settings": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "8ae3567c81ed0ec1"
+    },
+    "de/best-color-quality": {
+      "reason": "Sprachlich überarbeitet (Prüfbericht C-07), Hinweis auf „Auto-calculate white channel from RGB“ ergänzt (Faktencheck 03.03), Titel geglättet (C-10); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Satz zum Spektrum der weißen LED wieder aufgenommen (N-06)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "be7f3a8a3e4e9ccd"
+    },
+    "de/boot-preset": {
+      "reason": "Menüpfad „LED & Hardware → Power up“ (Faktencheck 06.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Häkchen Apply at boot im Preset-Dialog ergänzt (seit WLED 0.15, im Code geprüft); pic20 aus WLED 16.0.1 neu (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "4a95c6dd0e1611bb"
+    },
+    "de/bootloop": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Runde 3 (Prüfbericht 2): Suchbegriff „Bootloop“ (N-10)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "0ec16081bceb95d5"
+    },
+    "de/brightest-leds": {
+      "reason": "Messwerte aus pic53 zusätzlich als Text-Tabelle (Barrierefreiheit und Suche, offene Frage 15) (Faktencheck 03.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Hinweise zu Lichtstrom und Alterung wieder aufgenommen (N-06)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "2b10364c0d834c8a"
+    },
+    "de/button": {
+      "reason": "Oberfläche 16.0: „Buttons“ in LED & Hardware, „Button Action Presets“ in Time & Macros (Faktencheck 02.07); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Einleitung in Sie-Form (N-12); Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "6e2d94637ef4cb73"
+    },
+    "de/button-count": {
+      "reason": "veraltet: seit 16.0 beliebig viele Taster (technisch 32/10) (Faktencheck 02.08); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "5babe8f851c69fb9"
+    },
+    "de/cable-cross-section": {
+      "reason": "Sprachlich überarbeitet (C-07), Querverweis verlinkt (C-11), Titel geglättet (C-10); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "0b2cc311fab96137"
+    },
+    "de/clock-signal": {
+      "reason": "Typen mit Takt in WLED, Taktfrequenz einstellbar (Faktencheck 03.08); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "bef90822d1da50b1"
+    },
+    "de/colors-after-update": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "355922dc1a524ac7"
+    },
+    "de/common-mistakes": {
+      "reason": "Menüpfade 16.0 („LED & Hardware“, „Maximum PSU Current“, per-output limiter), Typname „SK6812/WS2814 RGBW“, gemeinsame Masse ergänzt, Pin Info (Faktencheck 01.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "0eb6fddcc76e30cd"
+    },
+    "de/data-resistor": {
+      "reason": "**falsch in allen Sprachen:** 33–68 kOhm/470 kOhm → Ohm/470 Ohm; Bereich jetzt 33 bis 100 Ohm mit Hinweis auf Schaltpläne (62–100) und Messreihe (60) (C-05, Entscheidung 3) (Faktencheck 02.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "10fbc24576197f27"
+    },
+    "de/dmx": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "509254f41d392fc8"
+    },
+    "de/effect-icons": {
+      "reason": "Versionsangabe 14.0 → 0.14, Tippfehler (Faktencheck 05.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "ab006e856d93ec72"
+    },
+    "de/esp32-reboots": {
+      "reason": "mit 16.0 erledigt (ESP-IDF 4.4), Issue #2932 geschlossen (Faktencheck 10.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "7e6d8841e23d6d3a"
+    },
+    "de/ethernet": {
+      "reason": "nur klassischer ESP32, Ethernet-Build, Menüpfad, belegte GPIOs, W5500 nicht unterstützt; Link-Text getrennt vom Listeneintrag (V6) (Faktencheck 02.11); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "01d3015090ccb7fa"
+    },
+    "de/find-ip-address": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "30861e376752caa2"
+    },
+    "de/flickering-0150": {
+      "reason": "Tippfehler „0.5.1-beta2“/„0.16.x“, mit 16.0 behoben, Treiber pro Ausgang wählbar (Faktencheck 10.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "60823d94a24cb031"
+    },
+    "de/forks": {
+      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "dcee174c654a8f41"
+    },
+    "de/fuse-needed": {
+      "reason": "Sprachlich überarbeitet (C-07), Querverweis verlinkt (C-11), Titel gekürzt (C-10, S-01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "f214104107aab8d8"
+    },
+    "de/fuse-overcurrent": {
+      "reason": "Sprachlich überarbeitet (C-07), Zeit-Strom-Werte als Tabelle (Werte unverändert, offene Frage 14), Querverweis verlinkt; Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "39892faf457e24b3"
+    },
+    "de/fuse-selection": {
+      "reason": "Hinweis auf Markensicherungen nach ISO 8820-3 mit Beispiel-Link (Shop-Zuordnung 04) (Faktencheck 04.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "086512b3f707a42e"
+    },
+    "de/highest-efficiency": {
+      "reason": "Tippfehler „schient“ (Faktencheck 03.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "4d941229b83ac2f2"
+    },
+    "de/home-assistant": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "98a9f40a0f7dc109"
+    },
+    "de/hub75": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "60d7e185a92f4d85"
+    },
+    "de/inmp441": {
+      "reason": "Produkt eingestellt (V2): Shop-Link entfernt, Empfehlung angepasst (Faktencheck 09.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "104f1dc0c8b56c53"
+    },
+    "de/internet-control": {
+      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "6f907803492aa179"
+    },
+    "de/levelshifter-needed": {
+      "reason": "Pauschalaussage „immer integriert“ sachlich formuliert (Faktencheck 02.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "ad607fbb0e7662bc"
+    },
+    "de/levelshifter-recommended": {
+      "reason": "Link „ABC! WLED V43 Controller“ zeigte auf den Ethernet-Adapter (V1), jetzt auf den Controller; EN: Tippfehler „does lead“ → „does not lead“ (Faktencheck 02.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "428869de5e7bc25e"
+    },
+    "de/limits": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "f9ff556571a44868"
+    },
+    "de/line-in": {
+      "reason": "analoger Weg nur klassischer ESP32, WLED-Typen für Line-In-Chips, MCLK-Pins; Link zum Line-In-Adapter jetzt in allen Sprachen (Faktencheck 09.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "da4984811042df52"
+    },
+    "de/mapping": {
+      "reason": "Editor ohne Internet nutzbar, Ledmap-Auswahl in der Oberfläche, ESP32 bis ledmap15, ESP8266 bis ledmap9 (C-15); Satz zu Leerzeichen gestrichen (offene Frage 16) (Faktencheck 06.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Preset-Befehl {\"on\":true,\"ledmap\":1} wieder aufgenommen (N-05); Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "c98ad59acc2a0bc4"
+    },
+    "de/matrix-image": {
+      "reason": "veraltet: Pixel Art Converter seit 16.0 abgekündigt → PixelForge + Effekt „Image“; Bilder pic32–36 entfernt (Faktencheck 06.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "2fcad11e0919f63e"
+    },
+    "de/matrix-scrolling-text": {
+      "reason": "veraltet: Option „Overlay“ entfallen → „Blend mode: Stencil“; Bilder pic37/38 entfernt (Verhalten nicht auf Hardware getestet, offene Frage 18) (Faktencheck 06.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "8ed374f0ba9c072c"
+    },
+    "de/max-leds": {
+      "reason": "Grenzen aus Code 16.0.1 (1536/2048 pro Ausgang, Warnung ab 800), Bildraten laut kno.wled.ge (Faktencheck 02.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "f0bd4eb8740103b8"
+    },
+    "de/microphones": {
+      "reason": "analog nur klassischer ESP32 (GPIO32–39), PDM nicht S2/C3; Beispiel PDM-Mikrofon statt eingestelltem INMP441 (V2); Bild pic26 (analoge Mikrofone am ESP8266, heute nicht mehr möglich) entfernt, pic27 beim I2S-Punkt (Faktencheck 09.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "d31d6b3d920f1a95"
+    },
+    "de/pc-music-source": {
+      "reason": "LedFx-Protokolle und Plattformen (Faktencheck 09.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "f8a5986b8fae0853"
+    },
+    "de/pir-sensor": {
+      "reason": "Menüpfade 16.0, Presets „Off → On“/„On → Off“, Usermod-Hinweis; RU/UA ergänzt (Faktencheck 02.09); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Hinweis, dass der Typ PIR sensor ohne Presets umgekehrt schaltet (am Controller V43 geprüft, Entscheidung 12); pic41 und pic42 aus WLED 16.0.1 neu (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "c151295d55e57923"
+    },
+    "de/playlist": {
+      "reason": "Tippfehler „du“ (Faktencheck 07.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "3419f03538c91fb5"
+    },
+    "de/power-injection": {
+      "reason": "Sprachlich überarbeitet (C-07), Begriff „Zwischeneinspeisung“ erklärt, Titel geglättet (C-10); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "a4a41b847809c8e2"
+    },
+    "de/power-off-relay": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "5ddd19eecfff5f06"
+    },
+    "de/preset": {
+      "reason": "Sprachlich überarbeitet (C-07), Querverweise auf Start-Preset, Taster und Timer verlinkt (C-11), Titel geglättet; Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "7f5aa7efd6adb9ce"
+    },
+    "de/preset-api-examples": {
+      "reason": "**falsch in allen Sprachen:** `{\"bri\":\"~-10\"}` → `\"~-20\"`; T=0 „eingeschaltet“ → „ausgeschaltet“ (Faktencheck 07.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Einleitung und Tabellentexte sprachlich überarbeitet (N-11)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "6f5bfe580f0cc9ae"
+    },
+    "de/ready-made-vs-diy": {
+      "reason": "Tonalität sachlicher (V9), Shop-Kategorie plus Anbieterliste kno.wled.ge (Faktencheck 02.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "f9c2fed4329ea899"
+    },
+    "de/realtime-protocols": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "78a69d6cee9cda3a"
+    },
+    "de/remote-control": {
+      "reason": "ESP-NOW: „Last device seen“ + „+“, bis zu 10 Fernbedienungen, ab 0.14 (nicht 14.0-beta3), remote.json; IR-Menüpfad (Faktencheck 02.10); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "dc72754c9e64b1f4"
+    },
+    "de/security": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "460aefb0896564eb"
+    },
+    "de/segment": {
+      "reason": "Überlagerung mit „Blend mode“ seit 16.0 (Faktencheck 05.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "4c9c315d334fdc3c"
+    },
+    "de/sound-vs-audio-reactive": {
+      "reason": "Audioreactive in allen offiziellen Builds, ESP8266 nur Empfänger (Faktencheck 09.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "256ed833d39e9c58"
+    },
+    "de/strip-types": {
+      "reason": "Typliste 16.0.1, Tippfehler WS1815, PWM Board erst ab 12 V (V4); Link nur einmal (Faktencheck 03.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "dc96627490f5cba4"
+    },
+    "de/supported-mcus": {
+      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "5433a7d86ee2db97"
+    },
+    "de/timers": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "5b5ccc933af93d2c"
+    },
+    "de/udp-sync": {
+      "reason": "**teilweise falsch:** WLED-Sync nutzt Broadcast (Port 21324), nur Audio-Sync Multicast; ESP-NOW-Sync ergänzt; RU/UA ergänzt (Faktencheck 08.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "8f94c1aa1e9edd3b"
+    },
+    "de/update-to-16": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "bc36d64dcfc9c914"
+    },
+    "de/usable-gpios": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "6f00635a3d51bf98"
+    },
+    "de/usermod": {
+      "reason": "falsch seit 0.15 („keine Usermods in offiziellen Releases“), neues Usermod-System 16.0 (Faktencheck 05.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "6a55ab0c456dccc5"
+    },
+    "de/virtual-leds": {
+      "reason": "Art-Net, Satz zu „Receive UDP realtime“ gestrichen (DDP wird immer angenommen, C-13), mDNS-Namen, Menüpfad (Faktencheck 08.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "2e87894cbc7cc2f4"
+    },
+    "de/what-do-i-need": {
+      "reason": "ESP8266 für neue Projekte nicht mehr empfohlen; Shop-Verweis zurückhaltend und gezielt (V3/V5); UA: Frage neu angelegt (fehlte durch Strukturfehler S3) (Faktencheck 01.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "e4fb3a5c8a79050c"
+    },
+    "de/which-firmware-file": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "4d81aabbb6f5617f"
+    },
+    "de/wifi-problems": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "3a1a51ed295bce00"
+    },
+    "de/wrong-wifi-password": {
+      "reason": "konkreter Reset per Button 0 (5 s / 10 s), bis zu 3 WLANs; UA: hier angehängten Text von „Was brauche ich?“ als eigene Frage abgetrennt (Strukturfehler S3) (Faktencheck 01.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "de0fc1a26ca2a4bd"
+    },
+    "de/ws2814": {
+      "reason": "Typname „SK6812/WS2814 RGBW“; EN/RU: hier angehängte 12V/24V-Frage abgetrennt (Strukturfehler S1/S2) (Faktencheck 03.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "ae34ae6de988c342"
+    },
+    "en/_meta": {
+      "reason": "Seitentitel, Untertitel, Kategorienamen (C-10, S-06, N-16) und Beschreibungen der Übersicht und Kategorieseiten für Suchmaschinen (S-02, N-13)",
+      "status": "vorgeschlagen",
+      "kind": "sprachlich",
+      "hash": "04f524b7cdbe6048"
+    },
+    "en/2d-matrix": {
+      "reason": "Oberfläche 16.0 („2D Matrix“, „Matrix Generator“, „Gap file“), Menüpfad (Faktencheck 06.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "54a2f21f300859de"
+    },
+    "en/addressable-12v-24v": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "c457e96584c613f7"
+    },
+    "en/alexa": {
+      "reason": "Farben/Weißtöne, Preset-Geräte, Menüpfad (Faktencheck 05.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "d921dc84e3c4579b"
+    },
+    "en/analog-strips": {
+      "reason": "WLED-Einstellung (PWM-Typen) ergänzt, PWM Board 12–48 V mit gezieltem Link (Faktencheck 03.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "93c60af31fbc10d9"
+    },
+    "en/ap-password": {
+      "reason": "Menüpfad „WiFi & Network“, Adresse 4.3.2.1 ergänzt; Titel sprachlich korrigiert (Faktencheck 01.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "1d09bfe525cbe93f"
+    },
+    "en/backup-data-line": {
+      "reason": "Sprachlich überarbeitet (C-07), Titel geglättet (C-10); Aussage „BI an GND“ unverändert (offene Frage 11); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: BI laut Datenblatt an GND, aus der Praxis auch an Daten zulässig (Entscheidung 4)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "6a11550ab957d316"
+    },
+    "en/backup-settings": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "a2e8975c365740f9"
+    },
+    "en/best-color-quality": {
+      "reason": "Sprachlich überarbeitet (Prüfbericht C-07), Hinweis auf „Auto-calculate white channel from RGB“ ergänzt (Faktencheck 03.03), Titel geglättet (C-10); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Satz zum Spektrum der weißen LED wieder aufgenommen (N-06)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "740e2daaf31ad228"
+    },
+    "en/boot-preset": {
+      "reason": "Menüpfad „LED & Hardware → Power up“ (Faktencheck 06.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Häkchen Apply at boot im Preset-Dialog ergänzt (seit WLED 0.15, im Code geprüft); pic20 aus WLED 16.0.1 neu (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "d58d4f93514adac4"
+    },
+    "en/bootloop": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Runde 3 (Prüfbericht 2): Suchbegriff „Bootloop“ (N-10)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "14eef6228d6bf039"
+    },
+    "en/brightest-leds": {
+      "reason": "Messwerte aus pic53 zusätzlich als Text-Tabelle (Barrierefreiheit und Suche, offene Frage 15) (Faktencheck 03.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Hinweise zu Lichtstrom und Alterung wieder aufgenommen (N-06)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "7305621159368a1c"
+    },
+    "en/button": {
+      "reason": "Oberfläche 16.0: „Buttons“ in LED & Hardware, „Button Action Presets“ in Time & Macros (Faktencheck 02.07); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "039b298dd69959d3"
+    },
+    "en/button-count": {
+      "reason": "veraltet: seit 16.0 beliebig viele Taster (technisch 32/10) (Faktencheck 02.08); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "5a257020699dd12c"
+    },
+    "en/cable-cross-section": {
+      "reason": "Sprachlich überarbeitet (C-07), Querverweis verlinkt (C-11), Titel geglättet (C-10); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "a595379f0d3fe5c1"
+    },
+    "en/clock-signal": {
+      "reason": "Typen mit Takt in WLED, Taktfrequenz einstellbar (Faktencheck 03.08); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "4029fe947303126f"
+    },
+    "en/colors-after-update": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "19f66e2942f28e57"
+    },
+    "en/common-mistakes": {
+      "reason": "Menüpfade 16.0 („LED & Hardware“, „Maximum PSU Current“, per-output limiter), Typname „SK6812/WS2814 RGBW“, gemeinsame Masse ergänzt, Pin Info (Faktencheck 01.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "b36e64a53dbcc9e3"
+    },
+    "en/data-resistor": {
+      "reason": "**falsch in allen Sprachen:** 33–68 kOhm/470 kOhm → Ohm/470 Ohm; Bereich jetzt 33 bis 100 Ohm mit Hinweis auf Schaltpläne (62–100) und Messreihe (60) (C-05, Entscheidung 3) (Faktencheck 02.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "cc4b2cf3920d24f3"
+    },
+    "en/dmx": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "7e865c007a16ebdd"
+    },
+    "en/effect-icons": {
+      "reason": "Versionsangabe 14.0 → 0.14, Tippfehler (Faktencheck 05.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "3c647d1980776b96"
+    },
+    "en/esp32-reboots": {
+      "reason": "mit 16.0 erledigt (ESP-IDF 4.4), Issue #2932 geschlossen (Faktencheck 10.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "06e864bd4ef126a6"
+    },
+    "en/ethernet": {
+      "reason": "nur klassischer ESP32, Ethernet-Build, Menüpfad, belegte GPIOs, W5500 nicht unterstützt; Link-Text getrennt vom Listeneintrag (V6) (Faktencheck 02.11); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "44641347df006c04"
+    },
+    "en/find-ip-address": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "cc3c25060217f100"
+    },
+    "en/flickering-0150": {
+      "reason": "Tippfehler „0.5.1-beta2“/„0.16.x“, mit 16.0 behoben, Treiber pro Ausgang wählbar (Faktencheck 10.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "ec94e4dd91af54fc"
+    },
+    "en/forks": {
+      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "9cd45d5ce3e1f026"
+    },
+    "en/fuse-needed": {
+      "reason": "Sprachlich überarbeitet (C-07), Querverweis verlinkt (C-11), Titel gekürzt (C-10, S-01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "ea1f6c5ba3c60755"
+    },
+    "en/fuse-overcurrent": {
+      "reason": "Sprachlich überarbeitet (C-07), Zeit-Strom-Werte als Tabelle (Werte unverändert, offene Frage 14), Querverweis verlinkt; Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "b98f97b24fee4091"
+    },
+    "en/fuse-selection": {
+      "reason": "Hinweis auf Markensicherungen nach ISO 8820-3 mit Beispiel-Link (Shop-Zuordnung 04) (Faktencheck 04.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "e0764752e5b013fe"
+    },
+    "en/highest-efficiency": {
+      "reason": "Sprachlich überarbeitet (C-07), Querverweis verlinkt (C-11), Titel geglättet (C-10); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "74b1b9d84b615afc"
+    },
+    "en/home-assistant": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "5fac00b1aef10379"
+    },
+    "en/hub75": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "7d059c9b7b2fc61a"
+    },
+    "en/inmp441": {
+      "reason": "Produkt eingestellt (V2): Shop-Link entfernt, Empfehlung angepasst (Faktencheck 09.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "0132137e7a0c41f8"
+    },
+    "en/internet-control": {
+      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "1a09dd2f0ba4aad0"
+    },
+    "en/levelshifter-needed": {
+      "reason": "Pauschalaussage „immer integriert“ sachlich formuliert (Faktencheck 02.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "d1f501fc9b706044"
+    },
+    "en/levelshifter-recommended": {
+      "reason": "Link „ABC! WLED V43 Controller“ zeigte auf den Ethernet-Adapter (V1), jetzt auf den Controller; EN: Tippfehler „does lead“ → „does not lead“ (Faktencheck 02.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Einheit kΩ (N-12)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "d7fb003b5d08c3f7"
+    },
+    "en/limits": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "4a0d2f60b20d857b"
+    },
+    "en/line-in": {
+      "reason": "analoger Weg nur klassischer ESP32, WLED-Typen für Line-In-Chips, MCLK-Pins; Link zum Line-In-Adapter jetzt in allen Sprachen (Faktencheck 09.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "f1af0e78866e8d55"
+    },
+    "en/mapping": {
+      "reason": "Editor ohne Internet nutzbar, Ledmap-Auswahl in der Oberfläche, ESP32 bis ledmap15, ESP8266 bis ledmap9 (C-15); Satz zu Leerzeichen gestrichen (offene Frage 16) (Faktencheck 06.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Preset-Befehl {\"on\":true,\"ledmap\":1} wieder aufgenommen (N-05); Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "b556bf4961c27501"
+    },
+    "en/matrix-image": {
+      "reason": "veraltet: Pixel Art Converter seit 16.0 abgekündigt → PixelForge + Effekt „Image“; Bilder pic32–36 entfernt (Faktencheck 06.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "78ebd58ebfc8ddf8"
+    },
+    "en/matrix-scrolling-text": {
+      "reason": "veraltet: Option „Overlay“ entfallen → „Blend mode: Stencil“; Bilder pic37/38 entfernt (Verhalten nicht auf Hardware getestet, offene Frage 18) (Faktencheck 06.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "cfa1a11cf726ce8d"
+    },
+    "en/max-leds": {
+      "reason": "Grenzen aus Code 16.0.1 (1536/2048 pro Ausgang, Warnung ab 800), Bildraten laut kno.wled.ge (Faktencheck 02.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "e4c1f2d8be471271"
+    },
+    "en/microphones": {
+      "reason": "analog nur klassischer ESP32 (GPIO32–39), PDM nicht S2/C3; Beispiel PDM-Mikrofon statt eingestelltem INMP441 (V2); Bild pic26 (analoge Mikrofone am ESP8266, heute nicht mehr möglich) entfernt, pic27 beim I2S-Punkt (Faktencheck 09.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "664dec927910f301"
+    },
+    "en/pc-music-source": {
+      "reason": "LedFx-Protokolle und Plattformen (Faktencheck 09.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "5590dbd7a4945316"
+    },
+    "en/pir-sensor": {
+      "reason": "Menüpfade 16.0, Presets „Off → On“/„On → Off“, Usermod-Hinweis; RU/UA ergänzt (Faktencheck 02.09); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Hinweis, dass der Typ PIR sensor ohne Presets umgekehrt schaltet (am Controller V43 geprüft, Entscheidung 12); pic41 und pic42 aus WLED 16.0.1 neu (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "fbff29cf8a124b0c"
+    },
+    "en/playlist": {
+      "reason": "Sprachlich überarbeitet (C-07), UI-Begriffe „Duration“, „Transition“, „Repeat indefinitely“, Titel geglättet; Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "92c8ddc130401144"
+    },
+    "en/power-injection": {
+      "reason": "Sprachlich überarbeitet (C-07), Begriff „Zwischeneinspeisung“ erklärt, Titel geglättet (C-10); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "7482812a3ed64817"
+    },
+    "en/power-off-relay": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "b7ea1352bacfb852"
+    },
+    "en/preset": {
+      "reason": "Sprachlich überarbeitet (C-07), Querverweise auf Start-Preset, Taster und Timer verlinkt (C-11), Titel geglättet; Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "8a09eb1d53c0c559"
+    },
+    "en/preset-api-examples": {
+      "reason": "**falsch in allen Sprachen:** `{\"bri\":\"~-10\"}` → `\"~-20\"`; T=0 „eingeschaltet“ → „ausgeschaltet“ (Faktencheck 07.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Einleitung und Tabellentexte sprachlich überarbeitet (N-11)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "ee0239f64aab27a2"
+    },
+    "en/ready-made-vs-diy": {
+      "reason": "Tonalität sachlicher (V9), Shop-Kategorie plus Anbieterliste kno.wled.ge (Faktencheck 02.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "e50848404f2133d1"
+    },
+    "en/realtime-protocols": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "496daf96f48aae96"
+    },
+    "en/remote-control": {
+      "reason": "ESP-NOW: „Last device seen“ + „+“, bis zu 10 Fernbedienungen, ab 0.14 (nicht 14.0-beta3), remote.json; IR-Menüpfad (Faktencheck 02.10); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "e32e5cfc3a6d8c5f"
+    },
+    "en/security": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "fe638e9d7a0e5234"
+    },
+    "en/segment": {
+      "reason": "Überlagerung mit „Blend mode“ seit 16.0 (Faktencheck 05.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "04aac283691e8e16"
+    },
+    "en/sound-vs-audio-reactive": {
+      "reason": "Audioreactive in allen offiziellen Builds, ESP8266 nur Empfänger (Faktencheck 09.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "fa74fc0bd115ced3"
+    },
+    "en/strip-types": {
+      "reason": "Typliste 16.0.1, Tippfehler WS1815, PWM Board erst ab 12 V (V4); Link nur einmal (Faktencheck 03.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "bd917e4b34c73095"
+    },
+    "en/supported-mcus": {
+      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "234d9292a5fc79e2"
+    },
+    "en/timers": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "9c0a1265b443c5bc"
+    },
+    "en/udp-sync": {
+      "reason": "**teilweise falsch:** WLED-Sync nutzt Broadcast (Port 21324), nur Audio-Sync Multicast; ESP-NOW-Sync ergänzt; RU/UA ergänzt (Faktencheck 08.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "b4a4f9f4dc0c8532"
+    },
+    "en/update-to-16": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "8ec951abcf5b20b2"
+    },
+    "en/usable-gpios": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "a549657f2909be92"
+    },
+    "en/usermod": {
+      "reason": "falsch seit 0.15 („keine Usermods in offiziellen Releases“), neues Usermod-System 16.0 (Faktencheck 05.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "59764cec524b5b8d"
+    },
+    "en/virtual-leds": {
+      "reason": "Art-Net, Satz zu „Receive UDP realtime“ gestrichen (DDP wird immer angenommen, C-13), mDNS-Namen, Menüpfad (Faktencheck 08.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "5406e81321e6f932"
+    },
+    "en/what-do-i-need": {
+      "reason": "ESP8266 für neue Projekte nicht mehr empfohlen; Shop-Verweis zurückhaltend und gezielt (V3/V5); UA: Frage neu angelegt (fehlte durch Strukturfehler S3) (Faktencheck 01.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "3d727b340574d955"
+    },
+    "en/which-firmware-file": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "26b9270c78fd5342"
+    },
+    "en/wifi-problems": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "5fdd65e1509e7635"
+    },
+    "en/wrong-wifi-password": {
+      "reason": "konkreter Reset per Button 0 (5 s / 10 s), bis zu 3 WLANs; UA: hier angehängten Text von „Was brauche ich?“ als eigene Frage abgetrennt (Strukturfehler S3) (Faktencheck 01.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "8f632c347717794f"
+    },
+    "en/ws2814": {
+      "reason": "Typname „SK6812/WS2814 RGBW“; EN/RU: hier angehängte 12V/24V-Frage abgetrennt (Strukturfehler S1/S2) (Faktencheck 03.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "0540181d7b3b12ff"
+    },
+    "ru/_meta": {
+      "reason": "Seitentitel, Untertitel, Kategorienamen (C-10, S-06, N-16) und Beschreibungen der Übersicht und Kategorieseiten für Suchmaschinen (S-02, N-13); zusätzliche Suchbegriffe für alle Fragen, auch die nur auf Englisch vorhandenen (data/search-keywords.json, N-10)",
+      "status": "vorgeschlagen",
+      "kind": "sprachlich",
+      "hash": "987c4dd0c40baeb8"
+    },
+    "ru/2d-matrix": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "95314ae55b4563c3"
+    },
+    "ru/addressable-12v-24v": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Runde 3 (Prüfbericht 2): Feld „mA/LED“, WS2815 einzeln ansteuerbar (C-20); Runde 4 (Prüfbericht 3): «в настройках выхода» (M-05); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "71537873e241b290"
+    },
+    "ru/alexa": {
+      "reason": "Farben/Weißtöne, Preset-Geräte, Menüpfad (Faktencheck 05.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "0bdb162cde829252"
+    },
+    "ru/analog-strips": {
+      "reason": "WLED-Einstellung (PWM-Typen) ergänzt, PWM Board 12–48 V mit gezieltem Link (Faktencheck 03.05)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "8c091a41d6ffab5c"
+    },
+    "ru/ap-password": {
+      "reason": "Menüpfad „WiFi & Network“, Adresse 4.3.2.1 ergänzt; Titel sprachlich korrigiert (Faktencheck 01.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "21eef6130ab7a6cc"
+    },
+    "ru/backup-data-line": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "133964cd51d56611"
+    },
+    "ru/backup-settings": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "9c12f80e59c5cee2"
+    },
+    "ru/best-color-quality": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "8407be08f390edd3"
+    },
+    "ru/boot-preset": {
+      "reason": "Menüpfad „LED & Hardware → Power up“ (Faktencheck 06.01); Runde 5: Häkchen Apply at boot im Preset-Dialog ergänzt (seit WLED 0.15, im Code geprüft); pic20 aus WLED 16.0.1 neu (Entscheidung 8); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "3726d6050879d267"
+    },
+    "ru/bootloop": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "45cb01268a3f52e7"
+    },
+    "ru/brightest-leds": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "ec79e70dea3d46a5"
+    },
+    "ru/button": {
+      "reason": "Oberfläche 16.0: „Buttons“ in LED & Hardware, „Button Action Presets“ in Time & Macros (Faktencheck 02.07); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "e902f311866c651a"
+    },
+    "ru/button-count": {
+      "reason": "veraltet: seit 16.0 beliebig viele Taster (technisch 32/10) (Faktencheck 02.08); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "31f3d63c54c41060"
+    },
+    "ru/clock-signal": {
+      "reason": "Typen mit Takt in WLED, Taktfrequenz einstellbar (Faktencheck 03.08)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "dd95d1ee731a2e6a"
+    },
+    "ru/colors-after-update": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "0a3880b415bd6034"
+    },
+    "ru/common-mistakes": {
+      "reason": "Menüpfade 16.0 („LED & Hardware“, „Maximum PSU Current“, per-output limiter), Typname „SK6812/WS2814 RGBW“, gemeinsame Masse ergänzt, Pin Info (Faktencheck 01.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "22a5c3394189c606"
+    },
+    "ru/data-resistor": {
+      "reason": "**falsch in allen Sprachen:** 33–68 kOhm/470 kOhm → Ohm/470 Ohm; Bereich jetzt 33 bis 100 Ohm mit Hinweis auf Schaltpläne (62–100) und Messreihe (60) (C-05, Entscheidung 3) (Faktencheck 02.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "5a15ec7679101490"
+    },
+    "ru/dmx": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "055c1e82cd53528c"
+    },
+    "ru/effect-icons": {
+      "reason": "Versionsangabe 14.0 → 0.14, Tippfehler (Faktencheck 05.04); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "3b37e8254cecc5a4"
+    },
+    "ru/esp32-reboots": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "af727791212d71e8"
+    },
+    "ru/ethernet": {
+      "reason": "nur klassischer ESP32, Ethernet-Build, Menüpfad, belegte GPIOs, W5500 nicht unterstützt; Link-Text getrennt vom Listeneintrag (V6) (Faktencheck 02.11); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "beca7a8760c28628"
+    },
+    "ru/find-ip-address": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "9e371540ae409754"
+    },
+    "ru/flickering-0150": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "bd4bbfc4b76609a5"
+    },
+    "ru/forks": {
+      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Ausnahme: 1-MB-Varianten für ESP01 ohne Audioreactive (C-16)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "daa215c86ef8971e"
+    },
+    "ru/fuse-overcurrent": {
+      "reason": "Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "sprachlich",
+      "hash": "0fe4296d438e5299"
+    },
+    "ru/highest-efficiency": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "c2c276b4773920b9"
+    },
+    "ru/home-assistant": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "2ae186d0c0eaadf2"
+    },
+    "ru/hub75": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "5d70f1dd035748a7"
+    },
+    "ru/inmp441": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "236c462f48b27a7e"
+    },
+    "ru/internet-control": {
+      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "9ffec1cff850c584"
+    },
+    "ru/levelshifter-needed": {
+      "reason": "Pauschalaussage „immer integriert“ sachlich formuliert (Faktencheck 02.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "bc2e5ea218e96e0d"
+    },
+    "ru/levelshifter-recommended": {
+      "reason": "Fachbegriff korrigiert: „Шифтеры/сдвигатель/перемикач/стабілізатор рівня“ → „преобразователь/перетворювач рівня“ (Prüfbericht C-09), Titel korrigiert; Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "7ca2b67c5bcca331"
+    },
+    "ru/limits": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "82d37053e038dbd2"
+    },
+    "ru/line-in": {
+      "reason": "analoger Weg nur klassischer ESP32, WLED-Typen für Line-In-Chips, MCLK-Pins; Link zum Line-In-Adapter jetzt in allen Sprachen (Faktencheck 09.04); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "032174a9fd4b4e9a"
+    },
+    "ru/mapping": {
+      "reason": "Editor ohne Internet nutzbar, Ledmap-Auswahl in der Oberfläche, ESP32 bis ledmap15, ESP8266 bis ledmap9 (C-15); Satz zu Leerzeichen gestrichen (offene Frage 16) (Faktencheck 06.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Preset-Befehl {\"on\":true,\"ledmap\":1} wieder aufgenommen (N-05), ESP8266 bis ledmap9 (C-15); Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "07f1ff796eeb2e46"
+    },
+    "ru/matrix-image": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "6759043f8e778fe8"
+    },
+    "ru/matrix-scrolling-text": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "622397a4ddcdc6f1"
+    },
+    "ru/max-leds": {
+      "reason": "Grenzen aus Code 16.0.1 (1536/2048 pro Ausgang, Warnung ab 800), Bildraten laut kno.wled.ge (Faktencheck 02.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Erklärung 33 LEDs/ms je Ausgang und 40 Bilder/s bei 800 LEDs (C-18); Runde 4 (Prüfbericht 3): Satz zu höheren Bildraten sprachlich korrigiert (M-05)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "07a0ba593cc1489b"
+    },
+    "ru/microphones": {
+      "reason": "analog nur klassischer ESP32 (GPIO32–39), PDM nicht S2/C3; Beispiel PDM-Mikrofon statt eingestelltem INMP441 (V2); Bild pic26 (analoge Mikrofone am ESP8266, heute nicht mehr möglich) entfernt, pic27 beim I2S-Punkt (Faktencheck 09.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Link auf INMP441 zeigt jetzt auf die übersetzte Seite statt auf Englisch (Entscheidung 5)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "d91d4008ef3e42d4"
+    },
+    "ru/pc-music-source": {
+      "reason": "LedFx-Protokolle und Plattformen (Faktencheck 09.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "aacef6f766403b92"
+    },
+    "ru/pir-sensor": {
+      "reason": "Menüpfade 16.0, Presets „Off → On“/„On → Off“, Usermod-Hinweis; RU/UA ergänzt (Faktencheck 02.09); Runde 5: Hinweis, dass der Typ PIR sensor ohne Presets umgekehrt schaltet (am Controller V43 geprüft, Entscheidung 12); pic41 und pic42 aus WLED 16.0.1 neu (Entscheidung 8); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "e5233043e53bf75a"
+    },
+    "ru/playlist": {
+      "reason": "Text unverändert; Marke „Geprüft mit WLED 16.0.1“ ergänzt (Prüfstand, Entscheidung 2)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "39847f1dcd97ef47"
+    },
+    "ru/power-injection": {
+      "reason": "RU: Titel falsch übersetzt („блоки питания“), korrigiert (Strukturbefund S4); UA: verschachtelter Link aus build.py behoben (Faktencheck 04.03); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "4d6942d7598130c1"
+    },
+    "ru/power-off-relay": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "72b3527566378dcf"
+    },
+    "ru/preset": {
+      "reason": "Text unverändert; Marke „Geprüft mit WLED 16.0.1“ ergänzt (Prüfstand, Entscheidung 2)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "3363a62d78128f11"
+    },
+    "ru/preset-api-examples": {
+      "reason": "**falsch in allen Sprachen:** `{\"bri\":\"~-10\"}` → `\"~-20\"`; T=0 „eingeschaltet“ → „ausgeschaltet“ (Faktencheck 07.02)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "ee84c5a0e02d0bf5"
+    },
+    "ru/ready-made-vs-diy": {
+      "reason": "Tonalität sachlicher (V9), Shop-Kategorie plus Anbieterliste kno.wled.ge (Faktencheck 02.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "df47665c89e625ba"
+    },
+    "ru/realtime-protocols": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "1cef0fd55f7ff525"
+    },
+    "ru/remote-control": {
+      "reason": "ESP-NOW: „Last device seen“ + „+“, bis zu 10 Fernbedienungen, ab 0.14 (nicht 14.0-beta3), remote.json; IR-Menüpfad (Faktencheck 02.10); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "2348f93551efdf81"
+    },
+    "ru/security": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "3f3aa38bae6c4b46"
+    },
+    "ru/segment": {
+      "reason": "Überlagerung mit „Blend mode“ seit 16.0 (Faktencheck 05.03)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "5b20efea8720da1f"
+    },
+    "ru/sound-vs-audio-reactive": {
+      "reason": "Audioreactive in allen offiziellen Builds, ESP8266 nur Empfänger (Faktencheck 09.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Ausnahme: 1-MB-Varianten für ESP01 ohne Audioreactive (C-16)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "155aeef4904eb1e7"
+    },
+    "ru/strip-types": {
+      "reason": "Typliste 16.0.1, Tippfehler WS1815, PWM Board erst ab 12 V (V4); Link nur einmal (Faktencheck 03.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "dc2a029091b331ed"
+    },
+    "ru/supported-mcus": {
+      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "bc6923cb24b957fe"
+    },
+    "ru/timers": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "c270031f7f17b974"
+    },
+    "ru/udp-sync": {
+      "reason": "**teilweise falsch:** WLED-Sync nutzt Broadcast (Port 21324), nur Audio-Sync Multicast; ESP-NOW-Sync ergänzt; RU/UA ergänzt (Faktencheck 08.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "70bc157cdcdd3475"
+    },
+    "ru/update-to-16": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "84f1e8521fa5b9e2"
+    },
+    "ru/usable-gpios": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "d3088fe40ceffc93"
+    },
+    "ru/usermod": {
+      "reason": "falsch seit 0.15 („keine Usermods in offiziellen Releases“), neues Usermod-System 16.0 (Faktencheck 05.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Ausnahme: 1-MB-Varianten für ESP01 ohne Audioreactive (C-16); Runde 4 (Prüfbericht 3): Satz zu ESP01 sprachlich korrigiert (M-05)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "e3d755015e750bad"
+    },
+    "ru/virtual-leds": {
+      "reason": "Art-Net, Satz zu „Receive UDP realtime“ gestrichen (DDP wird immer angenommen, C-13), mDNS-Namen, Menüpfad (Faktencheck 08.02); Runde 3 (Prüfbericht 2): Satz zu „Receive UDP realtime“ gestrichen (C-13)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "b0f26f45f80513e7"
+    },
+    "ru/what-do-i-need": {
+      "reason": "ESP8266 für neue Projekte nicht mehr empfohlen; Shop-Verweis zurückhaltend und gezielt (V3/V5); UA: Frage neu angelegt (fehlte durch Strukturfehler S3) (Faktencheck 01.04); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Schreibweise „Level Shifter“ (N-12)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "2f766f1e92e3b652"
+    },
+    "ru/which-firmware-file": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "844fcbc3c29fb714"
+    },
+    "ru/wifi-problems": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "552d9ea95942749d"
+    },
+    "ru/wrong-wifi-password": {
+      "reason": "konkreter Reset per Button 0 (5 s / 10 s), bis zu 3 WLANs; UA: hier angehängten Text von „Was brauche ich?“ als eigene Frage abgetrennt (Strukturfehler S3) (Faktencheck 01.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "67f305d200ef0ede"
+    },
+    "ru/ws2814": {
+      "reason": "Typname „SK6812/WS2814 RGBW“; EN/RU: hier angehängte 12V/24V-Frage abgetrennt (Strukturfehler S1/S2) (Faktencheck 03.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "45c912f9b9a26012"
+    },
+    "ua/_meta": {
+      "reason": "Seitentitel, Untertitel, Kategorienamen (C-10, S-06, N-16) und Beschreibungen der Übersicht und Kategorieseiten für Suchmaschinen (S-02, N-13); zusätzliche Suchbegriffe für alle Fragen, auch die nur auf Englisch vorhandenen (data/search-keywords.json, N-10); Runde 5: Übersetzerhinweis aus dem Original übernommen (Entscheidung 5)",
+      "status": "vorgeschlagen",
+      "kind": "sprachlich",
+      "hash": "5dd76f35487d9309"
+    },
+    "ua/2d-matrix": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "d84dc010a5be1dde"
+    },
+    "ua/addressable-12v-24v": {
+      "reason": "„Length“ = logische LEDs, Eintrag „12mA (WS2815)“; EN/RU: Frage neu als eigene Seite (S1/S2) (Faktencheck 03.07); Runde 3 (Prüfbericht 2): Feld „mA/LED“, WS2815 einzeln ansteuerbar (C-20), Begriff „перетворювач рівня (Level Shifter)“ (N-12); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "306d442b304aecd2"
+    },
+    "ua/alexa": {
+      "reason": "Farben/Weißtöne, Preset-Geräte, Menüpfad (Faktencheck 05.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "10025416c1ab1aba"
+    },
+    "ua/analog-strips": {
+      "reason": "WLED-Einstellung (PWM-Typen) ergänzt, PWM Board 12–48 V mit gezieltem Link (Faktencheck 03.05)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "b096ccd06597aae4"
+    },
+    "ua/ap-password": {
+      "reason": "Menüpfad „WiFi & Network“, Adresse 4.3.2.1 ergänzt; Titel sprachlich korrigiert (Faktencheck 01.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "77704fa9ddd2abc6"
+    },
+    "ua/backup-data-line": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "17af652e95e91f1b"
+    },
+    "ua/backup-settings": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "1c759602b5f9be61"
+    },
+    "ua/best-color-quality": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "2345c997dd4d680d"
+    },
+    "ua/boot-preset": {
+      "reason": "Menüpfad „LED & Hardware → Power up“ (Faktencheck 06.01); Runde 5: Häkchen Apply at boot im Preset-Dialog ergänzt (seit WLED 0.15, im Code geprüft); pic20 aus WLED 16.0.1 neu (Entscheidung 8); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "3191b6df90f6769a"
+    },
+    "ua/bootloop": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "404ae15009cbcc5d"
+    },
+    "ua/brightest-leds": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "ce4fd737c6f99fe3"
+    },
+    "ua/button": {
+      "reason": "Oberfläche 16.0: „Buttons“ in LED & Hardware, „Button Action Presets“ in Time & Macros (Faktencheck 02.07); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "c99fda5b65a54143"
+    },
+    "ua/button-count": {
+      "reason": "veraltet: seit 16.0 beliebig viele Taster (technisch 32/10) (Faktencheck 02.08); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "e48be713c8817818"
+    },
+    "ua/clock-signal": {
+      "reason": "Typen mit Takt in WLED, Taktfrequenz einstellbar (Faktencheck 03.08)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "7c1f93302c9a11eb"
+    },
+    "ua/colors-after-update": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "f9cb4ff4464fe031"
+    },
+    "ua/common-mistakes": {
+      "reason": "Menüpfade 16.0 („LED & Hardware“, „Maximum PSU Current“, per-output limiter), Typname „SK6812/WS2814 RGBW“, gemeinsame Masse ergänzt, Pin Info (Faktencheck 01.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "39385a1ef6bc18e4"
+    },
+    "ua/data-resistor": {
+      "reason": "**falsch in allen Sprachen:** 33–68 kOhm/470 kOhm → Ohm/470 Ohm; Bereich jetzt 33 bis 100 Ohm mit Hinweis auf Schaltpläne (62–100) und Messreihe (60) (C-05, Entscheidung 3) (Faktencheck 02.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "9c53e77d14faf37f"
+    },
+    "ua/dmx": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "799d21fbc06ccb5c"
+    },
+    "ua/effect-icons": {
+      "reason": "Versionsangabe 14.0 → 0.14, Tippfehler (Faktencheck 05.04); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "95da8fbae776d076"
+    },
+    "ua/esp32-reboots": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "3c76d0ed948b9c23"
+    },
+    "ua/ethernet": {
+      "reason": "nur klassischer ESP32, Ethernet-Build, Menüpfad, belegte GPIOs, W5500 nicht unterstützt; Link-Text getrennt vom Listeneintrag (V6) (Faktencheck 02.11); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "859c5283d40daacf"
+    },
+    "ua/find-ip-address": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "14a074ae7ba73bda"
+    },
+    "ua/flickering-0150": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "f260ee404c3f11bd"
+    },
+    "ua/forks": {
+      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Ausnahme: 1-MB-Varianten für ESP01 ohne Audioreactive (C-16)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "e14510bdf8e31581"
+    },
+    "ua/fuse-overcurrent": {
+      "reason": "Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "sprachlich",
+      "hash": "4a16abf857ec4e1e"
+    },
+    "ua/fuse-selection": {
+      "reason": "Hinweis auf Markensicherungen nach ISO 8820-3 mit Beispiel-Link (Shop-Zuordnung 04) (Faktencheck 04.05)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "d602550b4fcb250b"
+    },
+    "ua/highest-efficiency": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "7a21537d48a03140"
+    },
+    "ua/home-assistant": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "32c70214d61b456c"
+    },
+    "ua/hub75": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "4da6e8872d4fac16"
+    },
+    "ua/inmp441": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "f0e402a6af7b7070"
+    },
+    "ua/internet-control": {
+      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "6dcbd000d3e55952"
+    },
+    "ua/levelshifter-needed": {
+      "reason": "Pauschalaussage „immer integriert“ sachlich formuliert (Faktencheck 02.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "af345e581bf82929"
+    },
+    "ua/levelshifter-recommended": {
+      "reason": "Fachbegriff korrigiert: „Шифтеры/сдвигатель/перемикач/стабілізатор рівня“ → „преобразователь/перетворювач рівня“ (Prüfbericht C-09), Titel korrigiert; Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "0173ec83554c2663"
+    },
+    "ua/limits": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "aaad873c16f3902e"
+    },
+    "ua/line-in": {
+      "reason": "analoger Weg nur klassischer ESP32, WLED-Typen für Line-In-Chips, MCLK-Pins; Link zum Line-In-Adapter jetzt in allen Sprachen (Faktencheck 09.04); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "60620ed9168e7ed5"
+    },
+    "ua/mapping": {
+      "reason": "Editor ohne Internet nutzbar, Ledmap-Auswahl in der Oberfläche, ESP32 bis ledmap15, ESP8266 bis ledmap9 (C-15); Satz zu Leerzeichen gestrichen (offene Frage 16) (Faktencheck 06.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Preset-Befehl {\"on\":true,\"ledmap\":1} wieder aufgenommen (N-05), ESP8266 bis ledmap9 (C-15); Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "dae8314e7353f0dc"
+    },
+    "ua/matrix-image": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "58fc90aaf187998f"
+    },
+    "ua/matrix-scrolling-text": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "aa5e6e3fdc7b90b0"
+    },
+    "ua/max-leds": {
+      "reason": "Grenzen aus Code 16.0.1 (1536/2048 pro Ausgang, Warnung ab 800), Bildraten laut kno.wled.ge (Faktencheck 02.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Erklärung 33 LEDs/ms je Ausgang und 40 Bilder/s bei 800 LEDs (C-18); Runde 4 (Prüfbericht 3): Satz zu höheren Bildraten sprachlich korrigiert, einheitlich «кадрів на секунду» (M-05)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "82be909d46dc7031"
+    },
+    "ua/microphones": {
+      "reason": "analog nur klassischer ESP32 (GPIO32–39), PDM nicht S2/C3; Beispiel PDM-Mikrofon statt eingestelltem INMP441 (V2); Bild pic26 (analoge Mikrofone am ESP8266, heute nicht mehr möglich) entfernt, pic27 beim I2S-Punkt (Faktencheck 09.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Link auf INMP441 zeigt jetzt auf die übersetzte Seite statt auf Englisch (Entscheidung 5)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "ac9c0340ed9bf9df"
+    },
+    "ua/pc-music-source": {
+      "reason": "LedFx-Protokolle und Plattformen (Faktencheck 09.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "42f2f1e68ebdac32"
+    },
+    "ua/pir-sensor": {
+      "reason": "Menüpfade 16.0, Presets „Off → On“/„On → Off“, Usermod-Hinweis; RU/UA ergänzt (Faktencheck 02.09); Runde 5: Hinweis, dass der Typ PIR sensor ohne Presets umgekehrt schaltet (am Controller V43 geprüft, Entscheidung 12); pic41 und pic42 aus WLED 16.0.1 neu (Entscheidung 8); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "8ea62a04aa670702"
+    },
+    "ua/playlist": {
+      "reason": "Text unverändert; Marke „Geprüft mit WLED 16.0.1“ ergänzt (Prüfstand, Entscheidung 2)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "879e9066f1a02975"
+    },
+    "ua/power-injection": {
+      "reason": "Titel und Text neu übersetzt (C-09: „ін'єкції потужності“ → „додаткові точки підведення живлення“), Link-Fehler aus build.py behoben; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "ed661dd9e6fa41c4"
+    },
+    "ua/power-off-relay": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "28f55eff54e6e3a9"
+    },
+    "ua/preset": {
+      "reason": "Text unverändert; Marke „Geprüft mit WLED 16.0.1“ ergänzt (Prüfstand, Entscheidung 2)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "cd62f48fb6e2d2a6"
+    },
+    "ua/preset-api-examples": {
+      "reason": "**falsch in allen Sprachen:** `{\"bri\":\"~-10\"}` → `\"~-20\"`; T=0 „eingeschaltet“ → „ausgeschaltet“ (Faktencheck 07.02)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "d3177b3a1f21dcd2"
+    },
+    "ua/ready-made-vs-diy": {
+      "reason": "Tonalität sachlicher (V9), Shop-Kategorie plus Anbieterliste kno.wled.ge (Faktencheck 02.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "b5efa42ea1466439"
+    },
+    "ua/realtime-protocols": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "f98048a2ef12d472"
+    },
+    "ua/remote-control": {
+      "reason": "ESP-NOW: „Last device seen“ + „+“, bis zu 10 Fernbedienungen, ab 0.14 (nicht 14.0-beta3), remote.json; IR-Menüpfad (Faktencheck 02.10); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "3c925c382a44327d"
+    },
+    "ua/security": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "84819f99c067e90f"
+    },
+    "ua/segment": {
+      "reason": "Überlagerung mit „Blend mode“ seit 16.0 (Faktencheck 05.03)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "13dff8551680292f"
+    },
+    "ua/sound-vs-audio-reactive": {
+      "reason": "Audioreactive in allen offiziellen Builds, ESP8266 nur Empfänger (Faktencheck 09.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Ausnahme: 1-MB-Varianten für ESP01 ohne Audioreactive (C-16)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "34fb7df1de3a5b6e"
+    },
+    "ua/strip-types": {
+      "reason": "Typliste 16.0.1, Tippfehler WS1815, PWM Board erst ab 12 V (V4); Link nur einmal (Faktencheck 03.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "43beab21870acee1"
+    },
+    "ua/supported-mcus": {
+      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "9a8c819e9ffd4552"
+    },
+    "ua/timers": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "553dc7787fef3450"
+    },
+    "ua/udp-sync": {
+      "reason": "**teilweise falsch:** WLED-Sync nutzt Broadcast (Port 21324), nur Audio-Sync Multicast; ESP-NOW-Sync ergänzt; RU/UA ergänzt (Faktencheck 08.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "9a945c62df1b0e87"
+    },
+    "ua/update-to-16": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "32bf0f11cdbf54eb"
+    },
+    "ua/usable-gpios": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "eacb76ef12140e5d"
+    },
+    "ua/usermod": {
+      "reason": "falsch seit 0.15 („keine Usermods in offiziellen Releases“), neues Usermod-System 16.0 (Faktencheck 05.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Ausnahme: 1-MB-Varianten für ESP01 ohne Audioreactive (C-16); Runde 4 (Prüfbericht 3): Satz zu ESP01 sprachlich korrigiert (M-05)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "89965bb894c6084a"
+    },
+    "ua/virtual-leds": {
+      "reason": "Art-Net, Satz zu „Receive UDP realtime“ gestrichen (DDP wird immer angenommen, C-13), mDNS-Namen, Menüpfad (Faktencheck 08.02); Runde 3 (Prüfbericht 2): Satz zu „Receive UDP realtime“ gestrichen (C-13)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "3ac75c398872c665"
+    },
+    "ua/what-do-i-need": {
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Runde 3 (Prüfbericht 2): Schreibweise „Level Shifter“ (N-12)",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "5f3f33c598f19ec9"
+    },
+    "ua/which-firmware-file": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "91946329a5991fd3"
+    },
+    "ua/wifi-problems": {
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
+      "status": "vorgeschlagen",
+      "kind": "neu",
+      "hash": "beb21ca07d25ba21"
+    },
+    "ua/wrong-wifi-password": {
+      "reason": "konkreter Reset per Button 0 (5 s / 10 s), bis zu 3 WLANs; UA: hier angehängten Text von „Was brauche ich?“ als eigene Frage abgetrennt (Strukturfehler S3) (Faktencheck 01.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "3433eb076705f1a0"
+    },
+    "ua/ws2814": {
+      "reason": "Typname „SK6812/WS2814 RGBW“; EN/RU: hier angehängte 12V/24V-Frage abgetrennt (Strukturfehler S1/S2) (Faktencheck 03.06); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
+      "status": "vorgeschlagen",
+      "kind": "inhaltlich",
+      "hash": "b89d657390757f5f"
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "pic1": {
+    "width": 1200,
+    "height": 601,
+    "sourceFormat": "JPEG",
+    "sha256": "bcf0f4c3f9a9f6d4"
+  },
+  "pic2": {
+    "width": 1200,
+    "height": 602,
+    "sourceFormat": "JPEG",
+    "sha256": "2de8db1211ebe57f"
+  },
+  "pic3": {
+    "width": 1200,
+    "height": 516,
+    "sourceFormat": "JPEG",
+    "sha256": "0cdd5375ebee84ea"
+  },
+  "pic4": {
+    "width": 1200,
+    "height": 496,
+    "sourceFormat": "JPEG",
+    "sha256": "866b5c7b431c8ef6"
+  },
+  "pic5": {
+    "width": 1200,
+    "height": 509,
+    "sourceFormat": "JPEG",
+    "sha256": "f43c93834182c414"
+  },
+  "pic6": {
+    "width": 1200,
+    "height": 589,
+    "sourceFormat": "PNG",
+    "sha256": "b5507e2d1f9f928e"
+  },
+  "pic7": {
+    "width": 1200,
+    "height": 565,
+    "sourceFormat": "JPEG",
+    "sha256": "e8f87a3e2ee0f554"
+  },
+  "pic8": {
+    "width": 1200,
+    "height": 459,
+    "sourceFormat": "JPEG",
+    "sha256": "42d690f7645d911e"
+  },
+  "pic9": {
+    "width": 1200,
+    "height": 490,
+    "sourceFormat": "PNG",
+    "sha256": "63c7ce226c21a50e"
+  },
+  "pic10": {
+    "width": 1200,
+    "height": 472,
+    "sourceFormat": "JPEG",
+    "sha256": "ebb033ba964e1514"
+  },
+  "pic11": {
+    "width": 1200,
+    "height": 556,
+    "sourceFormat": "JPEG",
+    "sha256": "5c79a03e16ba9030"
+  },
+  "pic12": {
+    "width": 1200,
+    "height": 654,
+    "sourceFormat": "PNG",
+    "sha256": "74a9f1f4f778a8b5"
+  },
+  "pic13": {
+    "width": 1200,
+    "height": 489,
+    "sourceFormat": "JPEG",
+    "sha256": "84a087ccd6fb5bf0"
+  },
+  "pic14": {
+    "width": 1200,
+    "height": 521,
+    "sourceFormat": "JPEG",
+    "sha256": "820cb373c84cd843"
+  },
+  "pic15": {
+    "width": 1200,
+    "height": 426,
+    "sourceFormat": "JPEG",
+    "sha256": "358843eb750d4c86"
+  },
+  "pic16": {
+    "width": 1200,
+    "height": 425,
+    "sourceFormat": "JPEG",
+    "sha256": "d24162fe99c7e60e"
+  },
+  "pic17": {
+    "width": 1200,
+    "height": 497,
+    "sourceFormat": "JPEG",
+    "sha256": "f640bfe3475601bc"
+  },
+  "pic18": {
+    "width": 1200,
+    "height": 491,
+    "sourceFormat": "JPEG",
+    "sha256": "fa8a39559f1002a2"
+  },
+  "pic19": {
+    "width": 1200,
+    "height": 423,
+    "sourceFormat": "JPEG",
+    "sha256": "fa7efb0105f217e8"
+  },
+  "pic20": {
+    "width": 1200,
+    "height": 419,
+    "sourceFormat": "PNG",
+    "sha256": "60cce4122af5a853"
+  },
+  "pic21": {
+    "width": 1200,
+    "height": 533,
+    "sourceFormat": "JPEG",
+    "sha256": "d51cd32c4d5346c3"
+  },
+  "pic22": {
+    "width": 1200,
+    "height": 464,
+    "sourceFormat": "PNG",
+    "sha256": "6c00434f088d3d9a"
+  },
+  "pic23": {
+    "width": 1200,
+    "height": 507,
+    "sourceFormat": "JPEG",
+    "sha256": "fd0a341e55694e0d"
+  },
+  "pic24": {
+    "width": 1200,
+    "height": 614,
+    "sourceFormat": "JPEG",
+    "sha256": "b64bdcd9bea7b3a3"
+  },
+  "pic25": {
+    "width": 1200,
+    "height": 559,
+    "sourceFormat": "JPEG",
+    "sha256": "4d391226e70300ba"
+  },
+  "pic27": {
+    "width": 1200,
+    "height": 508,
+    "sourceFormat": "JPEG",
+    "sha256": "a504c2b9f48509bd"
+  },
+  "pic28": {
+    "width": 1200,
+    "height": 558,
+    "sourceFormat": "JPEG",
+    "sha256": "b21e0f4a0712ebee"
+  },
+  "pic29": {
+    "width": 1200,
+    "height": 500,
+    "sourceFormat": "JPEG",
+    "sha256": "f828cb1c053c4645"
+  },
+  "pic30": {
+    "width": 1200,
+    "height": 494,
+    "sourceFormat": "JPEG",
+    "sha256": "0e881b0151de10df"
+  },
+  "pic31": {
+    "width": 1200,
+    "height": 624,
+    "sourceFormat": "PNG",
+    "sha256": "9498266f413d9d30"
+  },
+  "pic39": {
+    "width": 1200,
+    "height": 706,
+    "sourceFormat": "JPEG",
+    "sha256": "3eed461057ff798e"
+  },
+  "pic40": {
+    "width": 1200,
+    "height": 660,
+    "sourceFormat": "JPEG",
+    "sha256": "1eb5577e20fd4095"
+  },
+  "pic41": {
+    "width": 1200,
+    "height": 541,
+    "sourceFormat": "PNG",
+    "sha256": "8b205331c46a665d"
+  },
+  "pic42": {
+    "width": 1200,
+    "height": 479,
+    "sourceFormat": "PNG",
+    "sha256": "6c14ee6a9fb2050b"
+  },
+  "pic43": {
+    "width": 1200,
+    "height": 591,
+    "sourceFormat": "JPEG",
+    "sha256": "703ee303df1a5021"
+  },
+  "pic44": {
+    "width": 1200,
+    "height": 595,
+    "sourceFormat": "JPEG",
+    "sha256": "cadc39588feebc11"
+  },
+  "pic45": {
+    "width": 1200,
+    "height": 530,
+    "sourceFormat": "JPEG",
+    "sha256": "f359f7d0854962ba"
+  },
+  "pic46": {
+    "width": 1200,
+    "height": 540,
+    "sourceFormat": "JPEG",
+    "sha256": "2d5a84b92747222c"
+  },
+  "pic47": {
+    "width": 1200,
+    "height": 502,
+    "sourceFormat": "JPEG",
+    "sha256": "ad0172e980146a05"
+  },
+  "pic48": {
+    "width": 1200,
+    "height": 493,
+    "sourceFormat": "JPEG",
+    "sha256": "49a1ca73e129c13f"
+  },
+  "pic49": {
+    "width": 1200,
+    "height": 466,
+    "sourceFormat": "JPEG",
+    "sha256": "e5bb7f9d68ff068d"
+  },
+  "pic50": {
+    "width": 1200,
+    "height": 546,
+    "sourceFormat": "JPEG",
+    "sha256": "85df95bb1ee02bd2"
+  },
+  "pic51": {
+    "width": 1200,
+    "height": 544,
+    "sourceFormat": "JPEG",
+    "sha256": "aa651f223b948954"
+  },
+  "pic52": {
+    "width": 1200,
+    "height": 754,
+    "sourceFormat": "JPEG",
+    "sha256": "68da1f1528b3fa59"
+  },
+  "pic53": {
+    "width": 1200,
+    "height": 559,
+    "sourceFormat": "JPEG",
+    "sha256": "1bec566f9ba15eb3"
+  },
+  "pic54": {
+    "width": 1200,
+    "height": 1070,
+    "sourceFormat": "JPEG",
+    "sha256": "4bce9139ccc31bb6"
+  },
+  "pic55": {
+    "width": 1200,
+    "height": 1088,
+    "sourceFormat": "JPEG",
+    "sha256": "abb6bb79d73b2e0e"
+  },
+  "pic56": {
+    "width": 1200,
+    "height": 1089,
+    "sourceFormat": "JPEG",
+    "sha256": "2f4ef4d9680980a4"
+  },
+  "pic57": {
+    "width": 1200,
+    "height": 1031,
+    "sourceFormat": "JPEG",
+    "sha256": "a8854734d0d0c58b"
+  },
+  "pic58": {
+    "width": 1200,
+    "height": 817,
+    "sourceFormat": "JPEG",
+    "sha256": "be451726ce29f01d"
+  },
+  "pic59": {
+    "width": 1200,
+    "height": 831,
+    "sourceFormat": "JPEG",
+    "sha256": "cd216feed4ca3aaa"
+  }
+}

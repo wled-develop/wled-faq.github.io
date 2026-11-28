@@ -1,0 +1,10 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.lighthouseci/
+build/
+.react-router/
+__pycache__/
+*.pyc
+.lighthouseci-mobile/

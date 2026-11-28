@@ -1,0 +1,29 @@
+{
+  "title": "WLED FAQ",
+  "subtitle": "Inoffizielle Dokumentation/FAQ",
+  "categories": {
+    "first-steps": "Inbetriebnahme",
+    "controller": "Controller",
+    "led-strips": "LED-Streifen",
+    "wiring": "Verkabelung",
+    "software": "WLED-Software",
+    "settings-2d": "Einstellungen und 2D-Matrix",
+    "presets-playlists": "Presets und Playlists",
+    "sync": "Sync und virtuelle LEDs",
+    "sound-reactive": "Sound Reactive (Audio)",
+    "known-issues": "Bekannte Probleme"
+  },
+  "description": "Inoffizielle WLED FAQ: Antworten zu Inbetriebnahme, Controllern, LED-Streifen, Verkabelung, Einstellungen, Presets, Sync und Audio.",
+  "descriptions": {
+    "first-steps": "Erste Schritte mit WLED: was Sie brauchen, welche Datei passt, Passwort des WLED-AP, IP-Adresse finden und die häufigsten Fehler.",
+    "controller": "Fragen zum WLED-Controller: Mikrocontroller, LED-Anzahl, Pegelwandler, Widerstand, Taster, Bewegungsmelder, Fernbedienung, Ethernet und GPIOs.",
+    "led-strips": "LED-Streifen für WLED: unterstützte Typen, Helligkeit, Farbqualität, Effizienz, 12 V und 24 V, WS2814, Backup-Datenleitung und analoge Streifen.",
+    "wiring": "Verkabelung von WLED-Projekten: Kabelquerschnitt, Sicherungen richtig auswählen und Zwischeneinspeisung bei langen LED-Streifen.",
+    "software": "Die WLED-Software: Forks, Update auf 16.0, Usermods, Segmente, Effekt-Symbole, Sicherung, Schutz, Alexa, Home Assistant und Fernzugriff.",
+    "settings-2d": "WLED-Einstellungen und 2D: LED-Matrizen, Mapping, Bilder und Lauftext, HUB75-Panels sowie Farbe oder Effekt beim Start.",
+    "presets-playlists": "Presets und Playlists in WLED: was sie sind, Beispiele für API-Befehle in Presets und Presets zeitgesteuert ablaufen lassen.",
+    "sync": "Mehrere WLED-Controller synchronisieren und von außen ansteuern: UDP-Sync, virtuelle LEDs, E1.31 (sACN), Art-Net, DDP und DMX.",
+    "sound-reactive": "Musikgesteuerte Effekte mit WLED: Sound Reactive und Audioreactive, geeignete Mikrofone, INMP441, Line-Out-Signal und PC als Musikquelle.",
+    "known-issues": "Bekannte Probleme mit WLED und ihre Lösung: WLAN-Abbrüche, Neustartschleifen und geänderte Farben nach dem Update auf 16.0."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "pic10": {
+    "de": "Beispiel mit einem ESP8266-Board; mit einem ESP32-Board funktioniert es genauso, nur die Pin-Namen sind andere.",
+    "en": "Example with an ESP8266 board; an ESP32 board works the same way, only the pin names differ.",
+    "ru": "Пример с платой ESP8266; с платой ESP32 всё так же, отличаются только названия выводов.",
+    "ua": "Приклад із платою ESP8266; з платою ESP32 усе так само, відрізняються лише назви виводів."
+  },
+  "pic13": {
+    "de": "Beispiel mit einem ESP8266-Board; mit einem ESP32-Board funktioniert es genauso, nur die Pin-Namen sind andere.",
+    "en": "Example with an ESP8266 board; an ESP32 board works the same way, only the pin names differ.",
+    "ru": "Пример с платой ESP8266; с платой ESP32 всё так же, отличаются только названия выводов.",
+    "ua": "Приклад із платою ESP8266; з платою ESP32 усе так само, відрізняються лише назви виводів."
+  },
+  "pic14": {
+    "de": "Ältere WLED-Oberfläche: In WLED 16 heißt der Abschnitt „ESP-NOW Wireless“; die Fernbedienung wird über „Last device seen“ und „+“ gekoppelt, das Feld „Hardware MAC“ gibt es nicht mehr.",
+    "en": "Older WLED interface: in WLED 16 the section is called \"ESP-NOW Wireless\"; the remote is paired via \"Last device seen\" and \"+\", the field \"Hardware MAC\" no longer exists.",
+    "ru": "Старый интерфейс WLED: в WLED 16 раздел называется «ESP-NOW Wireless»; пульт связывают через «Last device seen» и «+», поля «Hardware MAC» больше нет.",
+    "ua": "Старий інтерфейс WLED: у WLED 16 розділ називається «ESP-NOW Wireless»; пульт зв'язують через «Last device seen» і «+», поля «Hardware MAC» більше немає."
+  },
+  "pic28": {
+    "de": "Die Schaltung ist an einem ESP8266 gezeigt; mit WLED 16 geht ein analoger Eingang nur am klassischen ESP32 (z. B. GPIO36).",
+    "en": "The circuit is shown on an ESP8266; with WLED 16 an analog input only works on the classic ESP32 (e.g. GPIO36).",
+    "ru": "Схема показана на ESP8266; в WLED 16 аналоговый вход работает только на классическом ESP32 (например, GPIO36).",
+    "ua": "Схему показано на ESP8266; у WLED 16 аналоговий вхід працює лише на класичному ESP32 (наприклад, GPIO36)."
+  },
+  "pic29": {
+    "de": "Beispiel mit einem ESP8266-Board; mit einem ESP32-Board funktioniert es genauso, nur die Pin-Namen sind andere.",
+    "en": "Example with an ESP8266 board; an ESP32 board works the same way, only the pin names differ.",
+    "ru": "Пример с платой ESP8266; с платой ESP32 всё так же, отличаются только названия выводов.",
+    "ua": "Приклад із платою ESP8266; з платою ESP32 усе так само, відрізняються лише назви виводів."
+  }
+}

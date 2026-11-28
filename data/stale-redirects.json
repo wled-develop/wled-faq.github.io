@@ -1,0 +1,507 @@
+{
+ "de/tab10faq1.html": {
+  "target": "de/WLED_Controller_ESP32_basierte_rebooten_staendig.html",
+  "method": "title",
+  "oldTitle": "WLED Controller (ESP32 basierte) rebooten ständig"
+ },
+ "de/tab10faq2.html": {
+  "target": "de/Flackern_von_LEDs_mit_WLED_Software_ab_0150.html",
+  "method": "title",
+  "oldTitle": "Flackern von LEDs mit WLED Software ab 0.15.0"
+ },
+ "de/tab1faq1.html": {
+  "target": "de/Was_sind_die_haeufigsten_Fehler_bei_der_Inbetriebnahme_von_WLED.html",
+  "method": "title",
+  "oldTitle": "Was sind die häufigsten Fehler bei der Inbetriebnahme von WLED?"
+ },
+ "de/tab1faq2.html": {
+  "target": "de/Welches_Password_hat_WLED_AP.html",
+  "method": "title",
+  "oldTitle": "Welches Password hat WLED-AP?"
+ },
+ "de/tab1faq3.html": {
+  "target": "de/Ich_habe_Password_fuer_mein_WLAN_in_WLED_falsch_eingestellt_was_tun.html",
+  "method": "title",
+  "oldTitle": "Ich habe Password für mein WLAN in WLED falsch eingestellt, was tun?"
+ },
+ "de/tab1faq4.html": {
+  "target": "de/Was_brauche_ich_so_alles_fuer_WLED.html",
+  "method": "title",
+  "oldTitle": "Was brauche ich so alles für „WLED“?"
+ },
+ "de/tab2faq1.html": {
+  "target": "de/Welche_Mikrocontroller_Typen_werden_von_WLED_SW_unterstuetzt.html",
+  "method": "title",
+  "oldTitle": "Welche Mikrocontroller Typen werden von WLED SW unterstützt?"
+ },
+ "de/tab2faq10.html": {
+  "target": "de/Kann_WLED_Controller_mit_einer_Fernbedienung_angesteuert_werden.html",
+  "method": "title",
+  "oldTitle": "Kann WLED Controller mit einer Fernbedienung angesteuert werden?"
+ },
+ "de/tab2faq11.html": {
+  "target": "de/Kann_WLED_Controller_ueber_Ethernet_LAN_angeschlossen_werden_anstatt_Wireless.html",
+  "method": "title",
+  "oldTitle": "Kann WLED Controller über Ethernet (LAN) angeschlossen werden anstatt Wireless?"
+ },
+ "de/tab2faq2.html": {
+  "target": "de/Wie_viele_LEDs_kann_ein_WLED_Controller_ansteuern.html",
+  "method": "title",
+  "oldTitle": "Wie viele LEDs kann ein WLED Controller ansteuern?"
+ },
+ "de/tab2faq3.html": {
+  "target": "de/Wird_ein_LevelShifter_beim_WLED_Controller_wirklich_benoetigt.html",
+  "method": "title",
+  "oldTitle": "Wird ein LevelShifter beim WLED Controller wirklich benötigt?"
+ },
+ "de/tab2faq4.html": {
+  "target": "de/Welche_LevelShifter_werden_empfohlen.html",
+  "method": "title",
+  "oldTitle": "Welche LevelShifter werden empfohlen?"
+ },
+ "de/tab2faq5.html": {
+  "target": "de/Muss_in_der_Datenleitung_zwischen_dem_WLED_Controller_und_LED_Streifen_ein_Widerstand_eingebaut_werden_welcher.html",
+  "method": "title",
+  "oldTitle": "Muss in der Datenleitung zwischen dem WLED Controller und LED Streifen ein Widerstand eingebaut werden, welcher?"
+ },
+ "de/tab2faq6.html": {
+  "target": "de/Wird_ein_fertiger_WLED_Controller_empfohlen_oder_kann_man_sich_ein_aus_einzelnen_Komponenten_zusammen_bauen.html",
+  "method": "title",
+  "oldTitle": "Wird ein fertiger WLED Controller empfohlen, oder kann man sich ein aus einzelnen Komponenten zusammen bauen?"
+ },
+ "de/tab2faq7.html": {
+  "target": "de/Kann_man_ein_Taster_an_WLED_Controller_anschliessen.html",
+  "method": "title",
+  "oldTitle": "Kann man ein Taster an WLED Controller anschließen?"
+ },
+ "de/tab2faq8.html": {
+  "target": "de/Wie_viele_Taster_kann_man_an_einen_WLED_Controller_anbinden.html",
+  "method": "title",
+  "oldTitle": "Wie viele Taster kann man an einen WLED Controller anbinden?"
+ },
+ "de/tab2faq9.html": {
+  "target": "de/Kann_man_ein_Bewegungsmelder_PIR_Sensor_an_WLED_Controller_anschliessen.html",
+  "method": "title",
+  "oldTitle": "Kann man ein Bewegungsmelder (PIR-Sensor) an WLED Controller anschließen?"
+ },
+ "de/tab3faq1.html": {
+  "target": "de/Welche_LED_Streifentypen_werden_von_WLED_SW_unterstuetzt.html",
+  "method": "title",
+  "oldTitle": "Welche LED Streifentypen werden von WLED SW unterstützt?"
+ },
+ "de/tab3faq2.html": {
+  "target": "de/Welche_adressierbaren_LED_Typen_sind_die_hellsten.html",
+  "method": "title",
+  "oldTitle": "Welche adressierbaren LED Typen sind die hellsten?"
+ },
+ "de/tab3faq3.html": {
+  "target": "de/Welche_adressierbaren_LED_Streifen_bieten_die_beste_Farbqualitaet.html",
+  "method": "title",
+  "oldTitle": "Welche adressierbaren LED Streifen bieten die beste Farbqualität?"
+ },
+ "de/tab3faq4.html": {
+  "target": "de/Welche_LED_Typen_haben_die_hoechste_Effizienz_hoechste_Beleuchtungsstaerke_pro_Watt.html",
+  "method": "title",
+  "oldTitle": "Welche LED Typen haben die höchste Effizienz (höchste Beleuchtungsstärke pro Watt)?"
+ },
+ "de/tab3faq5.html": {
+  "target": "de/Wie_steuert_man_analoge_LED_Streifen_an.html",
+  "method": "title",
+  "oldTitle": "Wie steuert man analoge LED Streifen an?"
+ },
+ "de/tab3faq6.html": {
+  "target": "de/Was_ist_bei_dem_LED_Typ_WS2814_12V_oder_24V_zu_beachten.html",
+  "method": "title",
+  "oldTitle": "Was ist bei dem LED Typ WS2814 (12V oder 24V) zu beachten?"
+ },
+ "de/tab3faq7.html": {
+  "target": "de/Was_ist_bei_adressierbaren_12V_und_24V_LED_Typen_zu_beachten.html",
+  "method": "title",
+  "oldTitle": "Was ist bei adressierbaren 12V und 24V LED Typen zu beachten?"
+ },
+ "de/tab3faq8.html": {
+  "target": "de/Was_ist_ein_Clock_Signal.html",
+  "method": "title",
+  "oldTitle": "Was ist ein Clock Signal?"
+ },
+ "de/tab3faq9.html": {
+  "target": "de/Wie_soll_man_das_zweite_backup_Datensignal_bei_WS2813_oder_WS2815_LED_Typ_am_Controller_anbinden.html",
+  "method": "title",
+  "oldTitle": "Wie soll man das zweite (backup) Datensignal bei WS2813 oder WS2815 LED Typ am Controller anbinden?"
+ },
+ "de/tab4faq1.html": {
+  "target": "de/Welchen_Querschnitt_muessen_die_Kabel_besitzen.html",
+  "method": "title",
+  "oldTitle": "Welchen Querschnitt müssen die Kabel besitzen?"
+ },
+ "de/tab4faq2.html": {
+  "target": "de/Braucht_man_eine_Sicherung_Welche.html",
+  "method": "title",
+  "oldTitle": "Braucht man eine Sicherung? Welche?"
+ },
+ "de/tab4faq3.html": {
+  "target": "de/Was_sind_die_Zwischeneinspeisungen_Brauche_ich_sie_und_wie_viele.html",
+  "method": "title",
+  "oldTitle": "Was sind die Zwischeneinspeisungen? Brauche ich sie und wie viele?"
+ },
+ "de/tab4faq4.html": {
+  "target": "de/Schuetzt_eine_zB_10A_Sicherung_gegen_Stroeme_groesser_als_10A.html",
+  "method": "title",
+  "oldTitle": "Schützt eine z.B. 10A Sicherung gegen Ströme größer als 10A?"
+ },
+ "de/tab4faq5.html": {
+  "target": "de/Wie_muss_ich_eine_Sicherung_auswaehlen_.html",
+  "method": "title",
+  "oldTitle": "Wie muss ich eine Sicherung auswählen?"
+ },
+ "de/tab5faq1.html": {
+  "target": "de/Welche_aktive_WLED_SW_Abzweigungen_gibt_es.html",
+  "method": "title",
+  "oldTitle": "Welche aktive WLED SW Abzweigungen gibt es?"
+ },
+ "de/tab5faq2.html": {
+  "target": "de/Was_ist_ein_Usermod_in_WLED_SW.html",
+  "method": "title",
+  "oldTitle": "Was ist ein Usermod in WLED SW?"
+ },
+ "de/tab5faq3.html": {
+  "target": "de/Was_ist_ein_Segment_in_WLED_SW.html",
+  "method": "title",
+  "oldTitle": "Was ist ein Segment in WLED SW?"
+ },
+ "de/tab5faq4.html": {
+  "target": "de/Was_bedeuten_Symbole_Palette_Matrix_Note_und_Doppelte_Note_bei_WLED_Effekten.html",
+  "method": "title",
+  "oldTitle": "Was bedeuten Symbole „Palette“, „Matrix“, „Note“ und „Doppelte Note“ bei WLED Effekten?"
+ },
+ "de/tab5faq5.html": {
+  "target": "de/Kann_ich_WLED_Controller_ueber_Internet_ansteuern.html",
+  "method": "title",
+  "oldTitle": "Kann ich WLED Controller über Internet ansteuern?"
+ },
+ "de/tab5faq6.html": {
+  "target": "de/Kann_WLED_Controller_durch_Alexa_gesteuert_werden.html",
+  "method": "title",
+  "oldTitle": "Kann WLED Controller durch Alexa gesteuert werden?"
+ },
+ "de/tab6faq1.html": {
+  "target": "de/Wie_kann_ich_einstellen_dass_beim_Hochfahren_WLED_eine_bestimmte_Farbe_einstellt_oder_ein_bestimmtes_Effekt_abspielt.html",
+  "method": "title",
+  "oldTitle": "Wie kann ich einstellen, dass beim Hochfahren WLED eine bestimmte Farbe einstellt oder ein bestimmtes Effekt abspielt?"
+ },
+ "de/tab6faq2.html": {
+  "target": "de/Was_ist_Mapping.html",
+  "method": "title",
+  "oldTitle": "Was ist „Mapping“?"
+ },
+ "de/tab6faq3.html": {
+  "target": "de/Unterstuetzt_WLED_2D_LED_Matrizen.html",
+  "method": "title",
+  "oldTitle": "Unterstützt WLED 2D (LED Matrizen)?"
+ },
+ "de/tab6faq4.html": {
+  "target": "de/Kann_man_mit_WLED_auf_einer_LED_Matrize_ein_Bild_darstellen.html",
+  "method": "title",
+  "oldTitle": "Kann man mit WLED auf einer LED-Matrize ein Bild darstellen?"
+ },
+ "de/tab6faq5.html": {
+  "target": "de/Kann_man_auf_einer_Matrize_ein_Lauftext_mit_WLED_darstellen.html",
+  "method": "title",
+  "oldTitle": "Kann man auf einer Matrize ein Lauftext mit WLED darstellen?"
+ },
+ "de/tab7faq1.html": {
+  "target": "de/Was_ist_ein_Preset_in_WLED_SW.html",
+  "method": "title",
+  "oldTitle": "Was ist ein Preset in WLED SW?"
+ },
+ "de/tab7faq2.html": {
+  "target": "de/Gibt_es_Beispiele_fuer_Presets_API_Befehle.html",
+  "method": "title",
+  "oldTitle": "Gibt es Beispiele für Presets API Befehle?"
+ },
+ "de/tab7faq3.html": {
+  "target": "de/Was_ist_ein_Playlist_in_WLED_SW.html",
+  "method": "title",
+  "oldTitle": "Was ist ein Playlist in WLED SW?"
+ },
+ "de/tab8faq1.html": {
+  "target": "de/Was_ist_WLED_UDP_Sync.html",
+  "method": "title",
+  "oldTitle": "Was ist „WLED UDP Sync“?"
+ },
+ "de/tab8faq2.html": {
+  "target": "de/Was_sind_Virtuelle_LEDs.html",
+  "method": "title",
+  "oldTitle": "Was sind „Virtuelle LEDs“?"
+ },
+ "de/tab9faq1.html": {
+  "target": "de/Was_ist_der_Unterschied_zwischen_Sound_Reactive_und_Audio_Reactive_WLED.html",
+  "method": "title",
+  "oldTitle": "Was ist der Unterschied zwischen Sound Reactive und Audio Reactive WLED?"
+ },
+ "de/tab9faq2.html": {
+  "target": "de/Welche_Mikrofone_kann_ich_fuer_Sound_Reactive_WLED_verwenden.html",
+  "method": "title",
+  "oldTitle": "Welche Mikrofone kann ich für Sound Reactive WLED verwenden?"
+ },
+ "de/tab9faq3.html": {
+  "target": "de/Kann_man_Line_Out_bzw_Kopfhoerer_Signal_als_Quelle_fuer_Sound_Reactive_WLED_verwenden.html",
+  "method": "title",
+  "oldTitle": "Kann man Line-Out bzw. Kopfhörer Signal als Quelle für Sound Reactive WLED verwenden?"
+ },
+ "de/tab9faq4.html": {
+  "target": "de/Wie_kann_man_ein_PCLaptop_als_Musikquelle_fuer_Sound_Reactive_WLED_verwenden.html",
+  "method": "title",
+  "oldTitle": "Wie kann man ein PC/Laptop als Musikquelle für Sound Reactive WLED verwenden?"
+ },
+ "en/tab10faq1.html": {
+  "target": "en/Reboots_of_ESP32_based_WLED_controllers.html",
+  "method": "title",
+  "oldTitle": "Reboots of ESP32 based WLED controllers"
+ },
+ "en/tab10faq2.html": {
+  "target": "en/LED_Flickering_with_WLED_Software_0150_and_newer.html",
+  "method": "title",
+  "oldTitle": "LED Flickering with WLED Software 0.15.0 and newer"
+ },
+ "en/tab1faq1.html": {
+  "target": "en/_What_are_the_most_common_mistakes_during_first_steps.html",
+  "method": "title",
+  "oldTitle": "What are the most common mistakes during first steps?"
+ },
+ "en/tab1faq2.html": {
+  "target": "en/What_password_has_WLED_AP.html",
+  "method": "title",
+  "oldTitle": "What password has WLED-AP?"
+ },
+ "en/tab1faq3.html": {
+  "target": "en/_I_have_set_in_WLED_the_wrong_password_for_my_WLAN_what_should_I_do.html",
+  "method": "title",
+  "oldTitle": "I have set in WLED the wrong password for my WLAN, what should I do?"
+ },
+ "en/tab1faq4.html": {
+  "target": "en/What_do_I_need_for_WLED.html",
+  "method": "title",
+  "oldTitle": "What do I need for \"WLED\"?"
+ },
+ "en/tab2faq1.html": {
+  "target": "en/Which_microcontroller_types_are_supported_by_WLED_software.html",
+  "method": "title",
+  "oldTitle": "Which microcontroller types are supported by WLED software?"
+ },
+ "en/tab2faq10.html": {
+  "target": "en/Can_a_WLED_controller_be_controlled_with_a_remote_control.html",
+  "method": "title",
+  "oldTitle": "Can a WLED controller be controlled with a remote control?"
+ },
+ "en/tab2faq11.html": {
+  "target": "en/Can_the_WLED_Controller_be_connected_via_Ethernet_LAN_instead_of_wireless.html",
+  "method": "title",
+  "oldTitle": "Can the WLED Controller be connected via Ethernet (LAN) instead of wireless?"
+ },
+ "en/tab2faq2.html": {
+  "target": "en/How_many_LEDs_can_a_WLED_controller_control.html",
+  "method": "title",
+  "oldTitle": "How many LEDs can a WLED controller control?"
+ },
+ "en/tab2faq3.html": {
+  "target": "en/Is_a_LevelShifter_really_needed_in_WLED_controller.html",
+  "method": "title",
+  "oldTitle": "Is a LevelShifter really needed in WLED controller?"
+ },
+ "en/tab2faq4.html": {
+  "target": "en/Which_LevelShifters_are_recommended.html",
+  "method": "title",
+  "oldTitle": "Which LevelShifters are recommended?"
+ },
+ "en/tab2faq5.html": {
+  "target": "en/Does_a_resistor_have_to_be_installed_in_the_data_line_between_the_WLED_controller_and_the_LED_strip__Which_one.html",
+  "method": "title",
+  "oldTitle": "Does a resistor have to be installed in the data line between the WLED controller and the LED strip?  Which one?"
+ },
+ "en/tab2faq6.html": {
+  "target": "en/Is_a_ready_made_WLED_controller_recommended_or_can_one_be_assembled_from_individual_components.html",
+  "method": "title",
+  "oldTitle": "Is a ready-made WLED controller recommended, or can one be assembled from individual components?"
+ },
+ "en/tab2faq7.html": {
+  "target": "en/Can_I_connect_a_button_to_a_WLED_controller_How.html",
+  "method": "title",
+  "oldTitle": "Can I connect a button to a WLED controller? How?"
+ },
+ "en/tab2faq8.html": {
+  "target": "en/How_many_buttons_can_be_connected_to_a_WLED_controller.html",
+  "method": "title",
+  "oldTitle": "How many buttons can be connected to a WLED controller?"
+ },
+ "en/tab2faq9.html": {
+  "target": "en/Is_it_possible_to_connect_a_motion_detector_PIR_sensor_to_a_WLED_controller.html",
+  "method": "title",
+  "oldTitle": "Is it possible to connect a motion detector (PIR sensor) to a WLED controller?"
+ },
+ "en/tab3faq1.html": {
+  "target": "en/Which_LED_strip_types_are_supported_by_WLED_software.html",
+  "method": "title",
+  "oldTitle": "Which LED strip types are supported by WLED software?"
+ },
+ "en/tab3faq2.html": {
+  "target": "en/Which_addressable_LED_types_are_the_brightest.html",
+  "method": "title",
+  "oldTitle": "Which addressable LED types are the brightest?"
+ },
+ "en/tab3faq3.html": {
+  "target": "en/Which_addressable_LED_strips_offer_the_best_color_quality.html",
+  "method": "title",
+  "oldTitle": "Which addressable LED strips offer the best color quality?"
+ },
+ "en/tab3faq4.html": {
+  "target": "en/Which_addressable_LED_types_have_the_highest_efficiency_highest_illuminance_per_watt.html",
+  "method": "title",
+  "oldTitle": "Which addressable LED types have the highest efficiency (highest illuminance per watt)?"
+ },
+ "en/tab3faq5.html": {
+  "target": "en/How_do_you_control_analog_LED_strips.html",
+  "method": "title",
+  "oldTitle": "How do you control analog LED strips?"
+ },
+ "en/tab3faq6.html": {
+  "target": "en/What_should_I_consider_when_using_LED_type_WS2814_12V_or_24V.html",
+  "method": "title",
+  "oldTitle": "What should I consider when using LED type WS2814 (12V or 24V)?"
+ },
+ "en/tab3faq7.html": {
+  "target": "en/What_is_a_clock_signal.html",
+  "method": "title",
+  "oldTitle": "What is a clock signal?"
+ },
+ "en/tab3faq8.html": {
+  "target": "en/How_Backup_data_line_for_LED_types_like_WS2813_and_WS2815_must_be_conected.html",
+  "method": "title",
+  "oldTitle": "How Backup data line for LED types like WS2813 and WS2815 must be conected?"
+ },
+ "en/tab4faq1.html": {
+  "target": "en/What_cross_section_must_the_cables_have.html",
+  "method": "title",
+  "oldTitle": "What cross-section must the cables have?"
+ },
+ "en/tab4faq2.html": {
+  "target": "en/Do_I_need_a_fuse_Which_one.html",
+  "method": "title",
+  "oldTitle": "Do I need a fuse? Which one?"
+ },
+ "en/tab4faq3.html": {
+  "target": "en/What_are_the_power_injections_Do_I_need_them_and_how_many.html",
+  "method": "title",
+  "oldTitle": "What are the power injections? Do I need them and how many?"
+ },
+ "en/tab4faq4.html": {
+  "target": "en/Does_a_10_A_fuse_for_example_protect_against_currents_greater_than_10_A.html",
+  "method": "title",
+  "oldTitle": "Does a 10 A fuse, for example, protect against currents greater than 10 A?"
+ },
+ "en/tab4faq5.html": {
+  "target": "en/How_do_I_select_a_fuse.html",
+  "method": "title",
+  "oldTitle": "How do I select a fuse?"
+ },
+ "en/tab5faq1.html": {
+  "target": "en/What_active_WLED_software_forks_exist.html",
+  "method": "title",
+  "oldTitle": "What active WLED software forks exist?"
+ },
+ "en/tab5faq2.html": {
+  "target": "en/What_is_a_Usermod_in_WLED_software.html",
+  "method": "title",
+  "oldTitle": "What is a “Usermod” in WLED software?"
+ },
+ "en/tab5faq3.html": {
+  "target": "en/What_is_a_segment_in_WLED_software.html",
+  "method": "title",
+  "oldTitle": "What is a segment in WLED software?"
+ },
+ "en/tab5faq4.html": {
+  "target": "en/What_do_Palette_Matrix_Note_and_Double_Note_icons_mean_in_WLED_effects.html",
+  "method": "title",
+  "oldTitle": "What do Palette, Matrix, Note, and Double Note icons mean in WLED effects?"
+ },
+ "en/tab5faq5.html": {
+  "target": "en/_Can_I_control_WLED_Controllers_via_the_Internet.html",
+  "method": "title",
+  "oldTitle": "Can I control WLED Controllers via the Internet?"
+ },
+ "en/tab5faq6.html": {
+  "target": "en/Can_WLED_Controller_be_controlled_by_Alexa.html",
+  "method": "title",
+  "oldTitle": "Can WLED Controller be controlled by Alexa?"
+ },
+ "en/tab6faq1.html": {
+  "target": "en/How_can_I_make_the_WLED_set_a_specific_color_or_play_a_specific_effect_on_startup.html",
+  "method": "title",
+  "oldTitle": "How can I make the WLED set a specific color or play a specific effect on startup?"
+ },
+ "en/tab6faq2.html": {
+  "target": "en/What_is_mapping.html",
+  "method": "title",
+  "oldTitle": "What is \"mapping\"?"
+ },
+ "en/tab6faq3.html": {
+  "target": "en/Does_WLED_support_2D_LED_matrices.html",
+  "method": "title",
+  "oldTitle": "Does WLED support 2D (LED matrices)?"
+ },
+ "en/tab6faq4.html": {
+  "target": "en/Can_you_display_an_image_on_an_LED_matrix_with_WLED.html",
+  "method": "title",
+  "oldTitle": "Can you display an image on an LED matrix with WLED?"
+ },
+ "en/tab6faq5.html": {
+  "target": "en/Can_you_display_scrolling_text_on_a_matrix_with_WLED.html",
+  "method": "title",
+  "oldTitle": "Can you display scrolling text on a matrix with WLED?"
+ },
+ "en/tab7faq1.html": {
+  "target": "en/What_is_a_preset_in_WLED_Software.html",
+  "method": "title",
+  "oldTitle": "What is a preset in WLED Software?"
+ },
+ "en/tab7faq2.html": {
+  "target": "en/Are_there_some_examples_for_presets.html",
+  "method": "title",
+  "oldTitle": "Are there some examples for presets?"
+ },
+ "en/tab7faq3.html": {
+  "target": "en/What_is_a_playlist_in_WLED_software.html",
+  "method": "title",
+  "oldTitle": "What is a playlist in WLED software?"
+ },
+ "en/tab8faq1.html": {
+  "target": "en/_What_is_WLED_UDP_Sync.html",
+  "method": "title",
+  "oldTitle": "What is WLED UDP Sync?"
+ },
+ "en/tab8faq2.html": {
+  "target": "en/What_are_Virtual_LEDs.html",
+  "method": "title",
+  "oldTitle": "What are \"Virtual LEDs\"?"
+ },
+ "en/tab9faq1.html": {
+  "target": "en/What_is_the_difference_between_Sound_Reactive_and_Audio_Reactive_WLED.html",
+  "method": "title",
+  "oldTitle": "What is the difference between Sound Reactive and Audio Reactive WLED?"
+ },
+ "en/tab9faq2.html": {
+  "target": "en/What_microphones_can_I_use_for_Sound_Reactive_WLED.html",
+  "method": "title",
+  "oldTitle": "What microphones can I use for Sound Reactive WLED?"
+ },
+ "en/tab9faq3.html": {
+  "target": "en/Can_a_line_out_or_headphone_signal_be_used_as_a_source_for_Sound_Reactive_WLED.html",
+  "method": "title",
+  "oldTitle": "Can a line-out or headphone signal be used as a source for Sound Reactive WLED?"
+ },
+ "en/tab9faq4.html": {
+  "target": "en/How_to_use_PC_as_music_source_for_Sound_Reactive_WLED.html",
+  "method": "title",
+  "oldTitle": "How to use PC as music source for Sound Reactive WLED?"
+ }
+}

@@ -1,0 +1,15 @@
+dist
+node_modules
+package-lock.json
+test-results
+playwright-report
+index.html
+.lighthouseci
+build
+.react-router
+data/legacy-snapshot.json
+data/legacy-urls.json
+data/stale-redirects.json
+content
+public/google*.html
+.lighthouseci-mobile

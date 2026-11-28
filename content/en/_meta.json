@@ -1,0 +1,29 @@
+{
+  "title": "WLED FAQ",
+  "subtitle": "Unofficial documentation/FAQ",
+  "categories": {
+    "first-steps": "First steps",
+    "controller": "Controller",
+    "led-strips": "LED strips",
+    "wiring": "Wiring",
+    "software": "WLED software",
+    "settings-2d": "Settings and 2D matrix",
+    "presets-playlists": "Presets and playlists",
+    "sync": "Sync and virtual LEDs",
+    "sound-reactive": "Sound reactive (audio)",
+    "known-issues": "Known issues"
+  },
+  "description": "Unofficial WLED FAQ: answers on getting started, controllers, LED strips, wiring, settings, presets, sync and sound reactive effects.",
+  "descriptions": {
+    "first-steps": "Getting started with WLED: what you need, which file to flash, the WLED AP password, finding the IP address and common mistakes.",
+    "controller": "Questions about the WLED controller: microcontrollers, LED count, level shifters, resistors, buttons, motion sensors, remotes, Ethernet and GPIOs.",
+    "led-strips": "LED strips for WLED: supported types, brightness, color quality, efficiency, 12 V and 24 V, WS2814, backup data line and analog strips.",
+    "wiring": "Wiring WLED projects: wire gauge, choosing the right fuses and power injection for long LED strips.",
+    "software": "The WLED software: forks, the update to 16.0, usermods, segments, effect icons, backups, protection, Alexa, Home Assistant and remote access.",
+    "settings-2d": "WLED settings and 2D: LED matrices, mapping, images and scrolling text, HUB75 panels and the color or effect at startup.",
+    "presets-playlists": "Presets and playlists in WLED: what they are, examples of API commands in presets and running presets on a schedule.",
+    "sync": "Synchronizing and controlling several WLED controllers: UDP sync, virtual LEDs, E1.31 (sACN), Art-Net, DDP and DMX.",
+    "sound-reactive": "Sound reactive effects with WLED: Sound Reactive vs. Audioreactive, suitable microphones, INMP441, line-out signals and a PC as music source.",
+    "known-issues": "Known WLED issues and how to solve them: Wi-Fi dropouts, boot loops and changed colors after the update to 16.0."
+  }
+}

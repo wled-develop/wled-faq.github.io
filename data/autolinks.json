@@ -1,0 +1,38 @@
+{
+  "$comment": "Central link map (FAQ-06): replaces the .replace() chain of the legacy build.py. Terms are linked in answer text outside existing links, longest term first. text replaces the visible term. Shop links are no longer automatic: answers link products explicitly, at most one per answer (2026-11-27, docs/faq-aenderungen.md).",
+  "links": [
+    {
+      "term": "WLED Compile Helper",
+      "url": "https://wled-compile.github.io",
+      "text": "WLED Online Compiler"
+    },
+    {
+      "term": "WLED Calculator",
+      "url": "https://wled-calculator.github.io"
+    },
+    {
+      "term": "WLED Installer",
+      "url": "https://wled-install.github.io"
+    },
+    {
+      "term": "LED FX",
+      "url": "https://github.com/LedFx/LedFx"
+    },
+    {
+      "term": "xLights",
+      "url": "https://xlights.org/"
+    },
+    {
+      "term": "WLED-калькулятора",
+      "url": "https://wled-calculator.github.io"
+    },
+    {
+      "term": "WLED-калькулятор",
+      "url": "https://wled-calculator.github.io"
+    },
+    {
+      "term": "WLED Калькулятор",
+      "url": "https://wled-calculator.github.io"
+    }
+  ]
+}

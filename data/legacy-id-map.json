@@ -1,0 +1,131 @@
+{
+  "categories": [
+    "first-steps",
+    "controller",
+    "led-strips",
+    "wiring",
+    "software",
+    "settings-2d",
+    "presets-playlists",
+    "sync",
+    "sound-reactive",
+    "known-issues"
+  ],
+  "languages": {
+    "de": [
+      ["common-mistakes", "ap-password", "wrong-wifi-password", "what-do-i-need"],
+      [
+        "supported-mcus",
+        "max-leds",
+        "levelshifter-needed",
+        "levelshifter-recommended",
+        "data-resistor",
+        "ready-made-vs-diy",
+        "button",
+        "button-count",
+        "pir-sensor",
+        "remote-control",
+        "ethernet"
+      ],
+      [
+        "strip-types",
+        "brightest-leds",
+        "best-color-quality",
+        "highest-efficiency",
+        "analog-strips",
+        "ws2814",
+        "addressable-12v-24v",
+        "clock-signal",
+        "backup-data-line"
+      ],
+      ["cable-cross-section", "fuse-needed", "power-injection", "fuse-overcurrent", "fuse-selection"],
+      ["forks", "usermod", "segment", "effect-icons", "internet-control", "alexa"],
+      ["boot-preset", "mapping", "2d-matrix", "matrix-image", "matrix-scrolling-text"],
+      ["preset", "preset-api-examples", "playlist"],
+      ["udp-sync", "virtual-leds"],
+      ["sound-vs-audio-reactive", "microphones", "inmp441", "line-in", "pc-music-source"],
+      ["esp32-reboots", "flickering-0150"]
+    ],
+    "en": [
+      ["common-mistakes", "ap-password", "wrong-wifi-password", "what-do-i-need"],
+      [
+        "supported-mcus",
+        "max-leds",
+        "levelshifter-needed",
+        "levelshifter-recommended",
+        "data-resistor",
+        "ready-made-vs-diy",
+        "button",
+        "button-count",
+        "pir-sensor",
+        "remote-control",
+        "ethernet"
+      ],
+      [
+        "strip-types",
+        "brightest-leds",
+        "best-color-quality",
+        "highest-efficiency",
+        "analog-strips",
+        "ws2814",
+        "clock-signal",
+        "backup-data-line"
+      ],
+      ["cable-cross-section", "fuse-needed", "power-injection", "fuse-overcurrent", "fuse-selection"],
+      ["forks", "usermod", "segment", "effect-icons", "internet-control", "alexa"],
+      ["boot-preset", "mapping", "2d-matrix", "matrix-image", "matrix-scrolling-text"],
+      ["preset", "preset-api-examples", "playlist"],
+      ["udp-sync", "virtual-leds"],
+      ["sound-vs-audio-reactive", "microphones", "inmp441", "line-in", "pc-music-source"],
+      ["esp32-reboots", "flickering-0150"]
+    ],
+    "ru": [
+      ["common-mistakes", "ap-password", "wrong-wifi-password", "what-do-i-need"],
+      [
+        "supported-mcus",
+        "max-leds",
+        "levelshifter-needed",
+        "levelshifter-recommended",
+        "data-resistor",
+        "ready-made-vs-diy",
+        "button",
+        "button-count",
+        "pir-sensor",
+        "remote-control",
+        "ethernet"
+      ],
+      ["strip-types", "analog-strips", "ws2814", "clock-signal"],
+      ["cable-cross-section", "fuse-needed", "power-injection", "fuse-overcurrent", "fuse-selection"],
+      ["forks", "usermod", "segment", "effect-icons", "internet-control", "alexa"],
+      ["boot-preset", "mapping"],
+      ["preset", "preset-api-examples", "playlist"],
+      ["udp-sync", "virtual-leds"],
+      ["sound-vs-audio-reactive", "microphones", "line-in", "pc-music-source"],
+      []
+    ],
+    "ua": [
+      ["common-mistakes", "ap-password", "wrong-wifi-password"],
+      [
+        "supported-mcus",
+        "max-leds",
+        "levelshifter-needed",
+        "levelshifter-recommended",
+        "data-resistor",
+        "ready-made-vs-diy",
+        "button",
+        "button-count",
+        "pir-sensor",
+        "remote-control",
+        "ethernet"
+      ],
+      ["strip-types", "analog-strips", "ws2814", "addressable-12v-24v", "clock-signal"],
+      ["cable-cross-section", "fuse-needed", "power-injection", "fuse-overcurrent", "fuse-selection"],
+      ["forks", "usermod", "segment", "effect-icons", "internet-control", "alexa"],
+      ["boot-preset", "mapping"],
+      ["preset", "preset-api-examples", "playlist"],
+      ["udp-sync", "virtual-leds"],
+      ["sound-vs-audio-reactive", "microphones", "line-in", "pc-music-source"],
+      []
+    ]
+  }
+}

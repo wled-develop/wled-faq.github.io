@@ -1,0 +1,338 @@
+// FAQ page styles on top of the shared tokens (Bootstrap 5.3 CSS variables, dark mode via data-bs-theme).
+
+:root {
+  --faq-on-primary: #fff;
+}
+// the dark primary is a light blue: dark text keeps 4.5:1 (same as .btn-primary in shared.scss)
+[data-bs-theme='dark'] {
+  --faq-on-primary: #0a1630;
+}
+
+.faq-main {
+  padding-top: 1rem;
+}
+
+.faq-hero {
+  max-width: 52rem;
+  .wled-rainbow {
+    margin-bottom: 0.25rem;
+  }
+}
+
+.faq-home:hover .wled-rainbow,
+.faq-home:focus-visible .wled-rainbow {
+  text-decoration: underline;
+  text-decoration-color: var(--bs-border-color);
+}
+
+.faq-search {
+  position: relative;
+  .faq-search-results {
+    max-height: 70vh;
+    overflow-y: auto;
+    li + li {
+      border-top: 1px solid var(--bs-border-color);
+    }
+    a:hover,
+    a:focus-visible {
+      background: var(--bs-tertiary-bg);
+    }
+  }
+}
+
+// categories: sidebar from lg, a horizontally scrollable row on smaller screens
+.faq-cat-list {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  margin: 0;
+  scrollbar-width: thin;
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    white-space: nowrap;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--bs-border-color);
+    border-radius: 2rem;
+    text-decoration: none;
+    color: var(--bs-body-color);
+    min-height: 2.25rem;
+    &:hover {
+      background: var(--bs-tertiary-bg);
+    }
+    &.active,
+    &[aria-current='page'] {
+      background: var(--bs-primary);
+      border-color: var(--bs-primary);
+      color: var(--faq-on-primary);
+      .faq-count {
+        color: var(--faq-on-primary);
+        background: transparent;
+        border: 1px solid currentColor;
+      }
+    }
+  }
+  .faq-count {
+    font-size: 0.75rem;
+    padding: 0 0.4rem;
+    border-radius: 1rem;
+    background: var(--bs-secondary-bg);
+    color: var(--bs-secondary-color);
+  }
+}
+
+@media (min-width: 992px) {
+  .faq-cats {
+    position: sticky;
+    top: 1rem;
+    align-self: flex-start;
+    max-height: calc(100vh - 2rem);
+    overflow-y: auto;
+  }
+  .faq-cat-list {
+    flex-direction: column;
+    overflow-x: visible;
+    gap: 0.15rem;
+    a {
+      display: flex;
+      justify-content: space-between;
+      white-space: normal;
+      border: 0;
+      border-radius: 0.375rem;
+      padding: 0.4rem 0.6rem;
+    }
+  }
+}
+
+.faq-content {
+  min-width: 0;
+}
+
+.faq-questions {
+  li {
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--bs-border-color-translucent);
+  }
+  &.with-description li {
+    padding: 0.8rem 0;
+  }
+  a {
+    font-weight: 500;
+  }
+}
+
+.faq-overview {
+  .faq-section h2 a {
+    text-decoration: none;
+    color: var(--bs-body-color);
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+// answers: comfortable line length and spacing (readability on all screens)
+.faq-answer {
+  max-width: 46rem;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  p,
+  ul,
+  ol {
+    margin-bottom: 1rem;
+  }
+  li + li {
+    margin-top: 0.5rem;
+  }
+  .faq-picture {
+    display: block;
+    margin: 0.75rem 0 1.25rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--bs-border-color);
+    background: #fff; // screenshots and schematics are drawn on white
+  }
+  .table-responsive {
+    margin: 1rem 0 1.5rem;
+  }
+  table {
+    font-size: 0.9375rem;
+    overflow-wrap: normal;
+  }
+  code {
+    overflow-wrap: anywhere;
+  }
+}
+
+.faq-prevnext {
+  a {
+    max-width: 48%;
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--bs-border-color);
+    border-radius: 0.5rem;
+    &:hover {
+      background: var(--bs-tertiary-bg);
+    }
+  }
+  @media (max-width: 575.98px) {
+    a {
+      max-width: 100%;
+      width: 100%;
+    }
+  }
+}
+
+.faq-help {
+  max-width: 46rem;
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--bs-tertiary-bg);
+  border: 1px solid var(--bs-border-color);
+}
+
+.faq-untranslated {
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--bs-info-border-subtle);
+  background: var(--bs-info-bg-subtle);
+  border-radius: 0.25rem;
+}
+
+.breadcrumb {
+  flex-wrap: wrap;
+}
+
+// question and category pages on phones: answer first (U-03)
+@media (max-width: 991.98px) {
+  .faq-compact {
+    .faq-subtitle {
+      display: none;
+    }
+    .faq-hero .wled-rainbow {
+      font-size: 1.5rem;
+    }
+    .faq-search-label {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+    .faq-search .form-control-lg {
+      font-size: 1rem;
+      padding: 0.45rem 0.75rem;
+    }
+  }
+}
+
+// headings receive focus after client-side navigation; no outline for programmatic focus
+main h1[tabindex='-1']:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.faq-checked {
+  display: inline-block;
+  font-size: 0.8125rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 1rem;
+  border: 1px solid var(--bs-border-color);
+  background: var(--bs-tertiary-bg);
+  color: var(--bs-body-color);
+}
+
+.faq-figure {
+  margin: 0.75rem 0 1.25rem;
+  .faq-picture {
+    margin: 0;
+  }
+  .faq-zoom {
+    display: inline-block;
+    cursor: zoom-in;
+  }
+  .faq-note {
+    margin-top: 0.4rem;
+    font-size: 0.875rem;
+    color: var(--bs-secondary-color);
+    border-left: 3px solid var(--bs-warning-border-subtle);
+    padding-left: 0.6rem;
+  }
+}
+
+// API example table: commands in monospace, description column keeps a readable width (U-04)
+.faq-answer .table {
+  td:nth-child(-n + 2) {
+    font-family: var(--bs-font-monospace);
+    font-size: 0.8125rem;
+    white-space: nowrap;
+  }
+  td:nth-child(3),
+  th:nth-child(3) {
+    min-width: 14rem;
+  }
+}
+.faq-answer .table-responsive:focus-visible {
+  outline: 2px solid var(--bs-primary);
+  outline-offset: 2px;
+}
+
+// overview: columns instead of a grid, no large gaps between categories (U-08)
+.faq-overview {
+  display: block;
+  column-gap: 2.5rem;
+  @media (min-width: 1200px) {
+    columns: 2;
+  }
+  .faq-section {
+    break-inside: avoid;
+    margin-bottom: 2rem;
+  }
+}
+
+// API example table on phones: one card per row (HTTP, JSON, description stacked), U-04
+@media (max-width: 575.98px) {
+  .faq-answer .table {
+    thead {
+      display: none;
+    }
+    tbody,
+    tr,
+    td {
+      display: block;
+      width: 100%;
+    }
+    tr {
+      border: 1px solid var(--bs-border-color);
+      border-radius: 0.5rem;
+      margin-bottom: 0.75rem;
+      padding: 0.5rem 0.75rem;
+    }
+    td {
+      border: 0;
+      padding: 0.15rem 0;
+      min-width: 0 !important;
+    }
+    td:nth-child(-n + 2) {
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+    td:nth-child(1):not(:empty)::before {
+      content: 'HTTP API: ';
+      font-family: var(--bs-body-font-family);
+      color: var(--bs-secondary-color);
+    }
+    td:nth-child(2):not(:empty)::before {
+      content: 'JSON API: ';
+      font-family: var(--bs-body-font-family);
+      color: var(--bs-secondary-color);
+    }
+    td:nth-child(3) {
+      margin-top: 0.25rem;
+    }
+  }
+}

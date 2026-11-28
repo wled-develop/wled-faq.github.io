@@ -1,0 +1,308 @@
+{
+  "pic1": {
+    "de": "Schaltplan: Pegelwandler SN74AHCT125 mit einem Ausgang. GPIO an Eingang 1A, Ausgang 1Y über 62–100 Ohm zur Datenleitung, 5 V an Pin 14, 100-nF-Kondensator zwischen 5 V und GND, ungenutzte Enable-Eingänge an 5 V.",
+    "en": "Schematic: SN74AHCT125 level shifter with one output. GPIO to input 1A, output 1Y through 62–100 ohms to the data line, 5 V to pin 14, 100 nF capacitor between 5 V and GND, unused enable inputs tied to 5 V.",
+    "ru": "Схема: преобразователь уровня SN74AHCT125 с одним выходом. GPIO на вход 1A, выход 1Y через 62–100 Ом на линию данных, 5 В на вывод 14, конденсатор 100 нФ между 5 В и GND.",
+    "ua": "Схема: перетворювач рівня SN74AHCT125 з одним виходом. GPIO на вхід 1A, вихід 1Y через 62–100 Ом на лінію даних, 5 В на вивід 14, конденсатор 100 нФ між 5 В і GND."
+  },
+  "pic2": {
+    "de": "Schaltplan: Pegelwandler SN74AHCT125 mit zwei Ausgängen. Zwei GPIOs an die Eingänge 1A und 2A, die Ausgänge über je 62–100 Ohm zu DATA und DATA2.",
+    "en": "Schematic: SN74AHCT125 level shifter with two outputs. Two GPIOs to inputs 1A and 2A, the outputs through 62–100 ohms each to DATA and DATA2.",
+    "ru": "Схема: преобразователь уровня SN74AHCT125 с двумя выходами. Два GPIO на входы 1A и 2A, выходы через 62–100 Ом на DATA и DATA2.",
+    "ua": "Схема: перетворювач рівня SN74AHCT125 з двома виходами. Два GPIO на входи 1A і 2A, виходи через 62–100 Ом на DATA і DATA2."
+  },
+  "pic3": {
+    "de": "Schaltplan: Pegelwandler-Platine TXS0108 mit einem Ausgang. 3,3 V an VA, 5 V an VB, GPIO an A1, B1 über 62–100 Ohm zur Datenleitung, ungenutzte Eingänge an GND.",
+    "en": "Schematic: TXS0108 level shifter board with one output. 3.3 V to VA, 5 V to VB, GPIO to A1, B1 through 62–100 ohms to the data line, unused inputs to GND.",
+    "ru": "Схема: плата преобразователя уровня TXS0108 с одним выходом. 3,3 В на VA, 5 В на VB, GPIO на A1, B1 через 62–100 Ом на линию данных.",
+    "ua": "Схема: плата перетворювача рівня TXS0108 з одним виходом. 3,3 В на VA, 5 В на VB, GPIO на A1, B1 через 62–100 Ом на лінію даних."
+  },
+  "pic4": {
+    "de": "Zwei LED-Streifen, jeweils am Anfang angeschlossen: Die Datenleitung vom Controller geht an den Eingang (DI), die Pfeile auf dem Streifen zeigen vom Anschluss weg.",
+    "en": "Two LED strips, each connected at the start: the data line from the controller goes to the input (DI); the arrows on the strip point away from the connection.",
+    "ru": "Две светодиодные ленты, подключённые с начала: линия данных от контроллера идёт на вход (DI), стрелки на ленте направлены от места подключения.",
+    "ua": "Дві світлодіодні стрічки, підключені з початку: лінія даних від контролера йде на вхід (DI), стрілки на стрічці спрямовані від місця підключення."
+  },
+  "pic5": {
+    "de": "LED-Einstellungen von WLED mit hervorgehobenem Feld „GPIO: 16“ und daneben ein ABC! WLED Controller, auf dem die Datenpins aufgedruckt sind.",
+    "en": "WLED LED settings with the field \"GPIO: 16\" highlighted, next to an ABC! WLED controller with the data pins printed on the board.",
+    "ru": "Настройки LED в WLED с выделенным полем «GPIO: 16», рядом контроллер ABC! WLED с напечатанными на плате выводами данных.",
+    "ua": "Налаштування LED у WLED з виділеним полем «GPIO: 16», поруч контролер ABC! WLED з надрукованими на платі виводами даних."
+  },
+  "pic6": {
+    "de": "WLED 16, „LED setup“: 300 LEDs, automatischer Helligkeitsbegrenzer aktiviert, „Maximum PSU Current“ 850 mA und „Use per-output limiter“ (hervorgehoben).",
+    "en": "WLED 16, \"LED setup\": 300 LEDs, automatic brightness limiter enabled, \"Maximum PSU Current\" 850 mA and \"Use per-output limiter\" (highlighted).",
+    "ru": "WLED 16, «LED setup»: 300 светодиодов, автоматический ограничитель яркости включён, «Maximum PSU Current» 850 мА и «Use per-output limiter» (выделено).",
+    "ua": "WLED 16, «LED setup»: 300 світлодіодів, автоматичний обмежувач яскравості увімкнено, «Maximum PSU Current» 850 мА і «Use per-output limiter» (виділено)."
+  },
+  "pic7": {
+    "de": "LED-Einstellungen von WLED mit hervorgehobenem LED-Typ „SK6812 RGBW“, Farbreihenfolge „GRB“, Start 0 und Länge 30.",
+    "en": "WLED LED settings with the LED type \"SK6812 RGBW\", color order \"GRB\", start 0 and length 30 highlighted.",
+    "ru": "Настройки LED в WLED: выделены тип «SK6812 RGBW», порядок цветов «GRB», начало 0 и длина 30.",
+    "ua": "Налаштування LED у WLED: виділено тип «SK6812 RGBW», порядок кольорів «GRB», початок 0 і довжина 30."
+  },
+  "pic8": {
+    "de": "WLED-Einstellungen „Configure Access Point“ mit dem Namen WLED-AP, verborgenem Passwort, WLAN-Kanal 1 und „AP opens: No connection after boot“.",
+    "en": "WLED \"Configure Access Point\" settings with the name WLED-AP, hidden password, Wi-Fi channel 1 and \"AP opens: No connection after boot\".",
+    "ru": "Настройки WLED «Configure Access Point»: имя WLED-AP, скрытый пароль, канал WLAN 1 и «AP opens: No connection after boot».",
+    "ua": "Налаштування WLED «Configure Access Point»: ім'я WLED-AP, прихований пароль, канал WLAN 1 і «AP opens: No connection after boot»."
+  },
+  "pic9": {
+    "de": "WLED 16, „Configure Access Point“: Liste „AP opens“ mit den Optionen „No connection after boot“, „Disconnected“, „Always“, „Never (not recommended)“ und „Temporary (no connection after boot)“.",
+    "en": "WLED 16, \"Configure Access Point\": the \"AP opens\" list with the options \"No connection after boot\", \"Disconnected\", \"Always\", \"Never (not recommended)\" and \"Temporary (no connection after boot)\".",
+    "ru": "WLED 16, «Configure Access Point»: список «AP opens» с вариантами «No connection after boot», «Disconnected», «Always», «Never (not recommended)» и «Temporary (no connection after boot)».",
+    "ua": "WLED 16, «Configure Access Point»: список «AP opens» з варіантами «No connection after boot», «Disconnected», «Always», «Never (not recommended)» і «Temporary (no connection after boot)»."
+  },
+  "pic10": {
+    "de": "Einfacher Testaufbau: Netzteil 5 V an einen 5-V-LED-Streifen und an ein ESP8266-Board, Datenleitung von D4 (GPIO2) zum Streifen. Nur zum Ausprobieren, ohne Schutzmaßnahmen.",
+    "en": "Simple test setup: 5 V power supply to a 5 V LED strip and an ESP8266 board, data line from D4 (GPIO2) to the strip. For trying out only, without safety measures.",
+    "ru": "Простая тестовая схема: блок питания 5 В к ленте 5 В и плате ESP8266, линия данных с D4 (GPIO2) на ленту. Только для пробы, без защитных мер.",
+    "ua": "Проста тестова схема: блок живлення 5 В до стрічки 5 В і плати ESP8266, лінія даних з D4 (GPIO2) на стрічку. Лише для проби, без захисних заходів."
+  },
+  "pic11": {
+    "de": "Erweiterter Aufbau: Netzteil mit drei Sicherungen für mehrere Einspeisepunkte eines LED-Streifens im Aluprofil, dazu Spannungswandler, ESP, Pegelwandler und Widerstand bzw. EMV-Filter, wie sie in fertigen Controllern stecken.",
+    "en": "Advanced setup: power supply with three fuses feeding several injection points of an LED strip in an aluminium profile, plus voltage converter, ESP, level shifter and resistor or EMC filter as built into ready-made controllers.",
+    "ru": "Расширенная схема: блок питания с тремя предохранителями для нескольких точек питания ленты в алюминиевом профиле, а также преобразователь напряжения, ESP, преобразователь уровня и резистор или фильтр ЭМС.",
+    "ua": "Розширена схема: блок живлення з трьома запобіжниками для кількох точок живлення стрічки в алюмінієвому профілі, а також перетворювач напруги, ESP, перетворювач рівня та резистор або фільтр ЕМС."
+  },
+  "pic12": {
+    "de": "Taster zwischen D3 (GPIO0) eines ESP8266 und GND; daneben WLED 16: Button 0 mit GPIO 0 als „Pushbutton“ und unter „Button Action Presets“ Preset 1 für „Short press“.",
+    "en": "Button between D3 (GPIO0) of an ESP8266 and GND; next to it WLED 16: button 0 on GPIO 0 as \"Pushbutton\" and preset 1 for \"Short press\" under \"Button Action Presets\".",
+    "ru": "Кнопка между D3 (GPIO0) ESP8266 и GND; рядом WLED 16: Button 0 на GPIO 0 как «Pushbutton» и в «Button Action Presets» пресет 1 для «Short press».",
+    "ua": "Кнопка між D3 (GPIO0) ESP8266 і GND; поруч WLED 16: Button 0 на GPIO 0 як «Pushbutton» і в «Button Action Presets» пресет 1 для «Short press»."
+  },
+  "pic13": {
+    "de": "Anschluss eines IR-Empfängers an ein ESP8266-Board, links Typ TSOP38238, rechts Modul KY-022: IR-Daten an D2, GND an GND, 3,3 V an 3V3.",
+    "en": "Connecting an IR receiver to an ESP8266 board, left type TSOP38238, right module KY-022: IR data to D2, GND to GND, 3.3 V to 3V3.",
+    "ru": "Подключение ИК-приёмника к плате ESP8266: слева TSOP38238, справа модуль KY-022. ИК-данные на D2, GND на GND, 3,3 В на 3V3.",
+    "ua": "Підключення ІЧ-приймача до плати ESP8266: ліворуч TSOP38238, праворуч модуль KY-022. ІЧ-дані на D2, GND на GND, 3,3 В на 3V3."
+  },
+  "pic14": {
+    "de": "Fernbedienung WiZmote neben der älteren WLED-Einstellung „Wireless Remote“ mit den Feldern „Hardware MAC“ und „Last Seen“ (in WLED 16 ersetzt durch „ESP-NOW Wireless“).",
+    "en": "WiZmote remote next to the older WLED setting \"Wireless Remote\" with the fields \"Hardware MAC\" and \"Last Seen\" (replaced by \"ESP-NOW Wireless\" in WLED 16).",
+    "ru": "Пульт WiZmote рядом со старой настройкой WLED «Wireless Remote» с полями «Hardware MAC» и «Last Seen» (в WLED 16 заменено на «ESP-NOW Wireless»).",
+    "ua": "Пульт WiZmote поруч зі старим налаштуванням WLED «Wireless Remote» з полями «Hardware MAC» і «Last Seen» (у WLED 16 замінено на «ESP-NOW Wireless»)."
+  },
+  "pic15": {
+    "de": "12-V-LED-Streifen: Je drei LEDs bilden eine gemeinsam angesteuerte Gruppe; nur an den markierten Trennstellen darf geschnitten werden.",
+    "en": "12 V LED strip: every three LEDs form a group that is controlled together; the strip may only be cut at the marked separation points.",
+    "ru": "Светодиодная лента 12 В: каждые три светодиода образуют группу, которая управляется вместе; резать можно только в отмеченных местах.",
+    "ua": "Світлодіодна стрічка 12 В: кожні три світлодіоди утворюють групу, якою керують разом; різати можна лише в позначених місцях."
+  },
+  "pic16": {
+    "de": "Langer LED-Streifen mit drei Einspeisepunkten: Das Netzteil versorgt Anfang, Mitte und Ende über je eine eigene Sicherung.",
+    "en": "Long LED strip with three injection points: the power supply feeds start, middle and end, each through its own fuse.",
+    "ru": "Длинная лента с тремя точками питания: блок питания подаёт питание в начало, середину и конец, каждую через свой предохранитель.",
+    "ua": "Довга стрічка з трьома точками живлення: блок живлення живить початок, середину й кінець, кожну через окремий запобіжник."
+  },
+  "pic17": {
+    "de": "Segmente in der WLED-Oberfläche: Segment 0 mit Start, Stopp, Gruppierung, Abstand und den Optionen „Reverse direction“ und „Mirror effect“; über „Add segment“ wird ein weiteres Segment angelegt.",
+    "en": "Segments in the WLED interface: segment 0 with start, stop, grouping, spacing and the options \"Reverse direction\" and \"Mirror effect\"; \"Add segment\" creates another segment.",
+    "ru": "Сегменты в интерфейсе WLED: сегмент 0 с началом, концом, группировкой, интервалом и опциями «Reverse direction» и «Mirror effect»; кнопка «Add segment» добавляет сегмент.",
+    "ua": "Сегменти в інтерфейсі WLED: сегмент 0 з початком, кінцем, групуванням, інтервалом і опціями «Reverse direction» та «Mirror effect»; кнопка «Add segment» додає сегмент."
+  },
+  "pic18": {
+    "de": "Effektliste in WLED mit Symbolen hinter den Namen: Palette, Noten für Audio-Effekte, Matrix-Symbol für 2D und Punkte für 0D/1D, z. B. bei „Gravcentric“, „Halloween Eyes“ und „Heartbeat“.",
+    "en": "WLED effect list with icons after the names: palette, notes for audio effects, matrix icon for 2D and dots for 0D/1D, e.g. for \"Gravcentric\", \"Halloween Eyes\" and \"Heartbeat\".",
+    "ru": "Список эффектов WLED со значками после названий: палитра, ноты для аудиоэффектов, значок матрицы для 2D и точки для 0D/1D.",
+    "ua": "Список ефектів WLED зі значками після назв: палітра, ноти для аудіоефектів, значок матриці для 2D і крапки для 0D/1D."
+  },
+  "pic19": {
+    "de": "WLED-Einstellung „Alexa Voice Assistant“ mit „Emulate Alexa device“, dem Namen „Light“ und „Also emulate devices to call the first 0 presets“.",
+    "en": "WLED setting \"Alexa Voice Assistant\" with \"Emulate Alexa device\", the name \"Light\" and \"Also emulate devices to call the first 0 presets\".",
+    "ru": "Настройка WLED «Alexa Voice Assistant» с «Emulate Alexa device», именем «Light» и «Also emulate devices to call the first 0 presets».",
+    "ua": "Налаштування WLED «Alexa Voice Assistant» з «Emulate Alexa device», ім'ям «Light» і «Also emulate devices to call the first 0 presets»."
+  },
+  "pic20": {
+    "de": "WLED 16 in zwei Schritten: „+ Preset“, im Dialog „Apply at boot“ anhaken und unter ID 1 speichern; alternativ unter „Power up“ bei „Apply preset … at boot“ die 1 eintragen.",
+    "en": "WLED 16 in two steps: \"+ Preset\", tick \"Apply at boot\" in the dialog and save as ID 1; alternatively enter 1 at \"Apply preset … at boot\" under \"Power up\".",
+    "ru": "WLED 16 в два шага: «+ Preset», в окне отметить «Apply at boot» и сохранить под ID 1; либо ввести 1 в «Apply preset … at boot» в блоке «Power up».",
+    "ua": "WLED 16 у два кроки: «+ Preset», у вікні позначити «Apply at boot» і зберегти під ID 1; або ввести 1 у «Apply preset … at boot» у блоці «Power up»."
+  },
+  "pic21": {
+    "de": "Preset „CallLedmap1“: alle Häkchen entfernen und als API-Befehl {\"on\":true,\"ledmap\":1} eintragen, dann unter ID 1 speichern.",
+    "en": "Preset \"CallLedmap1\": uncheck all options and enter {\"on\":true,\"ledmap\":1} as API command, then save as ID 1.",
+    "ru": "Пресет «CallLedmap1»: снять все галочки, ввести команду API {\"on\":true,\"ledmap\":1} и сохранить под ID 1.",
+    "ua": "Пресет «CallLedmap1»: зняти всі позначки, ввести команду API {\"on\":true,\"ledmap\":1} і зберегти під ID 1."
+  },
+  "pic22": {
+    "de": "Datei-Editor von WLED 16 unter http://<IP>/edit mit den Dateien cfg.json, ledmap1.json und presets.json; ledmap1.json ist geöffnet und automatisch formatiert.",
+    "en": "WLED 16 file editor at http://<IP>/edit with the files cfg.json, ledmap1.json and presets.json; ledmap1.json is open and formatted automatically.",
+    "ru": "Файловый редактор WLED 16 по адресу http://<IP>/edit с файлами cfg.json, ledmap1.json и presets.json; ledmap1.json открыт и автоматически отформатирован.",
+    "ua": "Файловий редактор WLED 16 за адресою http://<IP>/edit з файлами cfg.json, ledmap1.json і presets.json; ledmap1.json відкрито й автоматично відформатовано."
+  },
+  "pic23": {
+    "de": "Playlist anlegen: „+ Playlist“, dann Presets mit Dauer und Übergangszeit hinzufügen, optional „Shuffle“ und „Repeat indefinitely“, unter einer ID speichern.",
+    "en": "Creating a playlist: \"+ Playlist\", then add presets with duration and transition time, optionally \"Shuffle\" and \"Repeat indefinitely\", save under an ID.",
+    "ru": "Создание плейлиста: «+ Playlist», затем добавить пресеты с длительностью и временем перехода, при желании «Shuffle» и «Repeat indefinitely», сохранить под ID.",
+    "ua": "Створення плейлиста: «+ Playlist», потім додати пресети з тривалістю та часом переходу, за бажанням «Shuffle» і «Repeat indefinitely», зберегти під ID."
+  },
+  "pic24": {
+    "de": "Sync-Einstellungen von WLED (UDP-Port 21324, Sync-Gruppen 1–8 für Senden und Empfangen) und der Knopf „Sync“ in der Hauptoberfläche.",
+    "en": "WLED sync settings (UDP port 21324, sync groups 1–8 for sending and receiving) and the \"Sync\" button in the main interface.",
+    "ru": "Настройки синхронизации WLED (порт UDP 21324, группы синхронизации 1–8 для отправки и приёма) и кнопка «Sync» в главном интерфейсе.",
+    "ua": "Налаштування синхронізації WLED (порт UDP 21324, групи синхронізації 1–8 для надсилання й приймання) і кнопка «Sync» у головному інтерфейсі."
+  },
+  "pic25": {
+    "de": "Virtuelle LEDs: mit „+“ einen zweiten Ausgang vom Typ „DDP RGB (network)“ mit Start 30, Länge 30 und der IP-Adresse des zweiten Controllers anlegen; danach 60 LEDs, davon 30 physisch.",
+    "en": "Virtual LEDs: use \"+\" to add a second output of type \"DDP RGB (network)\" with start 30, length 30 and the IP address of the second controller; afterwards 60 LEDs, 30 of them physical.",
+    "ru": "Виртуальные светодиоды: кнопкой «+» добавить второй выход типа «DDP RGB (network)» с началом 30, длиной 30 и IP-адресом второго контроллера; итого 60 светодиодов, из них 30 физических.",
+    "ua": "Віртуальні світлодіоди: кнопкою «+» додати другий вихід типу «DDP RGB (network)» з початком 30, довжиною 30 та IP-адресою другого контролера; разом 60 світлодіодів, з них 30 фізичних."
+  },
+  "pic27": {
+    "de": "Digitales I2S-Mikrofon INMP441 an einem ESP32 D1 mini mit den Pin-Einstellungen „Generic I2S“, SD 26, WS 5, SCK 21. SD darf jeder GPIO sein, WS und SCK ein GPIO unter 34.",
+    "en": "Digital I2S microphone INMP441 on an ESP32 D1 mini with the pin settings \"Generic I2S\", SD 26, WS 5, SCK 21. SD can be any GPIO, WS and SCK any GPIO below 34.",
+    "ru": "Цифровой микрофон I2S INMP441 на ESP32 D1 mini с настройками «Generic I2S», SD 26, WS 5, SCK 21. SD может быть любым GPIO, WS и SCK — GPIO ниже 34.",
+    "ua": "Цифровий мікрофон I2S INMP441 на ESP32 D1 mini з налаштуваннями «Generic I2S», SD 26, WS 5, SCK 21. SD може бути будь-яким GPIO, WS і SCK — GPIO нижче 34."
+  },
+  "pic28": {
+    "de": "Schaltung für einen analogen Line-In: Klinkenbuchse mit 680-Ohm-Widerständen, zwei Kondensatoren ≥100 nF und einem Spannungsteiler aus zwei Widerständen 100 kOhm bis 1 MOhm; gezeigt an A0 eines ESP8266, heute an GPIO36 eines klassischen ESP32 anschließen.",
+    "en": "Circuit for an analog line-in: jack socket with 680-ohm resistors, two capacitors ≥100 nF and a voltage divider of two 100 kohm to 1 Mohm resistors; shown on A0 of an ESP8266, today connect it to GPIO36 of a classic ESP32.",
+    "ru": "Схема аналогового линейного входа: гнездо с резисторами 680 Ом, два конденсатора ≥100 нФ и делитель из двух резисторов 100 кОм–1 МОм; показано на A0 ESP8266, сегодня подключать к GPIO36 классического ESP32.",
+    "ua": "Схема аналогового лінійного входу: гніздо з резисторами 680 Ом, два конденсатори ≥100 нФ і дільник із двох резисторів 100 кОм–1 МОм; показано на A0 ESP8266, сьогодні підключати до GPIO36 класичного ESP32."
+  },
+  "pic29": {
+    "de": "Einfacher Aufbau für einen analogen 12-V-RGB-Streifen: drei MOSFETs (z. B. IRLZ44N) mit 10-kOhm-Widerständen an drei GPIOs eines ESP8266, 12-V-Netzteil für den Streifen. Nur zum Ausprobieren, ohne Schutzmaßnahmen.",
+    "en": "Simple setup for an analog 12 V RGB strip: three MOSFETs (e.g. IRLZ44N) with 10 kohm resistors on three GPIOs of an ESP8266, 12 V supply for the strip. For trying out only, without safety measures.",
+    "ru": "Простая схема для аналоговой RGB-ленты 12 В: три MOSFET (например, IRLZ44N) с резисторами 10 кОм на трёх GPIO ESP8266, блок питания 12 В для ленты. Только для пробы, без защитных мер.",
+    "ua": "Проста схема для аналогової RGB-стрічки 12 В: три MOSFET (наприклад, IRLZ44N) з резисторами 10 кОм на трьох GPIO ESP8266, блок живлення 12 В для стрічки. Лише для проби, без захисних заходів."
+  },
+  "pic30": {
+    "de": "Preset mit API-Befehl anlegen: alle Häkchen entfernen und z. B. „T=2“ (HTTP-API) oder {\"on\":\"t\"} (JSON-API) eintragen.",
+    "en": "Creating a preset with an API command: uncheck all options and enter e.g. \"T=2\" (HTTP API) or {\"on\":\"t\"} (JSON API).",
+    "ru": "Создание пресета с командой API: снять все галочки и ввести, например, «T=2» (HTTP API) или {\"on\":\"t\"} (JSON API).",
+    "ua": "Створення пресета з командою API: зняти всі позначки й ввести, наприклад, «T=2» (HTTP API) або {\"on\":\"t\"} (JSON API)."
+  },
+  "pic31": {
+    "de": "WLED 16, 2D-Einstellung „Panel set-up“: ein Panel, erste LED oben links, horizontale Ausrichtung, 16 × 16 LEDs.",
+    "en": "WLED 16, 2D setting \"Panel set-up\": one panel, first LED top left, horizontal orientation, 16 × 16 LEDs.",
+    "ru": "WLED 16, 2D-настройка «Panel set-up»: одна панель, первый светодиод слева вверху, горизонтальная ориентация, 16 × 16 светодиодов.",
+    "ua": "WLED 16, 2D-налаштування «Panel set-up»: одна панель, перший світлодіод угорі ліворуч, горизонтальна орієнтація, 16 × 16 світлодіодів."
+  },
+  "pic39": {
+    "de": "PIR-Sensor HC-SR501: Anschlüsse GND, Data und 5–12 V, Potis für Haltezeit und Empfindlichkeit sowie Jumper für Position 1 und 2.",
+    "en": "PIR sensor HC-SR501: connections GND, data and 5–12 V, potentiometers for hold time and sensitivity, and the jumper for positions 1 and 2.",
+    "ru": "PIR-датчик HC-SR501: выводы GND, Data и 5–12 В, потенциометры времени удержания и чувствительности, перемычка для положений 1 и 2.",
+    "ua": "PIR-датчик HC-SR501: виводи GND, Data і 5–12 В, потенціометри часу утримання та чутливості, перемичка для положень 1 і 2."
+  },
+  "pic40": {
+    "de": "PIR-Sensor HC-SR501: Anschlüsse GND, Data und 5–12 V, Potis für Haltezeit und Empfindlichkeit sowie Jumper für Position 1 und 2.",
+    "en": "PIR sensor HC-SR501: connections GND, data and 5–12 V, potentiometers for hold time and sensitivity, and the jumper for positions 1 and 2.",
+    "ru": "PIR-датчик HC-SR501: выводы GND, Data и 5–12 В, потенциометры времени удержания и чувствительности, перемычка для положений 1 и 2.",
+    "ua": "PIR-датчик HC-SR501: виводи GND, Data і 5–12 В, потенціометри часу утримання та чутливості, перемичка для положень 1 і 2."
+  },
+  "pic41": {
+    "de": "Option 1, PIR-Sensor als Schalter: WLED 16, Button 1 mit GPIO 36 und Typ „Switch“.",
+    "en": "Option 1, PIR sensor as a switch: WLED 16, button 1 with GPIO 36 and type \"Switch\".",
+    "ru": "Вариант 1, PIR-датчик как переключатель: WLED 16, Button 1 с GPIO 36 и типом «Switch».",
+    "ua": "Варіант 1, PIR-датчик як перемикач: WLED 16, Button 1 з GPIO 36 і типом «Switch»."
+  },
+  "pic42": {
+    "de": "Option 2, PIR-Sensor mit Presets: WLED 16, Button 1 mit GPIO 36 und Typ „PIR sensor“; unter „Button Action Presets“ „On → Off“ Preset 2 (Off) und „Off → On“ Preset 1 (On); Beispiel-Presets mit den API-Befehlen T=1 und T=0.",
+    "en": "Option 2, PIR sensor with presets: WLED 16, button 1 with GPIO 36 and type \"PIR sensor\"; under \"Button Action Presets\" \"On → Off\" preset 2 (Off) and \"Off → On\" preset 1 (On); example presets with the API commands T=1 and T=0.",
+    "ru": "Вариант 2, PIR-датчик с пресетами: WLED 16, Button 1 с GPIO 36 и типом «PIR sensor»; в «Button Action Presets» для «On → Off» пресет 2 (Off), для «Off → On» пресет 1 (On); примеры пресетов с API-командами T=1 и T=0.",
+    "ua": "Варіант 2, PIR-датчик із пресетами: WLED 16, Button 1 з GPIO 36 і типом «PIR sensor»; у «Button Action Presets» для «On → Off» пресет 2 (Off), для «Off → On» пресет 1 (On); приклади пресетів з API-командами T=1 і T=0."
+  },
+  "pic43": {
+    "de": "Analoger RGB-Streifen mit handelsüblichem PWM-Verstärker: drei GPIOs eines ESP32 (16, 17, 21) an die Verstärkereingänge, 3,3 V an den gemeinsamen Eingang, WLED-Typ „PWM RGB“ mit „Inverted output“.",
+    "en": "Analog RGB strip with a common PWM amplifier: three GPIOs of an ESP32 (16, 17, 21) to the amplifier inputs, 3.3 V to the common input, WLED type \"PWM RGB\" with \"Inverted output\".",
+    "ru": "Аналоговая RGB-лента с обычным ШИМ-усилителем: три GPIO ESP32 (16, 17, 21) на входы усилителя, 3,3 В на общий вход, тип WLED «PWM RGB» с «Inverted output».",
+    "ua": "Аналогова RGB-стрічка зі звичайним ШІМ-підсилювачем: три GPIO ESP32 (16, 17, 21) на входи підсилювача, 3,3 В на спільний вхід, тип WLED «PWM RGB» з «Inverted output»."
+  },
+  "pic44": {
+    "de": "Analoger RGB-Streifen mit handelsüblichem PWM-Verstärker: drei GPIOs eines ESP32 (16, 17, 21) an die Verstärkereingänge, 3,3 V an den gemeinsamen Eingang, WLED-Typ „PWM RGB“ mit „Inverted output“.",
+    "en": "Analog RGB strip with a common PWM amplifier: three GPIOs of an ESP32 (16, 17, 21) to the amplifier inputs, 3.3 V to the common input, WLED type \"PWM RGB\" with \"Inverted output\".",
+    "ru": "Аналоговая RGB-лента с обычным ШИМ-усилителем: три GPIO ESP32 (16, 17, 21) на входы усилителя, 3,3 В на общий вход, тип WLED «PWM RGB» с «Inverted output».",
+    "ua": "Аналогова RGB-стрічка зі звичайним ШІМ-підсилювачем: три GPIO ESP32 (16, 17, 21) на входи підсилювача, 3,3 В на спільний вхід, тип WLED «PWM RGB» з «Inverted output»."
+  },
+  "pic45": {
+    "de": "ABC! WLED Controller V43 mit PWM-Verstärker: Rot an GPIO4, Grün an GPIO12 (CLK-Ausgang), Blau an GPIO16 (DAT-Ausgang), WLED-Typ „PWM RGB“ mit „Inverted output“.",
+    "en": "ABC! WLED controller V43 with a PWM amplifier: red on GPIO4, green on GPIO12 (CLK output), blue on GPIO16 (DAT output), WLED type \"PWM RGB\" with \"Inverted output\".",
+    "ru": "Контроллер ABC! WLED V43 с ШИМ-усилителем: красный на GPIO4, зелёный на GPIO12 (выход CLK), синий на GPIO16 (выход DAT), тип WLED «PWM RGB» с «Inverted output».",
+    "ua": "Контролер ABC! WLED V43 з ШІМ-підсилювачем: червоний на GPIO4, зелений на GPIO12 (вихід CLK), синій на GPIO16 (вихід DAT), тип WLED «PWM RGB» з «Inverted output»."
+  },
+  "pic46": {
+    "de": "ABC! WLED Controller V43 mit PWM-Verstärker: Rot an GPIO4, Grün an GPIO12 (CLK-Ausgang), Blau an GPIO16 (DAT-Ausgang), WLED-Typ „PWM RGB“ mit „Inverted output“.",
+    "en": "ABC! WLED controller V43 with a PWM amplifier: red on GPIO4, green on GPIO12 (CLK output), blue on GPIO16 (DAT output), WLED type \"PWM RGB\" with \"Inverted output\".",
+    "ru": "Контроллер ABC! WLED V43 с ШИМ-усилителем: красный на GPIO4, зелёный на GPIO12 (выход CLK), синий на GPIO16 (выход DAT), тип WLED «PWM RGB» с «Inverted output».",
+    "ua": "Контролер ABC! WLED V43 з ШІМ-підсилювачем: червоний на GPIO4, зелений на GPIO12 (вихід CLK), синій на GPIO16 (вихід DAT), тип WLED «PWM RGB» з «Inverted output»."
+  },
+  "pic47": {
+    "de": "Günstiger RGB-Verstärker im Metallgehäuse und geöffnet: auf der Platine Optokoppler und MOSFETs.",
+    "en": "Low-cost RGB amplifier in a metal case and opened: optocouplers and MOSFETs on the board.",
+    "ru": "Недорогой RGB-усилитель в металлическом корпусе и в открытом виде: на плате оптопары и MOSFET.",
+    "ua": "Недорогий RGB-підсилювач у металевому корпусі та у відкритому вигляді: на платі оптопари та MOSFET."
+  },
+  "pic48": {
+    "de": "Günstiger RGB-Verstärker im Metallgehäuse und geöffnet: auf der Platine Optokoppler und MOSFETs.",
+    "en": "Low-cost RGB amplifier in a metal case and opened: optocouplers and MOSFETs on the board.",
+    "ru": "Недорогой RGB-усилитель в металлическом корпусе и в открытом виде: на плате оптопары и MOSFET.",
+    "ua": "Недорогий RGB-підсилювач у металевому корпусі та у відкритому вигляді: на платі оптопари та MOSFET."
+  },
+  "pic49": {
+    "de": "Umbau des MiBoxer-5-Kanal-Verstärkers: Ein Bauteil am Eingang wird überbrückt, damit der Eingang mit 3,3 V statt 24 V arbeitet.",
+    "en": "Modification of the MiBoxer 5-channel amplifier: a component at the input is bridged so the input works with 3.3 V instead of 24 V.",
+    "ru": "Доработка 5-канального усилителя MiBoxer: деталь на входе замыкается перемычкой, чтобы вход работал от 3,3 В вместо 24 В.",
+    "ua": "Доопрацювання 5-канального підсилювача MiBoxer: деталь на вході замикається перемичкою, щоб вхід працював від 3,3 В замість 24 В."
+  },
+  "pic50": {
+    "de": "ABC! WLED Controller V43 mit umgebautem MiBoxer-Verstärker: Rot an GPIO4, Grün an GPIO12, Blau an GPIO16, WLED-Typ „PWM RGB“ mit „Inverted output“.",
+    "en": "ABC! WLED controller V43 with a modified MiBoxer amplifier: red on GPIO4, green on GPIO12, blue on GPIO16, WLED type \"PWM RGB\" with \"Inverted output\".",
+    "ru": "Контроллер ABC! WLED V43 с доработанным усилителем MiBoxer: красный на GPIO4, зелёный на GPIO12, синий на GPIO16, тип WLED «PWM RGB» с «Inverted output».",
+    "ua": "Контролер ABC! WLED V43 з доопрацьованим підсилювачем MiBoxer: червоний на GPIO4, зелений на GPIO12, синій на GPIO16, тип WLED «PWM RGB» з «Inverted output»."
+  },
+  "pic51": {
+    "de": "ABC! WLED Controller V43 mit umgebautem MiBoxer-Verstärker: Rot an GPIO4, Grün an GPIO12, Blau an GPIO16, WLED-Typ „PWM RGB“ mit „Inverted output“.",
+    "en": "ABC! WLED controller V43 with a modified MiBoxer amplifier: red on GPIO4, green on GPIO12, blue on GPIO16, WLED type \"PWM RGB\" with \"Inverted output\".",
+    "ru": "Контроллер ABC! WLED V43 с доработанным усилителем MiBoxer: красный на GPIO4, зелёный на GPIO12, синий на GPIO16, тип WLED «PWM RGB» с «Inverted output».",
+    "ua": "Контролер ABC! WLED V43 з доопрацьованим підсилювачем MiBoxer: червоний на GPIO4, зелений на GPIO12, синій на GPIO16, тип WLED «PWM RGB» з «Inverted output»."
+  },
+  "pic52": {
+    "de": "Drei weitere Verstärker: ein Einkanalverstärker (geeignet, Haken), ein RGBW-Verstärker (nur mit Umbau der Widerstände, gelbes Kreuz) und ein Verstärker ohne Optokoppler (ungeeignet, rotes Kreuz und Blitz).",
+    "en": "Three other amplifiers: a single-channel amplifier (suitable, check mark), an RGBW amplifier (only with modified resistors, yellow cross) and an amplifier without optocouplers (unsuitable, red cross and lightning).",
+    "ru": "Ещё три усилителя: одноканальный (подходит, галочка), RGBW-усилитель (только с заменой резисторов, жёлтый крестик) и усилитель без оптопар (не подходит, красный крестик и молния).",
+    "ua": "Ще три підсилювачі: одноканальний (підходить, галочка), RGBW-підсилювач (лише із заміною резисторів, жовтий хрестик) і підсилювач без оптопар (не підходить, червоний хрестик і блискавка)."
+  },
+  "pic53": {
+    "de": "Messtabelle der Beleuchtungsstärke in Lux für verschiedene LED-Streifen (Rot, Grün, Blau, RGB-Weiß, separates Weiß, RGB plus Weiß); die Werte stehen als Tabelle im Text.",
+    "en": "Measurement table of illuminance in lux for various LED strips (red, green, blue, RGB white, separate white, RGB plus white); the values are given as a table in the text.",
+    "ru": "Таблица измерений освещённости в люксах для разных лент (красный, зелёный, синий, RGB-белый, отдельный белый, RGB плюс белый); значения приведены таблицей в тексте.",
+    "ua": "Таблиця вимірювань освітленості в люксах для різних стрічок (червоний, зелений, синій, RGB-білий, окремий білий, RGB плюс білий); значення наведено таблицею в тексті."
+  },
+  "pic54": {
+    "de": "Oszilloskop-Messungen mit I2C-Pegelwandler bei 0,1 m, 2 m und 10 m Datenleitung, oben mit 60-Ohm-Widerstand, unten ohne; die Flanken steigen langsam.",
+    "en": "Oscilloscope measurements with an I2C level shifter at 0.1 m, 2 m and 10 m data line, top with a 60 ohm resistor, bottom without; the edges rise slowly.",
+    "ru": "Осциллограммы с преобразователем уровня I2C при линии данных 0,1 м, 2 м и 10 м, сверху с резистором 60 Ом, снизу без; фронты нарастают медленно.",
+    "ua": "Осцилограми з перетворювачем рівня I2C за лінії даних 0,1 м, 2 м і 10 м, угорі з резистором 60 Ом, унизу без; фронти наростають повільно."
+  },
+  "pic55": {
+    "de": "Oszilloskop-Messungen mit Pegelwandler TXS0108 bei 0,1 m, 2 m und 10 m Datenleitung, mit und ohne 60-Ohm-Widerstand; bei 10 m ist das Signal stark gestört.",
+    "en": "Oscilloscope measurements with a TXS0108 level shifter at 0.1 m, 2 m and 10 m data line, with and without a 60 ohm resistor; at 10 m the signal is heavily distorted.",
+    "ru": "Осциллограммы с преобразователем уровня TXS0108 при линии данных 0,1 м, 2 м и 10 м, с резистором 60 Ом и без; при 10 м сигнал сильно искажён.",
+    "ua": "Осцилограми з перетворювачем рівня TXS0108 за лінії даних 0,1 м, 2 м і 10 м, з резистором 60 Ом і без; за 10 м сигнал сильно спотворений."
+  },
+  "pic56": {
+    "de": "Oszilloskop-Messungen mit Pegelwandler SN74AHCT125 bei 0,1 m, 2 m und 10 m Datenleitung, oben mit 60-Ohm-Widerstand, unten zusätzlich mit EMV-Filter; saubere, steile Flanken mit geringem Überschwingen.",
+    "en": "Oscilloscope measurements with an SN74AHCT125 level shifter at 0.1 m, 2 m and 10 m data line, top with a 60 ohm resistor, bottom also with an EMC filter; clean, steep edges with little overshoot.",
+    "ru": "Осциллограммы с преобразователем уровня SN74AHCT125 при линии данных 0,1 м, 2 м и 10 м, сверху с резистором 60 Ом, снизу дополнительно с фильтром ЭМС; чистые крутые фронты с малым выбросом.",
+    "ua": "Осцилограми з перетворювачем рівня SN74AHCT125 за лінії даних 0,1 м, 2 м і 10 м, угорі з резистором 60 Ом, унизу додатково з фільтром ЕМС; чисті круті фронти з малим викидом."
+  },
+  "pic57": {
+    "de": "Gemessene Lichtspektren: Tageslicht als Referenz, RGB-Weiß von APA102, WS2812B, SK6812, WS2815, WS2811 mit drei schmalen Spitzen sowie separates Weiß von SK6812, WS2814 und COB mit breitem, gleichmäßigem Spektrum.",
+    "en": "Measured light spectra: daylight for reference, RGB white of APA102, WS2812B, SK6812, WS2815, WS2811 with three narrow peaks, and separate white of SK6812, WS2814 and COB with a broad, even spectrum.",
+    "ru": "Измеренные спектры: дневной свет для сравнения, RGB-белый APA102, WS2812B, SK6812, WS2815, WS2811 с тремя узкими пиками и отдельный белый SK6812, WS2814 и COB с широким ровным спектром.",
+    "ua": "Виміряні спектри: денне світло для порівняння, RGB-білий APA102, WS2812B, SK6812, WS2815, WS2811 з трьома вузькими піками та окремий білий SK6812, WS2814 і COB з широким рівним спектром."
+  },
+  "pic58": {
+    "de": "Spektrometer-Messung SK6812 (5 V): RGB-Weiß Ra 33,6, separates Weiß Ra 84,7 bei 3677 K, RGB plus Weiß Ra 78,8.",
+    "en": "Spectrometer measurement SK6812 (5 V): RGB white Ra 33.6, separate white Ra 84.7 at 3677 K, RGB plus white Ra 78.8.",
+    "ru": "Измерение спектрометром SK6812 (5 В): RGB-белый Ra 33,6, отдельный белый Ra 84,7 при 3677 К, RGB плюс белый Ra 78,8.",
+    "ua": "Вимірювання спектрометром SK6812 (5 В): RGB-білий Ra 33,6, окремий білий Ra 84,7 за 3677 К, RGB плюс білий Ra 78,8."
+  },
+  "pic59": {
+    "de": "Spektrometer-Messung WS2814 (24 V): RGB-Weiß Ra 30,1, separates Weiß Ra 92,8 bei 2847 K, RGB plus Weiß Ra 52,5.",
+    "en": "Spectrometer measurement WS2814 (24 V): RGB white Ra 30.1, separate white Ra 92.8 at 2847 K, RGB plus white Ra 52.5.",
+    "ru": "Измерение спектрометром WS2814 (24 В): RGB-белый Ra 30,1, отдельный белый Ra 92,8 при 2847 К, RGB плюс белый Ra 52,5.",
+    "ua": "Вимірювання спектрометром WS2814 (24 В): RGB-білий Ra 30,1, окремий білий Ra 92,8 за 2847 К, RGB плюс білий Ra 52,5."
+  }
+}
