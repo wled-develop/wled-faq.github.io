@@ -4,7 +4,7 @@ import { isRouteErrorResponse, Links, Meta, Outlet, Scripts, ScrollRestoration, 
 import '../shared/styles/shared.scss';
 import faviconUrl from '../shared/favicons/faq.svg?url';
 import { countVisit, initI18n, isPreview, THEME_BOOT_SCRIPT } from '../shared';
-import { BASE, HTML_LANG, isLang, type FaqLang } from '../core/constants';
+import { BASE, HTML_LANG, isLang, LANGS, type FaqLang } from '../core/constants';
 import { NotFound } from './components/NotFound';
 import de from './locales/de.json';
 import en from './locales/en.json';
@@ -19,6 +19,13 @@ const base = initI18n(site.languages, { de, en, ru, ua }, { lng: isLang(urlLang)
 const instances = Object.fromEntries(
   (['de', 'en', 'ru', 'ua'] as const).map((l) => [l, l === base.language ? base : base.cloneInstance({ lng: l, initAsync: false })]),
 ) as Record<FaqLang, typeof base>;
+
+/**
+ * GitHub Pages also serves /<lang>/index.html as /<lang>/. The client router would match that URL to
+ * the alias route and not hydrate the overview (no search, no buttons), so the address is rewritten
+ * to the canonical /<lang>/index.html before React Router starts.
+ */
+const DIR_INDEX_SCRIPT = `(function(){var b=${JSON.stringify(BASE)},p=location.pathname;if(p.indexOf(b)===0&&/^(${LANGS.join('|')})\\/$/.test(p.slice(b.length)))history.replaceState(null,'',p+'index.html'+location.search+location.hash)})()`;
 
 export function useLang(): FaqLang {
   const { lang } = useParams();
@@ -39,6 +46,8 @@ export function Layout({ children }: { children: ReactNode }) {
         <link rel="icon" type="image/svg+xml" href={faviconUrl} />
         {/* theme before first paint (G-07) */}
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOT_SCRIPT }} />
+        {/* /<lang>/ → /<lang>/index.html before hydration */}
+        <script dangerouslySetInnerHTML={{ __html: DIR_INDEX_SCRIPT }} />
         <Meta />
         <Links />
       </head>
