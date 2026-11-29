@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   tool: 'faq',
   title: { de: 'WLED FAQ', en: 'WLED FAQ', ru: 'WLED FAQ', ua: 'WLED FAQ' },
   languages: ['de', 'en', 'ru', 'ua'],
-  legal: { imprint: legal.imprint, privacy: legal.privacy },
+  legal: { privacy: legal.privacy },
   counter: true,
 };
 

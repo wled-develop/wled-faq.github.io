@@ -142,20 +142,25 @@ describe('search engine metadata (F5)', () => {
 describe('guards from the independent review', () => {
   it('legal texts stay verbatim (hard rule 3, T-05)', async () => {
     const { createHash } = await import('node:crypto');
-    const legal = (await import('../../src/app/legal.json')).default as unknown as Record<'imprint' | 'privacy', Record<string, string>>;
+    const legal = (await import('../../src/app/legal.json')).default as unknown as Record<'privacy', Record<string, string>>;
     const h = (s: string) => createHash('sha256').update(s).digest('hex').slice(0, 16);
-    expect(Object.fromEntries(Object.entries(legal.imprint).map(([k, v]) => [k, h(v)]))).toEqual({
-      de: '687854fe7d4f5a49',
-      en: 'a9481aca889f7f7f',
-      ru: 'a9481aca889f7f7f',
-      ua: 'a9481aca889f7f7f',
-    });
+    // the imprint is shared and pinned in the template (tests/unit/legal.test.ts there)
+    expect(Object.keys(legal)).toEqual(['_source', 'privacy']);
     expect(Object.fromEntries(Object.entries(legal.privacy).map(([k, v]) => [k, h(v)]))).toEqual({
       de: 'c25aecca0f09c771',
       en: '4cf568f9a63a1c60',
       ru: '4e3185111fb1cc47',
       ua: '4e3185111fb1cc47',
     });
+  });
+
+  it('imprint: shared text with § 5 DDG, English for ru/ua, no TMG anywhere', async () => {
+    const { imprint, pick } = await import('../../src/shared');
+    const { readFileSync } = await import('node:fs');
+    expect(imprint.de).toContain('§ 5 DDG');
+    expect(pick(imprint, 'ru')).toBe(imprint.en);
+    expect(pick(imprint, 'ua')).toBe(imprint.en);
+    expect(readFileSync('src/app/legal.json', 'utf8')).not.toMatch(/\bTMG\b/);
   });
 
   it('category order is fixed: tabN URLs depend on it (T-08)', () => {

@@ -1,6 +1,7 @@
 /**
- * Legal texts of the legacy FAQ, verbatim (hard rule 3): inner HTML of the <small> in the imprint
- * and privacy accordion of faq_template_<lang>.html. Writes src/app/legal.json.
+ * Privacy text of the legacy FAQ, verbatim (hard rule 3): inner HTML of the <small> in the privacy
+ * accordion of faq_template_<lang>.html. Writes src/app/legal.json. The imprint is shared
+ * (src/shared/legal/imprint.json) and no longer extracted.
  *
  *   npm run extract-legal
  */
@@ -9,22 +10,16 @@ import { join } from 'node:path';
 import { JSDOM } from 'jsdom';
 import { LANGS, LEGACY_REPO } from './lib/legacy';
 
-const out: { _source: string; imprint: Record<string, string>; privacy: Record<string, string> } = {
+const out: { _source: string; privacy: Record<string, string> } = {
   _source:
-    'verbatim from Wled-Faq faq_template_<lang>.html (#collapseImprint, #collapsePrivacy, inner HTML of <small>); do not edit wording without approval (hard rule 3)',
-  imprint: {},
+    'verbatim from Wled-Faq faq_template_<lang>.html (#collapsePrivacy, inner HTML of <small>); the imprint is shared (src/shared/legal); do not edit wording without approval (hard rule 3)',
   privacy: {},
 };
 for (const lang of LANGS) {
   const doc = new JSDOM(readFileSync(join(LEGACY_REPO, `faq_template_${lang}.html`), 'utf8')).window.document;
-  for (const [key, id] of [
-    ['imprint', 'collapseImprint'],
-    ['privacy', 'collapsePrivacy'],
-  ] as const) {
-    const small = doc.querySelector(`#${id} .accordion-body small`);
-    if (!small) throw new Error(`${lang}: #${id} nicht gefunden`);
-    out[key][lang] = small.innerHTML.trim();
-  }
+  const small = doc.querySelector('#collapsePrivacy .accordion-body small');
+  if (!small) throw new Error(`${lang}: #collapsePrivacy nicht gefunden`);
+  out.privacy[lang] = small.innerHTML.trim();
 }
 writeFileSync(join(import.meta.dirname, '..', 'src', 'app', 'legal.json'), JSON.stringify(out, null, 2) + '\n');
-console.log('Rechtstexte für', LANGS.join(', '));
+console.log('Datenschutztext für', LANGS.join(', '));
