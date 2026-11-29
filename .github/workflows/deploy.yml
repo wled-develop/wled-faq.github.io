@@ -31,8 +31,13 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      # hard rule 2: only content changes approved by the owner are published (N-03)
-      - run: npm run check:approved
+      # hard rule 2: only content changes approved by the owner are published (N-03). Exception
+      # (owner decision 2026-11-29): the review preview in the test account wled-develop builds
+      # without approval, so the owner can review the texts there; production always checks.
+      - if: github.repository_owner != 'wled-develop'
+        run: npm run check:approved
+      - if: github.repository_owner == 'wled-develop'
+        run: echo "::warning::Preview for review, content changes are not checked for approval"
       - run: npm run check
       - run: npm test
       # base path of the Pages site: "" in production, "/<repo>" for a preview (G-39)

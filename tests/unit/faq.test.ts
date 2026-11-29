@@ -140,6 +140,14 @@ describe('search engine metadata (F5)', () => {
 });
 
 describe('guards from the independent review', () => {
+  it('deploy checks the content approval everywhere except the review preview in wled-develop (hard rule 2)', async () => {
+    const { readFileSync } = await import('node:fs');
+    const wf = readFileSync('.github/workflows/deploy.yml', 'utf8');
+    const steps = wf.split(/\n\s+- /).filter((s) => s.includes('npm run check:approved'));
+    expect(steps).toHaveLength(1);
+    expect(steps[0]).toMatch(/^if: github\.repository_owner != 'wled-develop'\n\s+run: npm run check:approved/);
+  });
+
   it('legal texts: shared imprint and privacy policy with the FAQ domain, English for ru/ua (T-05)', async () => {
     const { imprint, pick, privacyHtml } = await import('../../src/shared');
     const { site } = await import('../../src/app/site');
