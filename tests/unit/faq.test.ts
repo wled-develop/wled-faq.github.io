@@ -140,27 +140,17 @@ describe('search engine metadata (F5)', () => {
 });
 
 describe('guards from the independent review', () => {
-  it('legal texts stay verbatim (hard rule 3, T-05)', async () => {
-    const { createHash } = await import('node:crypto');
-    const legal = (await import('../../src/app/legal.json')).default as unknown as Record<'privacy', Record<string, string>>;
-    const h = (s: string) => createHash('sha256').update(s).digest('hex').slice(0, 16);
-    // the imprint is shared and pinned in the template (tests/unit/legal.test.ts there)
-    expect(Object.keys(legal)).toEqual(['_source', 'privacy']);
-    expect(Object.fromEntries(Object.entries(legal.privacy).map(([k, v]) => [k, h(v)]))).toEqual({
-      de: 'c25aecca0f09c771',
-      en: '4cf568f9a63a1c60',
-      ru: '4e3185111fb1cc47',
-      ua: '4e3185111fb1cc47',
-    });
-  });
-
-  it('imprint: shared text with § 5 DDG, English for ru/ua, no TMG anywhere', async () => {
-    const { imprint, pick } = await import('../../src/shared');
-    const { readFileSync } = await import('node:fs');
+  it('legal texts: shared imprint and privacy policy with the FAQ domain, English for ru/ua (T-05)', async () => {
+    const { imprint, pick, privacyHtml } = await import('../../src/shared');
+    const { site } = await import('../../src/app/site');
+    // wording is pinned by hash in the template (tests/unit/legal.test.ts there)
     expect(imprint.de).toContain('§ 5 DDG');
     expect(pick(imprint, 'ru')).toBe(imprint.en);
-    expect(pick(imprint, 'ua')).toBe(imprint.en);
-    expect(readFileSync('src/app/legal.json', 'utf8')).not.toMatch(/\bTMG\b/);
+    expect(privacyHtml(site, 'de')).toContain('Diese Seite (wled-faq.github.io)');
+    expect(privacyHtml(site, 'de')).not.toContain('Web Serial');
+    // the legacy ru/ua text had no counter sentence (rechtstexte-pruefung.md finding 8)
+    expect(privacyHtml(site, 'ru')).toContain('Visitor counter');
+    expect(privacyHtml(site, 'ua')).toBe(privacyHtml(site, 'en'));
   });
 
   it('category order is fixed: tabN URLs depend on it (T-08)', () => {

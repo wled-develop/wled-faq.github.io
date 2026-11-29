@@ -51,7 +51,6 @@ npm run changes-report   # Übersicht und Gegenüberstellung für die Freigabe
 npm run approve-changes  # Freigabe (nur der Inhaber); check:approved prüft sie
 npm run legacy-snapshot  # Altstand aus Wled-Faq (gh-pages) neu einlesen
 npm run map-stale-urls   # verwaiste Altseiten den Fragen zuordnen
-npm run extract-legal    # Rechtstexte wortgleich aus den alten Vorlagen übernehmen
 ```
 
 ## URLs

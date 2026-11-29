@@ -22,7 +22,6 @@
     "legacy-snapshot": "tsx scripts/legacy-snapshot.ts",
     "convert-legacy": "tsx scripts/convert-legacy.ts",
     "map-stale-urls": "tsx scripts/map-stale-urls.ts",
-    "extract-legal": "tsx scripts/extract-legal.ts",
     "record-changes": "tsx scripts/record-changes.ts",
     "changes-report": "tsx scripts/changes-report.ts",
     "approve-changes": "tsx scripts/approve-changes.ts",
