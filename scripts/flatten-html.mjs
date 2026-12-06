@@ -4,6 +4,7 @@
 // their target and a readable text (S-03). At the end a marker shows that the build is complete.
 import { existsSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { counterBootTag } from '../src/shared/counterBoot.ts';
 
 const ROOT = join(process.cwd(), 'build', 'client');
 const SITE = 'https://wled-faq.github.io';
@@ -19,6 +20,8 @@ const MOVED = {
   ru: 'Эта страница переехала:',
   ua: 'Ця сторінка переїхала:',
 };
+// redirect pages count the visit themselves, their target sees this site as referrer (G-23)
+const COUNTER_TAG = counterBootTag(BASE) && counterBootTag(BASE) + '\n';
 rmSync(MARKER, { force: true });
 
 // with a basename, React Router writes the prerendered pages to build/client/<base>/ while assets
@@ -73,7 +76,7 @@ for (const { file, target: raw } of redirects) {
 <title>${title}</title>
 <link rel="canonical" href="${canonical}">
 <meta http-equiv="refresh" content="0;url=${url}">
-</head>
+${COUNTER_TAG}</head>
 <body>
 <p>${MOVED[lang] ?? MOVED.en} <a href="${url}">${title}</a></p>
 </body>

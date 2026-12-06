@@ -1,4 +1,4 @@
-import { LANG_KEY, RainbowTitle } from '../../shared';
+import { COUNTER_BOOT_SCRIPT, LANG_KEY, RainbowTitle } from '../../shared';
 import { BASE, HTML_LANG, SITE_URL, withBase } from '../../core/constants';
 import { titleColors } from '../site';
 
@@ -26,6 +26,8 @@ export const meta = () => [
 export default function Start() {
   return (
     <main id="main" className="container py-5 faq-start">
+      {/* forwards at once, so the visit is counted here (G-23); production root only, not in previews */}
+      {import.meta.env.PROD && BASE === '/' && <script dangerouslySetInnerHTML={{ __html: COUNTER_BOOT_SCRIPT }} />}
       <script dangerouslySetInnerHTML={{ __html: AUTO }} />
       <RainbowTitle text="WLED FAQ" colors={titleColors} />
       <ul className="list-unstyled row g-3 mt-3">

@@ -65,6 +65,8 @@ test('search loads its index and opens the hit below the base path', async ({ pa
 });
 
 test('old URLs redirect below the base path; unknown pages show the 404 page', async ({ page }) => {
+  for (const url of [BASE, `${BASE}de/tab4faq2.html`])
+    expect(await (await page.request.get(url)).text(), `${url}: previews are not counted (G-39)`).not.toContain('__wledVisitCounted');
   await page.goto(`${BASE}de/tab4faq2.html`);
   await expect(page).toHaveURL(new RegExp(`${BASE}de/Braucht_man_eine_Sicherung_Welche\\.html$`));
   const r = await page.goto(`${BASE}de/gibt-es-nicht.html`);

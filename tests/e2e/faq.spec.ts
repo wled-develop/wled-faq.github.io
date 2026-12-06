@@ -2,6 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import legacyUrls from '../../data/legacy-urls.json' with { type: 'json' };
 import { LANGS, loadFaq } from '../../src/core/content';
+import { COUNTER_BOOT_SCRIPT } from '../../src/shared/counterBoot';
 
 async function seriousA11y(page: Page) {
   const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
@@ -284,4 +285,10 @@ test('redirect pages name the target in its language and are not noindex (S-03)'
   expect(html).toContain('<html lang="ru">');
   expect(html).toContain('Эта страница переехала:');
   expect(html).not.toContain('noindex');
+});
+
+test('pages that forward right away count the visit themselves, normal pages do not (G-23)', async ({ request }) => {
+  for (const url of ['/', '/ru/tab1faq2.html', '/en.html'])
+    expect(await (await request.get(url)).text(), url).toContain(COUNTER_BOOT_SCRIPT);
+  expect(await (await request.get('/de/index.html')).text()).not.toContain('__wledVisitCounted');
 });
