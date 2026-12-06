@@ -4,6 +4,7 @@
 // their target and a readable text (S-03). At the end a marker shows that the build is complete.
 import { existsSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { counterBootTag } from '../src/shared/counterBoot.ts';
 
 const ROOT = join(process.cwd(), 'build', 'client');
 const SITE = 'https://wled-faq.github.io';
@@ -19,6 +20,8 @@ const MOVED = {
   ru: 'Эта страница переехала:',
   ua: 'Ця сторінка переїхала:',
 };
+// redirect pages count the visit themselves, their target sees this site as referrer (G-23)
+const COUNTER_TAG = counterBootTag(BASE) && counterBootTag(BASE) + '\n';
 rmSync(MARKER, { force: true });
 
 // with a basename, React Router writes the prerendered pages to build/client/<base>/ while assets
@@ -73,7 +76,7 @@ for (const { file, target: raw } of redirects) {
 <title>${title}</title>
 <link rel="canonical" href="${canonical}">
 <meta http-equiv="refresh" content="0;url=${url}">
-</head>
+${COUNTER_TAG}</head>
 <body>
 <p>${MOVED[lang] ?? MOVED.en} <a href="${url}">${title}</a></p>
 </body>
@@ -84,7 +87,9 @@ for (const { file, target: raw } of redirects) {
 }
 
 // GitHub Pages serves 404.html for every unknown URL; the client router would treat that URL as a
-// question page and render the error twice, so the 404 page stays static (theme script kept)
+// question page and render the error twice, so the 404 page stays static (theme script kept). Without
+// React it counts the visit with the boot script (G-23): a visitor from a dead link who goes on via
+// its language links would otherwise not be counted at all.
 const notFound = join(ROOT, '404.html');
 writeFileSync(
   notFound,
@@ -92,7 +97,8 @@ writeFileSync(
     .replace(/<link rel="modulepreload"[^>]*>/g, '')
     .replace(/<script>(?:(?!<\/script>)[\s\S])*?(?:__reactRouter|history\.state|ReadableStream)(?:(?!<\/script>)[\s\S])*?<\/script>/g, '')
     .replace(/<script type="module"[\s\S]*?<\/script>/g, '')
-    .replace(/<!--\/?\$-->/g, ''),
+    .replace(/<!--\/?\$-->/g, '')
+    .replace('</head>', `${COUNTER_TAG}</head>`),
 );
 rmSync(join(ROOT, '404.html.data'), { force: true });
 // every path is prerendered; resource routes need no client navigation data

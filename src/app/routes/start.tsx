@@ -1,4 +1,4 @@
-import { LANG_KEY, RainbowTitle } from '../../shared';
+import { COUNTER_BOOT_SCRIPT, LANG_KEY, RainbowTitle } from '../../shared';
 import { BASE, HTML_LANG, SITE_URL, withBase } from '../../core/constants';
 import { titleColors } from '../site';
 
@@ -11,9 +11,10 @@ const LANGS = [
 
 /**
  * Entry page "/" (G-12): opens the saved or browser language right away; without JavaScript the
- * visitor picks a language. The legacy site always forwarded to German.
+ * visitor picks a language. The legacy site always forwarded to German. A prerendered page (address
+ * bar) forwards only once shown, so the counter's boot script above still sees the visit (G-23).
  */
-const AUTO = `(function(){try{var s=['de','en','ru','ua'],l=localStorage.getItem('${LANG_KEY}');if(s.indexOf(l)<0){l=null;var b=navigator.languages||[navigator.language];for(var i=0;i<b.length&&!l;i++){var c=(b[i]||'').toLowerCase().split('-')[0];if(c==='uk')c='ua';if(s.indexOf(c)>=0)l=c}}location.replace('${BASE}'+(l||'en')+'/index.html')}catch(e){}})()`;
+const AUTO = `(function(){try{var s=['de','en','ru','ua'],l=localStorage.getItem('${LANG_KEY}');if(s.indexOf(l)<0){l=null;var b=navigator.languages||[navigator.language];for(var i=0;i<b.length&&!l;i++){var c=(b[i]||'').toLowerCase().split('-')[0];if(c==='uk')c='ua';if(s.indexOf(c)>=0)l=c}}var g=function(){location.replace('${BASE}'+(l||'en')+'/index.html')};if(document.prerendering)document.addEventListener('prerenderingchange',g,{once:true});else g()}catch(e){}})()`;
 
 export const meta = () => [
   { title: 'WLED FAQ – Deutsch · English · Русский · Українська' },
@@ -26,6 +27,8 @@ export const meta = () => [
 export default function Start() {
   return (
     <main id="main" className="container py-5 faq-start">
+      {/* forwards at once, so the visit is counted here (G-23); production root only, not in previews */}
+      {import.meta.env.PROD && BASE === '/' && <script dangerouslySetInnerHTML={{ __html: COUNTER_BOOT_SCRIPT }} />}
       <script dangerouslySetInnerHTML={{ __html: AUTO }} />
       <RainbowTitle text="WLED FAQ" colors={titleColors} />
       <ul className="list-unstyled row g-3 mt-3">
