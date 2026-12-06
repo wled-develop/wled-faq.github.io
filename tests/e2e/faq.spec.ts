@@ -288,7 +288,7 @@ test('redirect pages name the target in its language and are not noindex (S-03)'
 });
 
 test('pages that forward right away count the visit themselves, normal pages do not (G-23)', async ({ request }) => {
-  for (const url of ['/', '/ru/tab1faq2.html', '/en.html'])
+  for (const url of ['/', '/ru/tab1faq2.html', '/en.html', '/404.html'])
     expect(await (await request.get(url)).text(), url).toContain(COUNTER_BOOT_SCRIPT);
   expect(await (await request.get('/de/index.html')).text()).not.toContain('__wledVisitCounted');
 });

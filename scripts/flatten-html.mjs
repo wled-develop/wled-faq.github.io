@@ -87,7 +87,9 @@ ${COUNTER_TAG}</head>
 }
 
 // GitHub Pages serves 404.html for every unknown URL; the client router would treat that URL as a
-// question page and render the error twice, so the 404 page stays static (theme script kept)
+// question page and render the error twice, so the 404 page stays static (theme script kept). Without
+// React it counts the visit with the boot script (G-23): a visitor from a dead link who goes on via
+// its language links would otherwise not be counted at all.
 const notFound = join(ROOT, '404.html');
 writeFileSync(
   notFound,
@@ -95,7 +97,8 @@ writeFileSync(
     .replace(/<link rel="modulepreload"[^>]*>/g, '')
     .replace(/<script>(?:(?!<\/script>)[\s\S])*?(?:__reactRouter|history\.state|ReadableStream)(?:(?!<\/script>)[\s\S])*?<\/script>/g, '')
     .replace(/<script type="module"[\s\S]*?<\/script>/g, '')
-    .replace(/<!--\/?\$-->/g, ''),
+    .replace(/<!--\/?\$-->/g, '')
+    .replace('</head>', `${COUNTER_TAG}</head>`),
 );
 rmSync(join(ROOT, '404.html.data'), { force: true });
 // every path is prerendered; resource routes need no client navigation data
