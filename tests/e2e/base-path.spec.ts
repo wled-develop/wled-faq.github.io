@@ -64,6 +64,15 @@ test('search loads its index and opens the hit below the base path', async ({ pa
   await clean(page, w);
 });
 
+test('the folder address /<lang>/ becomes /<lang>/index.html and the page works (search)', async ({ page }) => {
+  const w = watch(page);
+  await page.goto(`${BASE}de/`);
+  await expect(page).toHaveURL(new RegExp(`${BASE}de/index\\.html$`));
+  await page.getByRole('searchbox', { name: 'FAQ durchsuchen' }).fill('wled1234');
+  await expect(page.locator('.faq-search-results a').first()).toContainText('Passwort');
+  await clean(page, w);
+});
+
 test('old URLs redirect below the base path; unknown pages show the 404 page', async ({ page }) => {
   for (const url of [BASE, `${BASE}de/tab4faq2.html`, `${BASE}404.html`])
     expect(await (await page.request.get(url)).text(), `${url}: previews are not counted (G-39)`).not.toContain('__wledVisitCounted');
