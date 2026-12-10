@@ -16,4 +16,4 @@ Nur eine richtig ausgewählte Sicherung schaltet bei Überlast oder Kurzschluss 
    - Sie müssen nicht nur den Betriebsstrom tragen, sondern jeden Strom so lange, wie die Sicherung ihn durchlässt. Beispiel: Betriebsstrom 8 A, KFZ-Minisicherung 10 A. Dann müssen die Kabel 11 A dauerhaft tragen, 13,5 A mindestens 600 s, 20 A 5 s und 60 A 100 ms, ohne zu überhitzen (siehe [](faq:fuse-overcurrent)).
    - Der Spannungsabfall darf nicht zu groß werden. Hier zählt neben dem Querschnitt auch die Länge; oft ist deshalb ein größerer Querschnitt nötig, als die Strombelastung allein verlangt.
 
-Einen guten Startpunkt liefert der WLED Calculator. Achten Sie auf Markensicherungen nach ISO 8820-3; billige Nachbauten lösen oft nicht wie spezifiziert aus (Beispiel: [miniOTO-Sicherungen](https://shop.myhome-control.de/miniOTO-Sicherungen/ZB10004)).
+Einen guten Startpunkt liefert der WLED Calculator. Verwenden Sie Markensicherungen nach ISO 8820-3, zum Beispiel [miniOTO-Sicherungen](https://shop.myhome-control.de/miniOTO-Sicherungen/ZB10004). Billige Nachbauten lösen oft nicht wie spezifiziert aus.
