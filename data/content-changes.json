@@ -471,10 +471,10 @@
       "approvedHash": "3a1a51ed295bce00"
     },
     "de/wled-17": {
-      "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut)",
+      "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut); WLED 17: Nightly verweist auf den WLED Installer, DedeHai als Entwickler des LED-Treibers genannt (Wunsch Inhaber)",
       "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "bda426413775eaff"
+      "hash": "d37c54e131f4acce"
     },
     "de/wrong-wifi-password": {
       "reason": "konkreter Reset per Button 0 (5 s / 10 s), bis zu 3 WLANs; UA: hier angehängten Text von „Was brauche ich?“ als eigene Frage abgetrennt (Strukturfehler S3) (Faktencheck 01.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
@@ -960,10 +960,10 @@
       "approvedHash": "5fdd65e1509e7635"
     },
     "en/wled-17": {
-      "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut)",
+      "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut); WLED 17: Nightly verweist auf den WLED Installer, DedeHai als Entwickler des LED-Treibers genannt (Wunsch Inhaber)",
       "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "7579f630a8b2973f"
+      "hash": "bdb622f64948b5dc"
     },
     "en/wrong-wifi-password": {
       "reason": "konkreter Reset per Button 0 (5 s / 10 s), bis zu 3 WLANs; UA: hier angehängten Text von „Was brauche ich?“ als eigene Frage abgetrennt (Strukturfehler S3) (Faktencheck 01.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
@@ -1428,10 +1428,10 @@
       "approvedHash": "552d9ea95942749d"
     },
     "ru/wled-17": {
-      "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut)",
+      "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut); WLED 17: Nightly verweist auf den WLED Installer, DedeHai als Entwickler des LED-Treibers genannt (Wunsch Inhaber)",
       "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "61d11a4f39c2002f"
+      "hash": "b5ba5d586c887b76"
     },
     "ru/wrong-wifi-password": {
       "reason": "konkreter Reset per Button 0 (5 s / 10 s), bis zu 3 WLANs; UA: hier angehängten Text von „Was brauche ich?“ als eigene Frage abgetrennt (Strukturfehler S3) (Faktencheck 01.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",
@@ -1903,10 +1903,10 @@
       "approvedHash": "beb21ca07d25ba21"
     },
     "ua/wled-17": {
-      "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut)",
+      "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut); WLED 17: Nightly verweist auf den WLED Installer, DedeHai als Entwickler des LED-Treibers genannt (Wunsch Inhaber)",
       "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "dc6fede81d7b424d"
+      "hash": "6a2924b1a92061fc"
     },
     "ua/wrong-wifi-password": {
       "reason": "konkreter Reset per Button 0 (5 s / 10 s), bis zu 3 WLANs; UA: hier angehängten Text von „Was brauche ich?“ als eigene Frage abgetrennt (Strukturfehler S3) (Faktencheck 01.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Screenshot aus WLED 16.0.1 am Controller V43 neu aufgenommen, Bildhinweis entfernt, Alt-Text angepasst (Entscheidung 8)",

@@ -8,12 +8,12 @@ description: "WLED 17 ist noch in Entwicklung, ein Termin steht nicht fest. Neu 
 keywords: ["WLED 17", "Version 17", "neue Funktionen", "Nightly"]
 ---
 
-**WLED 17 ist noch in Entwicklung** (Stand: 14. Dezember 2026). Einen Termin oder eine verbindliche Feature-Liste gibt es nicht, und bis zur Veröffentlichung kann sich noch einiges ändern. Für den normalen Betrieb ist **WLED 16.0.1** weiterhin die richtige Wahl. Die [Nightly-Dateien](https://github.com/wled/WLED/releases/tag/nightly) sind nur zum Testen gedacht.
+**WLED 17 ist noch in Entwicklung** (Stand: 14. Dezember 2026). Einen Termin oder eine verbindliche Feature-Liste gibt es nicht, und bis zur Veröffentlichung kann sich noch einiges ändern. Für den normalen Betrieb ist **WLED 16.0.1** weiterhin die richtige Wahl. Wer die Nightly-Version testen möchte, installiert sie mit dem [WLED Installer](https://wled-install.github.io); sie ist nur zum Testen gedacht.
 
 **Neu mit WLED 17:**
 
 - **Weitere Chips:** ESP32-C6, ESP32-C5 (auch 5-GHz-WLAN, das Band ist wählbar) und ESP32-P4. Diese Versionen sind noch experimentell, dort funktioniert noch nicht alles.
-- **Neuer LED-Treiber:** braucht weniger Arbeitsspeicher, erlaubt mehr LED-Ausgänge am ESP8266 und ESP32-C3 und kann invertierte Ausgänge. Bei Flackern lässt sich das LED-Timing um −30 % bis +30 % verstellen (in den LED-Einstellungen unter „Show Advanced Settings“).
+- **Neuer LED-Treiber** (made by [DedeHai](https://github.com/DedeHai)): braucht weniger Arbeitsspeicher, erlaubt mehr LED-Ausgänge am ESP8266 und ESP32-C3 und kann invertierte Ausgänge. Bei Flackern lässt sich das LED-Timing um −30 % bis +30 % verstellen (in den LED-Einstellungen unter „Show Advanced Settings“).
 - **Weitere LED-Typen,** zum Beispiel UCS7604 (RGBW mit 16 Bit) und WS2915; eigene LED-Typen lassen sich definieren.
 - **Farben und Übergänge:** farbtreueres Dimmen (Farben können nach dem Update etwas anders aussehen). Helligkeit und CCT eines Segments blenden jetzt auch bei anderen Übergangsarten als „Fade“ (z. B. „Swipe“) weich.
 - **Boot-Preset:** wird auch dann angewendet, wenn beim Start schon Echtzeitdaten ankommen.

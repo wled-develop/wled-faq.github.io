@@ -8,12 +8,12 @@ description: "WLED 17 is still in development and has no release date. New are, 
 keywords: ["WLED 17", "version 17", "new features", "nightly"]
 ---
 
-**WLED 17 is still in development** (as of 14 December 2026). There is no release date and no binding feature list, and things may still change before the release. For normal use, **WLED 16.0.1** is still the right choice. The [nightly files](https://github.com/wled/WLED/releases/tag/nightly) are meant for testing only.
+**WLED 17 is still in development** (as of 14 December 2026). There is no release date and no binding feature list, and things may still change before the release. For normal use, **WLED 16.0.1** is still the right choice. If you want to try the nightly version, install it with the [WLED Installer](https://wled-install.github.io); it is meant for testing only.
 
 **New in WLED 17:**
 
 - **More chips:** ESP32-C6, ESP32-C5 (including 5 GHz Wi-Fi, the band is selectable) and ESP32-P4. These builds are still experimental and not everything works on them yet.
-- **New LED driver:** uses less memory, allows more LED outputs on the ESP8266 and ESP32-C3 and supports inverted outputs. If LEDs flicker, you can adjust the LED timing from −30 % to +30 % (in the LED settings under "Show Advanced Settings").
+- **New LED driver** (made by [DedeHai](https://github.com/DedeHai)): uses less memory, allows more LED outputs on the ESP8266 and ESP32-C3 and supports inverted outputs. If LEDs flicker, you can adjust the LED timing from −30 % to +30 % (in the LED settings under "Show Advanced Settings").
 - **More LED types,** for example UCS7604 (16-bit RGBW) and WS2915; you can also define your own LED types.
 - **Colors and transitions:** more color-accurate dimming (colors may look slightly different after the update). Brightness and CCT of a segment now fade smoothly with transition styles other than "Fade" too (e.g. "Swipe").
 - **Boot preset:** it is applied even if realtime data is already arriving at startup.
