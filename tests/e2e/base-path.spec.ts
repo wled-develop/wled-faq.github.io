@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import legacyUrls from '../../data/legacy-urls.json' with { type: 'json' };
+import publishedUrls from '../../data/published-urls.json' with { type: 'json' };
 import { basePath } from '../../src/shared/basePath';
 
 // Runs only via `npm run e2e:base` (G-39): the FAQ built for a preview under "/<repo>/".
@@ -86,7 +87,7 @@ test('old URLs redirect below the base path; unknown pages show the 404 page', a
 
 test('every URL ever published answers with 200 below the base path', async ({ request }) => {
   const failed: string[] = [];
-  for (const u of legacyUrls) {
+  for (const u of [...legacyUrls, ...publishedUrls]) {
     const r = await request.get(`${BASE}${u}`, { maxRedirects: 0 });
     if (r.status() !== 200) failed.push(`${u}: ${r.status()}`);
   }

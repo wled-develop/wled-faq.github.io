@@ -23,6 +23,7 @@
     "convert-legacy": "tsx scripts/convert-legacy.ts",
     "map-stale-urls": "tsx scripts/map-stale-urls.ts",
     "record-changes": "tsx scripts/record-changes.ts",
+    "record-urls": "tsx scripts/record-urls.ts",
     "changes-report": "tsx scripts/changes-report.ts",
     "approve-changes": "tsx scripts/approve-changes.ts",
     "check:approved": "tsx scripts/approve-changes.ts --check",

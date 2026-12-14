@@ -14,10 +14,12 @@ WLED FAQ in Deutsch, Englisch, Russisch und Ukrainisch. Jede Seite wird beim Bui
 | `data/pictures.json`, `data/picture-alt.json`     | Bildmaße, Prüfsumme (`sha256`, Test) und Alt-Texte (vier Sprachen); Bilder als WebP in `public/pictures/`                                                  |
 | `data/content-changes.json`                       | bewusste Abweichungen vom Altstand mit Begründung (Paritätstest)                                                                                           |
 | `data/legacy-*.json`, `data/stale-redirects.json` | Altstand (Antworten, alle veröffentlichten URLs, Zuordnung verwaister Seiten); nicht von Hand ändern                                                       |
+| `data/published-urls.json`                        | seit dem Relaunch veröffentlichte URLs; nur wachsend, `npm run record-urls`                                                                                |
 
 Regeln:
 
 - `slug` nie ändern, sobald die Seite veröffentlicht ist. Wird ein Slug doch ersetzt, kommt der alte in `legacy` (es entsteht eine Weiterleitung).
+- Neue Frage oder neue URL: `npm run record-urls` trägt sie in `data/published-urls.json` ein (sonst schlägt `npm test` fehl). Einen Eintrag nur entfernen, wenn die Seite nie live war.
 - Gleiche Frage = gleiche `id` in allen Sprachen (gleicher Dateiname). Fehlt eine Übersetzung, zeigt die Seite die Frage unter „Noch nicht übersetzt“ mit Link auf Englisch.
 - Bilder: `![](picN)`; Alt-Text in `data/picture-alt.json`. Höchstens ein Shop-Link pro Antwort.
 - `checked: "16.0.1"`: Antwort gegen diese WLED-Version geprüft (sichtbar auf der Seite).
@@ -47,6 +49,7 @@ npm run lhci:mobile    # Lighthouse mobil
 npm run e2e:update      # Vergleichsbilder (Windows) neu aufnehmen, nur nach gewollter Änderung
 npm run e2e:fetch-linux # Linux-Vergleichsbilder aus dem Workflow „Screenshots“ holen (gh)
 npm run record-changes -- --note "…"  # dokumentierte Abweichungen erneuern
+npm run record-urls      # neue Seiten-URLs dauerhaft schützen
 npm run changes-report   # Übersicht und Gegenüberstellung für die Freigabe
 npm run approve-changes  # Freigabe (nur mit Zusage des Inhabers); check:approved prüft sie
 npm run legacy-snapshot  # Altstand aus Wled-Faq (gh-pages) neu einlesen
