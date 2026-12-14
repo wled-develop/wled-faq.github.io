@@ -30,11 +30,10 @@
       "approvedHash": "13262da0459fc0c6"
     },
     "de/analog-strips": {
-      "reason": "WLED-Einstellung (PWM-Typen) ergänzt, PWM Board 12–48 V mit gezieltem Link (Faktencheck 03.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Titel „LED-Streifen“ (N-12)",
-      "status": "freigegeben",
+      "reason": "WLED-Einstellung (PWM-Typen) ergänzt, PWM Board 12–48 V mit gezieltem Link (Faktencheck 03.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Titel „LED-Streifen“ (N-12); TODO 31: ELV-PDF umgezogen, neuer Link vom Inhaber",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "76ad1224af3b39fc",
-      "approvedHash": "76ad1224af3b39fc"
+      "hash": "574a91fd21785c39"
     },
     "de/ap-password": {
       "reason": "Menüpfad „WiFi & Network“, Adresse 4.3.2.1 ergänzt; Titel sprachlich korrigiert (Faktencheck 01.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
@@ -520,11 +519,10 @@
       "approvedHash": "d921dc84e3c4579b"
     },
     "en/analog-strips": {
-      "reason": "WLED-Einstellung (PWM-Typen) ergänzt, PWM Board 12–48 V mit gezieltem Link (Faktencheck 03.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
-      "status": "freigegeben",
+      "reason": "WLED-Einstellung (PWM-Typen) ergänzt, PWM Board 12–48 V mit gezieltem Link (Faktencheck 03.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; TODO 31: ELV-PDF umgezogen, neuer Link vom Inhaber",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "93c60af31fbc10d9",
-      "approvedHash": "93c60af31fbc10d9"
+      "hash": "2bcb61cccce184c0"
     },
     "en/ap-password": {
       "reason": "Menüpfad „WiFi & Network“, Adresse 4.3.2.1 ergänzt; Titel sprachlich korrigiert (Faktencheck 01.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",

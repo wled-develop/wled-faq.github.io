@@ -31,7 +31,7 @@ Der gezeigte Verstärker ist günstig und hat ein Metallgehäuse, seine Schaltun
 
 ![](pic47)
 
-Dadurch wird das Tastverhältnis des PWM-Signals am Ausgang etwas verfälscht. Oft ist das unkritisch, bei RGB-Streifen verschieben sich aber die Mischfarben etwas. Eine deutlich bessere (und etwas teurere) Variante mit Push-Pull-Treibern beschreibt [dieser Artikel von ELV (PDF, deutsch)](https://files2.elv.com/public/14/1431/143195/Internet/143195_led_rgbw_repeater.pdf); dort wird das PWM-Signal sehr genau wiedergegeben.
+Dadurch wird das Tastverhältnis des PWM-Signals am Ausgang etwas verfälscht. Oft ist das unkritisch, bei RGB-Streifen verschieben sich aber die Mischfarben etwas. Eine deutlich bessere (und etwas teurere) Variante mit Push-Pull-Treibern beschreibt [dieser Artikel von ELV (PDF, deutsch)](https://media.elv.com/file/143195_led_rgbw_repeater.pdf); dort wird das PWM-Signal sehr genau wiedergegeben.
 
 Andere Verstärker (zum Beispiel MiBoxer RGBW 5-Kanal und baugleiche) geben das PWM-Signal genauer wieder, brauchen aber diesen Umbau:
 
