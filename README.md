@@ -29,7 +29,7 @@ Jede Antwort ist entweder wortgleich mit dem Altstand oder in `data/content-chan
 1. Text in `content/` ändern; `npm test` schlägt im Paritätstest fehl.
 2. `npm run record-changes -- --note "was geändert wurde"` erneuert den Hash, hängt die Notiz an die Begründung und setzt den Status auf „vorgeschlagen“ (mit `--only de/id,en/id` nur für diese Einträge).
 3. `npm run changes-report` erzeugt `docs/faq-aenderungen.md` und die Gegenüberstellung `docs/faq-aenderungen-vergleich.html` im Arbeitsbereich.
-4. Der Inhaber prüft und gibt frei: `npm run approve-changes -- de/id …` (oder `--lang de`, `--all`). Nur er; Agenten nie.
+4. Der Inhaber prüft und gibt frei: `npm run approve-changes -- de/id …` (oder `--lang de`, `--all`). Nur er gibt frei; Agenten führen den Befehl erst nach seiner ausdrücklichen Freigabe aus, für genau diese Einträge.
 5. Der Deploy-Workflow läuft nur nach grüner CI und prüft vorher `npm run check:approved`.
 
 ## Befehle
@@ -48,7 +48,7 @@ npm run e2e:update      # Vergleichsbilder (Windows) neu aufnehmen, nur nach gew
 npm run e2e:fetch-linux # Linux-Vergleichsbilder aus dem Workflow „Screenshots“ holen (gh)
 npm run record-changes -- --note "…"  # dokumentierte Abweichungen erneuern
 npm run changes-report   # Übersicht und Gegenüberstellung für die Freigabe
-npm run approve-changes  # Freigabe (nur der Inhaber); check:approved prüft sie
+npm run approve-changes  # Freigabe (nur mit Zusage des Inhabers); check:approved prüft sie
 npm run legacy-snapshot  # Altstand aus Wled-Faq (gh-pages) neu einlesen
 npm run map-stale-urls   # verwaiste Altseiten den Fragen zuordnen
 ```

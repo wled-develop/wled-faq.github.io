@@ -6,7 +6,7 @@
  *   npm run approve-changes -- --all                   approve everything that is "vorgeschlagen"
  *   npm run check:approved                             fails while an entry is "vorgeschlagen" (deploy.yml)
  *
- * Only the owner approves; agents never run this (AGENTS.md). An entry is approved with the hash it
+ * Only the owner approves; agents run this only after the owner's explicit approval (AGENTS.md). An entry is approved with the hash it
  * has now (approvedHash); a later change of the wording renews the hash (record-changes), removes the
  * approval and sets the status back to "vorgeschlagen". check:approved requires approvedHash === hash.
  */
