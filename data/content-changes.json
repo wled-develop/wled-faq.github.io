@@ -31,9 +31,10 @@
     },
     "de/analog-strips": {
       "reason": "WLED-Einstellung (PWM-Typen) ergänzt, PWM Board 12–48 V mit gezieltem Link (Faktencheck 03.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Titel „LED-Streifen“ (N-12); TODO 31: ELV-PDF umgezogen, neuer Link vom Inhaber",
-      "status": "vorgeschlagen",
+      "status": "freigegeben",
       "kind": "inhaltlich",
-      "hash": "574a91fd21785c39"
+      "hash": "574a91fd21785c39",
+      "approvedHash": "574a91fd21785c39"
     },
     "de/ap-password": {
       "reason": "Menüpfad „WiFi & Network“, Adresse 4.3.2.1 ergänzt; Titel sprachlich korrigiert (Faktencheck 01.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
@@ -520,9 +521,10 @@
     },
     "en/analog-strips": {
       "reason": "WLED-Einstellung (PWM-Typen) ergänzt, PWM Board 12–48 V mit gezieltem Link (Faktencheck 03.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; TODO 31: ELV-PDF umgezogen, neuer Link vom Inhaber",
-      "status": "vorgeschlagen",
+      "status": "freigegeben",
       "kind": "inhaltlich",
-      "hash": "2bcb61cccce184c0"
+      "hash": "2bcb61cccce184c0",
+      "approvedHash": "2bcb61cccce184c0"
     },
     "en/ap-password": {
       "reason": "Menüpfad „WiFi & Network“, Adresse 4.3.2.1 ergänzt; Titel sprachlich korrigiert (Faktencheck 01.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
