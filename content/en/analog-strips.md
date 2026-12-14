@@ -31,7 +31,7 @@ The amplifier shown is cheap and has a metal case, but its circuit is very simpl
 
 ![](pic48)
 
-As a result, the duty cycle of the PWM signal at the output is slightly distorted. Often this does not matter, but with RGB strips the mixed colors shift a little. A much better (and somewhat more expensive) version with push-pull drivers is described in [this ELV article (PDF, German)](https://files2.elv.com/public/14/1431/143195/Internet/143195_led_rgbw_repeater.pdf); it reproduces the PWM signal very accurately.
+As a result, the duty cycle of the PWM signal at the output is slightly distorted. Often this does not matter, but with RGB strips the mixed colors shift a little. A much better (and somewhat more expensive) version with push-pull drivers is described in [this ELV article (PDF, German)](https://media.elv.com/file/143195_led_rgbw_repeater.pdf); it reproduces the PWM signal very accurately.
 
 Other amplifiers (for example MiBoxer RGBW 5-channel and identical models) reproduce the PWM signal more accurately but need this modification:
 
