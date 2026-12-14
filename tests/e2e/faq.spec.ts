@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import legacyUrls from '../../data/legacy-urls.json' with { type: 'json' };
+import publishedUrls from '../../data/published-urls.json' with { type: 'json' };
 import { LANGS, loadFaq } from '../../src/core/content';
 import { COUNTER_BOOT_SCRIPT } from '../../src/shared/counterBoot';
 
@@ -128,7 +129,7 @@ test('old URLs redirect to the current page (hard rule 1)', async ({ page }) => 
 
 test('every URL ever published answers with 200', async ({ request }) => {
   const failed: string[] = [];
-  for (const u of legacyUrls) {
+  for (const u of [...legacyUrls, ...publishedUrls]) {
     const r = await request.get(`/${u}`, { maxRedirects: 0 });
     if (r.status() !== 200) failed.push(`${u}: ${r.status()}`);
   }

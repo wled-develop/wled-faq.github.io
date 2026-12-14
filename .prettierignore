@@ -9,6 +9,7 @@ build
 .react-router
 data/legacy-snapshot.json
 data/legacy-urls.json
+data/published-urls.json
 data/stale-redirects.json
 content
 public/google*.html

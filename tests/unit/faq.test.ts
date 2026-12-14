@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import alts from '../../data/picture-alt.json' with { type: 'json' };
 import pictures from '../../data/pictures.json' with { type: 'json' };
 import legacyUrls from '../../data/legacy-urls.json' with { type: 'json' };
+import publishedUrls from '../../data/published-urls.json' with { type: 'json' };
 import { pageMeta } from '../../src/app/lib/seo';
 import { CATEGORIES, LANGS, loadFaq, validate } from '../../src/core/content';
 import { applyAutoLinks, plainText, renderMarkdown, summarize } from '../../src/core/markdown';
@@ -16,6 +17,15 @@ describe('URL preservation (FAQ-01, hard rule 1)', () => {
     const missing = legacyUrls.map((u) => `/${u}`).filter((u) => u !== '/index.html' && !paths.has(u));
     expect(missing).toEqual([]);
     expect(legacyUrls.length).toBeGreaterThan(300);
+  });
+
+  it('every page published since the relaunch is still generated (N-03)', () => {
+    expect(publishedUrls.filter((u) => !paths.has(`/${u}`))).toEqual([]);
+  });
+
+  it('every generated page is recorded, otherwise run `npm run record-urls` (N-03)', () => {
+    const recorded = new Set([...legacyUrls, ...publishedUrls].map((u) => `/${u}`));
+    expect([...paths].filter((p) => p.endsWith('.html') && p !== '/404.html' && !recorded.has(p))).toEqual([]);
   });
 
   it('legacy slugs redirect to the current page of the same question', () => {
