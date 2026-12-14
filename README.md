@@ -13,6 +13,7 @@ WLED FAQ in Deutsch, Englisch, Russisch und Ukrainisch. Jede Seite wird beim Bui
 | `data/autolinks.json`                             | Begriffe, die automatisch verlinkt werden (Werkzeuge); Shop-Produkte werden in der Antwort gezielt verlinkt                                                |
 | `data/pictures.json`, `data/picture-alt.json`     | Bildmaße, Prüfsumme (`sha256`, Test) und Alt-Texte (vier Sprachen); Bilder als WebP in `public/pictures/`                                                  |
 | `data/content-changes.json`                       | bewusste Abweichungen vom Altstand mit Begründung (Paritätstest)                                                                                           |
+| `data/content-dates.json`                         | Datum der letzten Inhaltsänderung je Antwort, Kategorie und Sprache (`<lastmod>` der Sitemap), gepflegt von `record-changes`                               |
 | `data/legacy-*.json`, `data/stale-redirects.json` | Altstand (Antworten, alle veröffentlichten URLs, Zuordnung verwaister Seiten); nicht von Hand ändern                                                       |
 | `data/published-urls.json`                        | seit dem Relaunch veröffentlichte URLs; nur wachsend, `npm run record-urls`                                                                                |
 
@@ -29,7 +30,7 @@ Regeln:
 Jede Antwort ist entweder wortgleich mit dem Altstand oder in `data/content-changes.json` mit Begründung und Hash festgehalten. Der Hash umfasst Titel, Text, Links, Tabellenzellen, Bilder (samt Prüfsumme), Beschreibung, Prüfstand-Marke, Suchbegriffe, Alt-Texte und Bildhinweise; `<sprache>/_meta` hält `_meta.json` und die Suchbegriffe der Sprache fest.
 
 1. Text in `content/` ändern; `npm test` schlägt im Paritätstest fehl.
-2. `npm run record-changes -- --note "was geändert wurde"` erneuert den Hash, hängt die Notiz an die Begründung und setzt den Status auf „vorgeschlagen“ (mit `--only de/id,en/id` nur für diese Einträge).
+2. `npm run record-changes -- --note "was geändert wurde"` erneuert den Hash, hängt die Notiz an die Begründung und setzt den Status auf „vorgeschlagen“ (mit `--only de/id,en/id` nur für diese Einträge). Dabei bekommt jeder geänderte Inhalt (auch außerhalb von `--only`) in `data/content-dates.json` das heutige Datum. Das ist auch nötig, wenn nur der Datumstest rot ist (z. B. Bild oder Alt-Text einer Antwort im Altstand-Wortlaut, Reihenfolge, entfernte Frage); dann reicht `npm run record-changes` ohne `--note`.
 3. `npm run changes-report` erzeugt `docs/faq-aenderungen.md` und die Gegenüberstellung `docs/faq-aenderungen-vergleich.html` im Arbeitsbereich.
 4. Der Inhaber prüft und gibt frei: `npm run approve-changes -- de/id …` (oder `--lang de`, `--all`). Nur er gibt frei; Agenten führen den Befehl erst nach seiner ausdrücklichen Freigabe aus, für genau diese Einträge.
 5. Der Deploy-Workflow läuft nur nach grüner CI und prüft vorher `npm run check:approved`.
@@ -49,6 +50,7 @@ npm run lhci:mobile    # Lighthouse mobil
 npm run e2e:update      # Vergleichsbilder (Windows) neu aufnehmen, nur nach gewollter Änderung
 npm run e2e:fetch-linux # Linux-Vergleichsbilder aus dem Workflow „Screenshots“ holen (gh)
 npm run record-changes -- --note "…"  # dokumentierte Abweichungen erneuern
+npx tsx scripts/make-og-image.ts      # public/og.png (Linkvorschau) neu zeichnen, nur unter Windows gleich
 npm run record-urls      # neue Seiten-URLs dauerhaft schützen
 npm run changes-report   # Übersicht und Gegenüberstellung für die Freigabe
 npm run approve-changes  # Freigabe (nur mit Zusage des Inhabers); check:approved prüft sie

@@ -8,6 +8,7 @@
  *   it is appended to the reason, so the owner sees what changed, and the status falls back to
  *   "vorgeschlagen" (the approval is removed).
  * A changed legacy answer without an entry is an error: add the reason to content-changes.json first.
+ * It also dates changed content in data/content-dates.json (<lastmod> of the sitemap).
  *
  *   npm run record-changes -- --note "Runde 3: Preset-Befehl ergänzt"
  *   npm run record-changes -- --note "…" --only de/mapping,en/mapping   (renew/create only these keys)
@@ -16,6 +17,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { LANGS, loadFaq } from '../src/core/content';
+import { updateDates } from './lib/dates';
 import { fingerprint, META_KEY, metaFingerprint, sameAsLegacy, searchWordsOf, type ChangeEntry, type LegacyEntry } from './lib/changes';
 
 const root = join(import.meta.dirname, '..');
@@ -83,5 +85,6 @@ if (changed.length && (!note || note.length < 10)) {
 }
 data.changes = Object.fromEntries(Object.entries(next).sort(([a], [b]) => a.localeCompare(b)));
 writeFileSync(file, JSON.stringify(data, null, 2) + '\n');
-console.log(`${Object.keys(next).length} Abweichungen dokumentiert, ${changed.length} neu oder erneuert`);
+const dated = updateDates(faq);
+console.log(`${Object.keys(next).length} Abweichungen dokumentiert, ${changed.length} neu oder erneuert, ${dated} neu datiert`);
 if (skipped.length) console.log(`Nicht bearbeitet (--only):\n  ${skipped.join('\n  ')}`);

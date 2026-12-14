@@ -21,6 +21,12 @@ export function pageMeta(d: PageData | undefined): MetaDescriptor[] {
     { property: 'og:description', content: d.description },
     { property: 'og:url', content: url },
     { property: 'og:locale', content: OG_LOCALE[d.lang] },
+    // one language neutral picture for link previews (scripts/make-og-image.ts)
+    { property: 'og:image', content: `${SITE_URL}/og.png` },
+    { property: 'og:image:width', content: '1200' },
+    { property: 'og:image:height', content: '630' },
+    { property: 'og:image:alt', content: 'WLED FAQ' },
+    { name: 'twitter:card', content: 'summary_large_image' },
   ];
   for (const [l, path] of Object.entries(d.alternates) as [FaqLang, string][])
     out.push({ tagName: 'link', rel: 'alternate', hrefLang: HTML_LANG[l], href: SITE_URL + path });

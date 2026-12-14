@@ -1,4 +1,7 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import contentDates from '../../data/content-dates.json' with { type: 'json' };
 import alts from '../../data/picture-alt.json' with { type: 'json' };
 import pictures from '../../data/pictures.json' with { type: 'json' };
 import legacyUrls from '../../data/legacy-urls.json' with { type: 'json' };
@@ -6,8 +9,10 @@ import publishedUrls from '../../data/published-urls.json' with { type: 'json' }
 import { pageMeta } from '../../src/app/lib/seo';
 import { CATEGORIES, LANGS, loadFaq, validate } from '../../src/core/content';
 import { applyAutoLinks, plainText, renderMarkdown, summarize } from '../../src/core/markdown';
-import { prerenderPaths, resolvePage } from '../../src/core/paths';
+import { categoryUrl, prerenderPaths, resolvePage } from '../../src/core/paths';
 import { pageData } from '../../src/app/lib/faq.server';
+import { loader as sitemap } from '../../src/app/routes/sitemap';
+import { contentHashes, localDate, nextDates } from '../../scripts/lib/dates';
 
 const faq = loadFaq();
 const paths = new Set(prerenderPaths(faq));
@@ -146,6 +151,55 @@ describe('search engine metadata (F5)', () => {
         lang,
       ).toEqual([]);
     }
+  });
+});
+
+describe('sitemap dates and link preview (TODO 29)', () => {
+  const dates = contentDates as Record<string, { date: string; hash: string }>;
+
+  it('dates every answer and language text; changed content needs "npm run record-changes"', () => {
+    const recorded = Object.fromEntries(Object.entries(dates).map(([k, v]) => [k, v.hash]));
+    expect(recorded).toEqual(contentHashes(loadFaq()));
+    for (const { date } of Object.values(dates)) expect(date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  });
+
+  it('gives every sitemap entry the date of its content', async () => {
+    const xml = await sitemap().text();
+    const urls = xml.match(/<url>[\s\S]*?<\/url>/g)!;
+    for (const u of urls) expect(u).toMatch(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
+    const own = urls.find((u) => u.includes('<loc>https://wled-faq.github.io/de/Was_ist_neu_in_WLED_17.html</loc>'))!;
+    expect(own).toContain(`<lastmod>${dates['de/wled-17']!.date}</lastmod>`);
+  });
+
+  it('keeps the date of unchanged content, dates the rest and drops removed entries', () => {
+    const old = { a: { date: '2026-12-10', hash: '1' }, b: { date: '2026-12-10', hash: '2' }, gone: { date: '2026-12-10', hash: '3' } };
+    expect(nextDates(old, { a: '1', b: 'changed', c: 'new' }, '2027-01-02')).toEqual({
+      a: old.a,
+      b: { date: '2027-01-02', hash: 'changed' },
+      c: { date: '2027-01-02', hash: 'new' },
+    });
+    expect(localDate(new Date(2027, 0, 2, 0, 30))).toBe('2027-01-02');
+  });
+
+  it('dates overview and category pages with their newest content', async () => {
+    const xml = await sitemap().text();
+    const of = (path: string) => new RegExp(`<loc>https://wled-faq.github.io${path}</loc>\\s*<lastmod>([^<]+)`).exec(xml)?.[1];
+    const de = Object.entries(dates).filter(([k]) => k.startsWith('de/'));
+    expect(of('/de/index.html')).toBe(
+      de
+        .map(([, v]) => v.date)
+        .sort()
+        .at(-1),
+    );
+    const software = categoryUrl('de', 'software');
+    expect(of(software)! >= dates['de/wled-17']!.date).toBe(true);
+  });
+
+  it('has a 1200×630 picture for link previews', () => {
+    const png = readFileSync(join(import.meta.dirname, '..', '..', 'public', 'og.png'));
+    expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1200, 630]);
+    const meta = pageMeta(pageData({ kind: 'overview', lang: 'de' }));
+    expect(meta).toContainEqual({ property: 'og:image', content: 'https://wled-faq.github.io/og.png' });
   });
 });
 
