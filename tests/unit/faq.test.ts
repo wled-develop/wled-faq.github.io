@@ -45,8 +45,8 @@ describe('content rules (FAQ-04)', () => {
   it('has the same question ids in every language as in German, except untranslated ones', () => {
     const de = new Set(faq.questions.de.map((q) => q.id));
     for (const lang of LANGS) for (const q of faq.questions[lang]) expect(de.has(q.id), `${lang}/${q.id}`).toBe(true);
-    expect(faq.questions.de.length).toBe(68);
-    expect(faq.questions.en.length).toBe(68);
+    expect(faq.questions.de.length).toBe(69);
+    expect(faq.questions.en.length).toBe(69);
   });
 
   it('every category of every language has a name and contiguous order', () => {
