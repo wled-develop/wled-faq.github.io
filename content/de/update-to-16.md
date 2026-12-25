@@ -5,7 +5,7 @@ order: 7
 title: "Wie aktualisiere ich auf WLED 16? Was ist zu beachten?"
 slug: "Wie_aktualisiere_ich_WLED_auf_Version_16_Was_muss_ich_beachten"
 checked: "16.1.0"
-description: "Vor dem Update auf WLED 16.0 sichern, die passende Datei wählen und bei alten ESP32-Bootloadern vorsichtig sein. Danach Effekte prüfen."
+description: "Vor dem Update auf WLED 16 sichern, die passende Datei wählen und bei alten ESP32-Bootloadern vorsichtig sein. Danach Effekte prüfen."
 keywords: ["Update", "aktualisieren", "OTA", "Firmware"]
 ---
 

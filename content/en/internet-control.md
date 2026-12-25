@@ -18,4 +18,4 @@ Safe ways:
 2. A **home automation system** such as Home Assistant or ioBroker, which controls WLED locally and offers secure remote access itself.
 3. Simple voice control via **Alexa** (on/off, brightness, color, presets).
 
-Advanced users can set up a reverse proxy with HTTPS and password protection. From WLED 16.1 this also requires HTTPS: over a public address without HTTPS you can still control the light, but WLED refuses changes to settings and updates ("Cross-site request blocked").
+Advanced users can set up a reverse proxy with HTTPS and password protection. From WLED 16.1 this also requires HTTPS: over a public domain name without HTTPS you can still control the light, but WLED refuses changes to settings and updates ("Cross-site request blocked").

@@ -170,18 +170,16 @@
       "approvedHash": "30861e376752caa2"
     },
     "de/flickering-0150": {
-      "reason": "Tippfehler „0.5.1-beta2“/„0.16.x“, mit 16.0 behoben, Treiber pro Ausgang wählbar (Faktencheck 10.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
-      "status": "freigegeben",
+      "reason": "Tippfehler „0.5.1-beta2“/„0.16.x“, mit 16.0 behoben, Treiber pro Ausgang wählbar (Faktencheck 10.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "60823d94a24cb031",
-      "approvedHash": "60823d94a24cb031"
+      "hash": "8683d7b728a528dd"
     },
     "de/forks": {
-      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
-      "status": "freigegeben",
+      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "dcee174c654a8f41",
-      "approvedHash": "dcee174c654a8f41"
+      "hash": "b458b2be631a56bc"
     },
     "de/fuse-needed": {
       "reason": "Sprachlich überarbeitet (C-07), Querverweis verlinkt (C-11), Titel gekürzt (C-10, S-01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
@@ -233,11 +231,10 @@
       "approvedHash": "104f1dc0c8b56c53"
     },
     "de/internet-control": {
-      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
-      "status": "freigegeben",
+      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "5f5768c8321ac79c",
-      "approvedHash": "5f5768c8321ac79c"
+      "hash": "a05ec5ae252784e9"
     },
     "de/levelshifter-needed": {
       "reason": "Pauschalaussage „immer integriert“ sachlich formuliert (Faktencheck 02.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
@@ -401,11 +398,10 @@
       "approvedHash": "dc96627490f5cba4"
     },
     "de/supported-mcus": {
-      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
-      "status": "freigegeben",
+      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "5433a7d86ee2db97",
-      "approvedHash": "5433a7d86ee2db97"
+      "hash": "2a1df198917b7d03"
     },
     "de/timers": {
       "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
@@ -422,11 +418,10 @@
       "approvedHash": "8f94c1aa1e9edd3b"
     },
     "de/update-to-16": {
-      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
-      "status": "freigegeben",
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "44fc3875282d2f46",
-      "approvedHash": "44fc3875282d2f46"
+      "hash": "689fa898be0f2d3d"
     },
     "de/usable-gpios": {
       "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
@@ -464,11 +459,10 @@
       "approvedHash": "08af326ddf7a9188"
     },
     "de/wifi-problems": {
-      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
-      "status": "freigegeben",
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "3a1a51ed295bce00",
-      "approvedHash": "3a1a51ed295bce00"
+      "hash": "2ecaaeea560669db"
     },
     "de/wled-17": {
       "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut); WLED 17: Nightly verweist auf den WLED Installer, DedeHai als Entwickler des LED-Treibers genannt (Wunsch Inhaber); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
@@ -660,18 +654,16 @@
       "approvedHash": "cc3c25060217f100"
     },
     "en/flickering-0150": {
-      "reason": "Tippfehler „0.5.1-beta2“/„0.16.x“, mit 16.0 behoben, Treiber pro Ausgang wählbar (Faktencheck 10.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
-      "status": "freigegeben",
+      "reason": "Tippfehler „0.5.1-beta2“/„0.16.x“, mit 16.0 behoben, Treiber pro Ausgang wählbar (Faktencheck 10.02); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "ec94e4dd91af54fc",
-      "approvedHash": "ec94e4dd91af54fc"
+      "hash": "56d70c46ec502357"
     },
     "en/forks": {
-      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
-      "status": "freigegeben",
+      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "9cd45d5ce3e1f026",
-      "approvedHash": "9cd45d5ce3e1f026"
+      "hash": "948a8e7ccf56f8ee"
     },
     "en/fuse-needed": {
       "reason": "Sprachlich überarbeitet (C-07), Querverweis verlinkt (C-11), Titel gekürzt (C-10, S-01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
@@ -723,11 +715,10 @@
       "approvedHash": "0132137e7a0c41f8"
     },
     "en/internet-control": {
-      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
-      "status": "freigegeben",
+      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "b61cde7f02d614fe",
-      "approvedHash": "b61cde7f02d614fe"
+      "hash": "1fa453db43ab9f3e"
     },
     "en/levelshifter-needed": {
       "reason": "Pauschalaussage „immer integriert“ sachlich formuliert (Faktencheck 02.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
@@ -891,11 +882,10 @@
       "approvedHash": "bd917e4b34c73095"
     },
     "en/supported-mcus": {
-      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
-      "status": "freigegeben",
+      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "234d9292a5fc79e2",
-      "approvedHash": "234d9292a5fc79e2"
+      "hash": "fd6d1ae9b441f8bf"
     },
     "en/timers": {
       "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
@@ -912,11 +902,10 @@
       "approvedHash": "b4a4f9f4dc0c8532"
     },
     "en/update-to-16": {
-      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
-      "status": "freigegeben",
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "c6e2652bd475c387",
-      "approvedHash": "c6e2652bd475c387"
+      "hash": "76e391071b8df0e5"
     },
     "en/usable-gpios": {
       "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
@@ -954,11 +943,10 @@
       "approvedHash": "5ebc46e3cd22e3b0"
     },
     "en/wifi-problems": {
-      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur)",
-      "status": "freigegeben",
+      "reason": "Neue Frage (Recherche, docs/faq-recherche/03-neue-fragen.md bzw. Strukturkorrektur); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "5fdd65e1509e7635",
-      "approvedHash": "5fdd65e1509e7635"
+      "hash": "403c264f5b5344d6"
     },
     "en/wled-17": {
       "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut); WLED 17: Nightly verweist auf den WLED Installer, DedeHai als Entwickler des LED-Treibers genannt (Wunsch Inhaber); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
@@ -1141,18 +1129,16 @@
       "approvedHash": "9e371540ae409754"
     },
     "ru/flickering-0150": {
-      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
-      "status": "freigegeben",
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "bd4bbfc4b76609a5",
-      "approvedHash": "bd4bbfc4b76609a5"
+      "hash": "ffe6a4ab2d748bc7"
     },
     "ru/forks": {
-      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Ausnahme: 1-MB-Varianten für ESP01 ohne Audioreactive (C-16)",
-      "status": "freigegeben",
+      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Ausnahme: 1-MB-Varianten für ESP01 ohne Audioreactive (C-16); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "daa215c86ef8971e",
-      "approvedHash": "daa215c86ef8971e"
+      "hash": "a952f9914d83b7f0"
     },
     "ru/fuse-overcurrent": {
       "reason": "Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
@@ -1190,10 +1176,10 @@
       "approvedHash": "236c462f48b27a7e"
     },
     "ru/internet-control": {
-      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
+      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
       "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "9390a1ed011a53c8"
+      "hash": "410996fa6abf21f0"
     },
     "ru/levelshifter-needed": {
       "reason": "Pauschalaussage „immer integriert“ sachlich formuliert (Faktencheck 02.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
@@ -1322,16 +1308,16 @@
       "approvedHash": "1cef0fd55f7ff525"
     },
     "ru/remote-control": {
-      "reason": "ESP-NOW: „Last device seen“ + „+“, bis zu 10 Fernbedienungen, ab 0.14 (nicht 14.0-beta3), remote.json; IR-Menüpfad (Faktencheck 02.10); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
+      "reason": "ESP-NOW: „Last device seen“ + „+“, bis zu 10 Fernbedienungen, ab 0.14 (nicht 14.0-beta3), remote.json; IR-Menüpfad (Faktencheck 02.10); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
       "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "b9a7a19ad5a2bcbb"
+      "hash": "0323539016407408"
     },
     "ru/security": {
-      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
       "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "a18f670cbac17608"
+      "hash": "73c5d216b1ea819f"
     },
     "ru/segment": {
       "reason": "Überlagerung mit „Blend mode“ seit 16.0 (Faktencheck 05.03)",
@@ -1355,11 +1341,10 @@
       "approvedHash": "dc2a029091b331ed"
     },
     "ru/supported-mcus": {
-      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
-      "status": "freigegeben",
+      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "bc6923cb24b957fe",
-      "approvedHash": "bc6923cb24b957fe"
+      "hash": "e075070600a29be8"
     },
     "ru/timers": {
       "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
@@ -1375,10 +1360,10 @@
       "approvedHash": "70bc157cdcdd3475"
     },
     "ru/update-to-16": {
-      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
       "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "1085ff0ac2cf46c4"
+      "hash": "52c997d613d3cde8"
     },
     "ru/usable-gpios": {
       "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
@@ -1409,17 +1394,16 @@
       "approvedHash": "2f766f1e92e3b652"
     },
     "ru/which-firmware-file": {
-      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
       "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "f736713765eab3c4"
+      "hash": "bcd79a8cbe787b9d"
     },
     "ru/wifi-problems": {
-      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
-      "status": "freigegeben",
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "552d9ea95942749d",
-      "approvedHash": "552d9ea95942749d"
+      "hash": "baf6c84cdd319a44"
     },
     "ru/wled-17": {
       "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut); WLED 17: Nightly verweist auf den WLED Installer, DedeHai als Entwickler des LED-Treibers genannt (Wunsch Inhaber); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
@@ -1601,18 +1585,16 @@
       "approvedHash": "14a074ae7ba73bda"
     },
     "ua/flickering-0150": {
-      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
-      "status": "freigegeben",
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "f260ee404c3f11bd",
-      "approvedHash": "f260ee404c3f11bd"
+      "hash": "54b4ed0f051a8887"
     },
     "ua/forks": {
-      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Ausnahme: 1-MB-Varianten für ESP01 ohne Audioreactive (C-16)",
-      "status": "freigegeben",
+      "reason": "Repo heute github.com/wled/WLED, Audioreactive in Standard-Builds, neutrale Beschreibung WLED-MM (offene Frage 6) (Faktencheck 05.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Runde 3 (Prüfbericht 2): Ausnahme: 1-MB-Varianten für ESP01 ohne Audioreactive (C-16); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "e14510bdf8e31581",
-      "approvedHash": "e14510bdf8e31581"
+      "hash": "1b1a3ac24b21851d"
     },
     "ua/fuse-overcurrent": {
       "reason": "Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09)",
@@ -1657,10 +1639,10 @@
       "approvedHash": "f0e402a6af7b7070"
     },
     "ua/internet-control": {
-      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
+      "reason": "Sicherheitshinweis (kein HTTPS, keine Anmeldung), VPN/Hausautomation als sichere Wege (Faktencheck 05.05); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
       "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "24a2dac75d060dde"
+      "hash": "9d9dd08efd3528c6"
     },
     "ua/levelshifter-needed": {
       "reason": "Pauschalaussage „immer integriert“ sachlich formuliert (Faktencheck 02.03); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
@@ -1789,16 +1771,16 @@
       "approvedHash": "f98048a2ef12d472"
     },
     "ua/remote-control": {
-      "reason": "ESP-NOW: „Last device seen“ + „+“, bis zu 10 Fernbedienungen, ab 0.14 (nicht 14.0-beta3), remote.json; IR-Menüpfad (Faktencheck 02.10); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
+      "reason": "ESP-NOW: „Last device seen“ + „+“, bis zu 10 Fernbedienungen, ab 0.14 (nicht 14.0-beta3), remote.json; IR-Menüpfad (Faktencheck 02.10); Runde 5: Titel gekürzt wie in DE/EN (TODO 33, M-09); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
       "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "0b1e6be781b5beae"
+      "hash": "4cd9d1a48c0d940b"
     },
     "ua/security": {
-      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
       "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "b2f6b82ff51258c6"
+      "hash": "b96c4db1e5a0fe43"
     },
     "ua/segment": {
       "reason": "Überlagerung mit „Blend mode“ seit 16.0 (Faktencheck 05.03)",
@@ -1822,11 +1804,10 @@
       "approvedHash": "43beab21870acee1"
     },
     "ua/supported-mcus": {
-      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft",
-      "status": "freigegeben",
+      "reason": "veraltet: fertige Builds für C3/S2/S3, Audioreactive nicht mehr nur ESP32, C5/C6/P4 nur experimentell; RU/UA Stand 2023 ersetzt (Faktencheck 02.01); Antwort weitgehend neu formuliert (C-07), alle Aussagen gegen WLED 16.0.1 geprüft; Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "inhaltlich",
-      "hash": "9a8c819e9ffd4552",
-      "approvedHash": "9a8c819e9ffd4552"
+      "hash": "a3f070eeebf03876"
     },
     "ua/timers": {
       "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
@@ -1842,10 +1823,10 @@
       "approvedHash": "9a945c62df1b0e87"
     },
     "ua/update-to-16": {
-      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
       "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "1b2526e7a2e49187"
+      "hash": "f0e4635909709545"
     },
     "ua/usable-gpios": {
       "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
@@ -1876,17 +1857,16 @@
       "approvedHash": "5f3f33c598f19ec9"
     },
     "ua/which-firmware-file": {
-      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25); Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
       "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "93c66848e2c2cbe2"
+      "hash": "d29d684aa22c9777"
     },
     "ua/wifi-problems": {
-      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen",
-      "status": "freigegeben",
+      "reason": "Neue Frage: Übersetzung aus dem Englischen (Entscheidung 5); Gegenlesen durch den Inhaber offen; Stand WLED 16.1.0, Nachtrag nach Prüfung (TODO 121)",
+      "status": "vorgeschlagen",
       "kind": "neu",
-      "hash": "beb21ca07d25ba21",
-      "approvedHash": "beb21ca07d25ba21"
+      "hash": "b7e22acbf3afab02"
     },
     "ua/wled-17": {
       "reason": "Neue Frage: Neue Info-Frage zu WLED 17 (Wunsch des Inhabers 2026-12-14, Stand Repo/PRs vom selben Tag); WLED-17-Antwort nach Prüfung korrigiert (ESP-NOW, Audio, Umstieg, Wortlaut); WLED 17: Nightly verweist auf den WLED Installer, DedeHai als Entwickler des LED-Treibers genannt (Wunsch Inhaber); Stand WLED 16.1.0 (TODO 121, Inhaber 2026-12-25)",

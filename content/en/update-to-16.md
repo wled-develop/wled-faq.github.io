@@ -5,7 +5,7 @@ order: 7
 title: "How do I update to WLED 16? What should I consider?"
 slug: "How_do_I_update_WLED_to_version_16_What_should_I_consider"
 checked: "16.1.0"
-description: "Back up before updating to WLED 16.0, choose the matching file and be careful with old ESP32 bootloaders. Check your effects afterwards."
+description: "Back up before updating to WLED 16, choose the matching file and be careful with old ESP32 bootloaders. Check your effects afterwards."
 keywords: ["update", "upgrade", "OTA", "firmware"]
 ---
 
