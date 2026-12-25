@@ -221,10 +221,10 @@ for (const [lang, query, expected] of [
   ['de', 'Kabelquerschnitt', 'Querschnitt'],
   ['en', 'forgot password', 'password'],
   ['en', 'wire gauge', 'cross-section'],
-  ['ru', 'update', '16.0'],
+  ['ru', 'update', 'обновиться до WLED 16'],
   // N-10: native words find the questions translated in round 5; "gpio 2" means the pin, not the 2D matrix
-  ['ru', 'обновление', '16.0'],
-  ['ua', 'оновлення', '16.0'],
+  ['ru', 'обновление', 'обновиться до WLED 16'],
+  ['ua', 'оновлення', 'до WLED 16'],
   ['ru', 'вайфай', 'Wi-Fi'],
   ['en', 'bootloop', 'boot loop'],
   ['de', 'gpio 2', 'GPIO'],
