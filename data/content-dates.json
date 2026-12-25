@@ -76,8 +76,8 @@
     "hash": "c7845062ca194d62"
   },
   "de/boot-preset": {
-    "date": "2026-12-10",
-    "hash": "c0d18c1d20909825"
+    "date": "2026-12-25",
+    "hash": "42f9d1c36b70ae61"
   },
   "de/bootloop": {
     "date": "2026-12-10",
@@ -128,8 +128,8 @@
     "hash": "ad1ab3eb6cd1bcd6"
   },
   "de/ethernet": {
-    "date": "2026-12-10",
-    "hash": "190c70a4f83d937b"
+    "date": "2026-12-25",
+    "hash": "c49d213e899a1938"
   },
   "de/find-ip-address": {
     "date": "2026-12-10",
@@ -172,8 +172,8 @@
     "hash": "13904be39e7f1f49"
   },
   "de/internet-control": {
-    "date": "2026-12-10",
-    "hash": "6df56749a0c183f1"
+    "date": "2026-12-25",
+    "hash": "37969fa39f854848"
   },
   "de/levelshifter-needed": {
     "date": "2026-12-10",
@@ -248,12 +248,12 @@
     "hash": "cadef36433e7f498"
   },
   "de/remote-control": {
-    "date": "2026-12-10",
-    "hash": "7da884f376cc5234"
+    "date": "2026-12-25",
+    "hash": "75bb7133ca635ee4"
   },
   "de/security": {
-    "date": "2026-12-10",
-    "hash": "9146d0ad95573ccc"
+    "date": "2026-12-25",
+    "hash": "3c6d31b8afb67443"
   },
   "de/segment": {
     "date": "2026-12-10",
@@ -272,16 +272,16 @@
     "hash": "6eb8ed541f5154a3"
   },
   "de/timers": {
-    "date": "2026-12-10",
-    "hash": "2e6aa73988c64a5d"
+    "date": "2026-12-25",
+    "hash": "a70b0bc0a2dc04a9"
   },
   "de/udp-sync": {
     "date": "2026-12-10",
     "hash": "52698dc4c77d443c"
   },
   "de/update-to-16": {
-    "date": "2026-12-10",
-    "hash": "3a6cf46dc249608d"
+    "date": "2026-12-25",
+    "hash": "e65c5ce8253d775a"
   },
   "de/usable-gpios": {
     "date": "2026-12-10",
@@ -300,16 +300,16 @@
     "hash": "b836343454ede0bc"
   },
   "de/which-firmware-file": {
-    "date": "2026-12-10",
-    "hash": "002cc1647f75d6f4"
+    "date": "2026-12-25",
+    "hash": "182e89dbee88fbf8"
   },
   "de/wifi-problems": {
     "date": "2026-12-10",
     "hash": "5025163c385a6481"
   },
   "de/wled-17": {
-    "date": "2026-12-14",
-    "hash": "b22b9f1ffe21600a"
+    "date": "2026-12-25",
+    "hash": "82a5a79ef8f06ed1"
   },
   "de/wrong-wifi-password": {
     "date": "2026-12-10",
@@ -396,8 +396,8 @@
     "hash": "2068b6bcc3f47a9a"
   },
   "en/boot-preset": {
-    "date": "2026-12-10",
-    "hash": "efe049e8222f53f3"
+    "date": "2026-12-25",
+    "hash": "46a630e4cccf7e50"
   },
   "en/bootloop": {
     "date": "2026-12-10",
@@ -448,8 +448,8 @@
     "hash": "f9c8264fa52ad655"
   },
   "en/ethernet": {
-    "date": "2026-12-10",
-    "hash": "97474efb2cb4164b"
+    "date": "2026-12-25",
+    "hash": "eb808d7eb126a436"
   },
   "en/find-ip-address": {
     "date": "2026-12-10",
@@ -492,8 +492,8 @@
     "hash": "991133e8d05a0eb1"
   },
   "en/internet-control": {
-    "date": "2026-12-10",
-    "hash": "354f8f2f76131d94"
+    "date": "2026-12-25",
+    "hash": "67ec925f78e97d48"
   },
   "en/levelshifter-needed": {
     "date": "2026-12-10",
@@ -568,12 +568,12 @@
     "hash": "53dd8e29b954a39f"
   },
   "en/remote-control": {
-    "date": "2026-12-10",
-    "hash": "3ecfcca2651fef91"
+    "date": "2026-12-25",
+    "hash": "bd41c56382f8bbba"
   },
   "en/security": {
-    "date": "2026-12-10",
-    "hash": "7da4e8633285d2c1"
+    "date": "2026-12-25",
+    "hash": "c7a145e8c2c5c99d"
   },
   "en/segment": {
     "date": "2026-12-10",
@@ -592,16 +592,16 @@
     "hash": "0b9d41251932a892"
   },
   "en/timers": {
-    "date": "2026-12-10",
-    "hash": "7aa4cb4574c30be7"
+    "date": "2026-12-25",
+    "hash": "145e1fc926227d27"
   },
   "en/udp-sync": {
     "date": "2026-12-10",
     "hash": "c40d2dae3ec6e2bd"
   },
   "en/update-to-16": {
-    "date": "2026-12-10",
-    "hash": "2b09d482e49be418"
+    "date": "2026-12-25",
+    "hash": "750c08f43167e53a"
   },
   "en/usable-gpios": {
     "date": "2026-12-10",
@@ -620,16 +620,16 @@
     "hash": "3a2a0c5da9cea547"
   },
   "en/which-firmware-file": {
-    "date": "2026-12-10",
-    "hash": "c1d06d2173b62984"
+    "date": "2026-12-25",
+    "hash": "ca182e1ddafafc18"
   },
   "en/wifi-problems": {
     "date": "2026-12-10",
     "hash": "864eda4fce34241d"
   },
   "en/wled-17": {
-    "date": "2026-12-14",
-    "hash": "08cad60ff5fdf3dd"
+    "date": "2026-12-25",
+    "hash": "39ba277bae500435"
   },
   "en/wrong-wifi-password": {
     "date": "2026-12-10",
@@ -716,8 +716,8 @@
     "hash": "8dc1687a96d375ff"
   },
   "ru/boot-preset": {
-    "date": "2026-12-10",
-    "hash": "4b54404d11ea2240"
+    "date": "2026-12-25",
+    "hash": "c03677efa88b1daa"
   },
   "ru/bootloop": {
     "date": "2026-12-10",
@@ -768,8 +768,8 @@
     "hash": "5206da4cf3a746cc"
   },
   "ru/ethernet": {
-    "date": "2026-12-10",
-    "hash": "aee3d13169e8aa67"
+    "date": "2026-12-25",
+    "hash": "543361ea61f7c4b3"
   },
   "ru/find-ip-address": {
     "date": "2026-12-10",
@@ -812,8 +812,8 @@
     "hash": "6aa64396afa4e6f1"
   },
   "ru/internet-control": {
-    "date": "2026-12-10",
-    "hash": "474003f2ec8480ac"
+    "date": "2026-12-25",
+    "hash": "e83fbb80c57c26e7"
   },
   "ru/levelshifter-needed": {
     "date": "2026-12-10",
@@ -888,12 +888,12 @@
     "hash": "8545b0453b3fc3d2"
   },
   "ru/remote-control": {
-    "date": "2026-12-10",
-    "hash": "c23cc9765abcedc4"
+    "date": "2026-12-25",
+    "hash": "e513198095bfccc9"
   },
   "ru/security": {
-    "date": "2026-12-10",
-    "hash": "6277923012ea5b62"
+    "date": "2026-12-25",
+    "hash": "2d6f86524192dc09"
   },
   "ru/segment": {
     "date": "2026-12-10",
@@ -912,16 +912,16 @@
     "hash": "8ba4e65e740bea20"
   },
   "ru/timers": {
-    "date": "2026-12-10",
-    "hash": "80f4f8f5560674db"
+    "date": "2026-12-25",
+    "hash": "9d4ab4b9aba4de87"
   },
   "ru/udp-sync": {
     "date": "2026-12-10",
     "hash": "2f3a4f7fe91a9292"
   },
   "ru/update-to-16": {
-    "date": "2026-12-10",
-    "hash": "0bd56b7de7618cb6"
+    "date": "2026-12-25",
+    "hash": "c209ddaa4a5af52e"
   },
   "ru/usable-gpios": {
     "date": "2026-12-10",
@@ -940,16 +940,16 @@
     "hash": "42f11a6269e38528"
   },
   "ru/which-firmware-file": {
-    "date": "2026-12-10",
-    "hash": "b9e284f30113a323"
+    "date": "2026-12-25",
+    "hash": "740e01c37725602a"
   },
   "ru/wifi-problems": {
     "date": "2026-12-10",
     "hash": "a704d40bd52a8ad4"
   },
   "ru/wled-17": {
-    "date": "2026-12-14",
-    "hash": "3fecec0870f1202f"
+    "date": "2026-12-25",
+    "hash": "9f3186123dad02ab"
   },
   "ru/wrong-wifi-password": {
     "date": "2026-12-10",
@@ -1036,8 +1036,8 @@
     "hash": "992971eb258efc56"
   },
   "ua/boot-preset": {
-    "date": "2026-12-10",
-    "hash": "313580980527c0d6"
+    "date": "2026-12-25",
+    "hash": "39cc979ca7c87479"
   },
   "ua/bootloop": {
     "date": "2026-12-10",
@@ -1088,8 +1088,8 @@
     "hash": "d816a3f24fb4ac8f"
   },
   "ua/ethernet": {
-    "date": "2026-12-10",
-    "hash": "ade694d4c3d8918c"
+    "date": "2026-12-25",
+    "hash": "ecf4ba2dd0a94e2f"
   },
   "ua/find-ip-address": {
     "date": "2026-12-10",
@@ -1132,8 +1132,8 @@
     "hash": "4ea3b0b592648a83"
   },
   "ua/internet-control": {
-    "date": "2026-12-10",
-    "hash": "28989c7c9e2da5e8"
+    "date": "2026-12-25",
+    "hash": "5c5c547eedb96d2d"
   },
   "ua/levelshifter-needed": {
     "date": "2026-12-10",
@@ -1208,12 +1208,12 @@
     "hash": "be176e03e319da2f"
   },
   "ua/remote-control": {
-    "date": "2026-12-10",
-    "hash": "87c9d302463ce7cd"
+    "date": "2026-12-25",
+    "hash": "9399c7aaed3f2345"
   },
   "ua/security": {
-    "date": "2026-12-10",
-    "hash": "49bc0323a9a358f7"
+    "date": "2026-12-25",
+    "hash": "068e00699c4abfe7"
   },
   "ua/segment": {
     "date": "2026-12-10",
@@ -1232,16 +1232,16 @@
     "hash": "2a50da31503e7ffe"
   },
   "ua/timers": {
-    "date": "2026-12-10",
-    "hash": "6ed4f4468b8dd157"
+    "date": "2026-12-25",
+    "hash": "89e7d054c0b548e3"
   },
   "ua/udp-sync": {
     "date": "2026-12-10",
     "hash": "0e22cce1b064fb77"
   },
   "ua/update-to-16": {
-    "date": "2026-12-10",
-    "hash": "1e08a1dcd62abd26"
+    "date": "2026-12-25",
+    "hash": "06739e62c4b93177"
   },
   "ua/usable-gpios": {
     "date": "2026-12-10",
@@ -1260,16 +1260,16 @@
     "hash": "eae707bc6cc5861b"
   },
   "ua/which-firmware-file": {
-    "date": "2026-12-10",
-    "hash": "36b6075b091fedb4"
+    "date": "2026-12-25",
+    "hash": "4f140c6fe41c5c04"
   },
   "ua/wifi-problems": {
     "date": "2026-12-10",
     "hash": "1fb79c141b5b8f37"
   },
   "ua/wled-17": {
-    "date": "2026-12-14",
-    "hash": "443609c582a6abc0"
+    "date": "2026-12-25",
+    "hash": "42b8be2c04e11d6d"
   },
   "ua/wrong-wifi-password": {
     "date": "2026-12-10",
