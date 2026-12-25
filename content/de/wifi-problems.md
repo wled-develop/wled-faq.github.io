@@ -13,4 +13,4 @@ keywords: ["WLAN", "Wi-Fi", "WiFi", "Verbindung", "getrennt", "offline"]
 - **WPA3:** Für WLED 16.0 gibt es einen offenen Fehlerbericht (#5568), dass sich Controller nach dem Update nicht mehr mit WPA3-Netzen (PMF) verbinden; gemeldet wurde es für einen ESP32-C3. Versuchen Sie in diesem Fall den Mischmodus WPA2/WPA3.
 - Unter *Config → WiFi & Network* „Disable WiFi sleep“ einschalten. Das erhöht den Verbrauch etwas, macht die Verbindung aber stabiler. Boards mit externer Antenne haben einen besseren Empfang.
 - Ab WLED 16.0 verbindet sich WLED mit dem stärksten Access Point desselben Netzes; bis zu drei WLANs lassen sich hinterlegen.
-- Beim ESP8266 helfen manchmal die Versionen mit `_compat` im Namen.
+- Beim ESP8266 helfen bei manchen Boards die Versionen mit `_compat` im Namen.

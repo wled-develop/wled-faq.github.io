@@ -8,7 +8,7 @@ description: "WLED 17 is still in development and has no release date. New are, 
 keywords: ["WLED 17", "version 17", "new features", "nightly"]
 ---
 
-**WLED 17 is still in development** (as of 14 December 2026). There is no release date and no binding feature list, and things may still change before the release. For normal use, **WLED 16.0.1** is still the right choice. If you want to try the nightly version, install it with the [WLED Installer](https://wled-install.github.io); it is meant for testing only.
+**WLED 17 is still in development** (as of 25 December 2026). There is no release date and no binding feature list, and things may still change before the release. For normal use, **WLED 16.1.0** is the right choice. If you want to try the nightly version, install it with the [WLED Installer](https://wled-install.github.io); it is meant for testing only.
 
 **New in WLED 17:**
 
@@ -23,7 +23,7 @@ keywords: ["WLED 17", "version 17", "new features", "nightly"]
 - **Relay:** the delay after switching is adjustable.
 - **ESP-NOW:** reimplemented, uses less memory.
 
-**Expected to arrive with 16.1 already, and included in 17:**
+**Already included in WLED 16.1:**
 
 - new effects "Analog Clock 2D" and "Xmas Twinkle", "Morse Code" without a custom build, up to 8 meteors in "Meteor", new palette "Fireworks"
 - the last received IR code is shown in the LED settings, and timers get their own remove button
